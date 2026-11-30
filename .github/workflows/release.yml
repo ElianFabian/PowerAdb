@@ -72,23 +72,28 @@ jobs:
         include:
           - platform: Windows PowerShell 5.1
             runner: windows-latest
-            shell: powershell
+            desktop: true
           - platform: PowerShell 7 on Windows
             runner: windows-latest
-            shell: pwsh
           - platform: PowerShell 7 on Linux
             runner: ubuntu-latest
-            shell: pwsh
           - platform: PowerShell 7 on macOS
             runner: macos-latest
-            shell: pwsh
     steps:
       - uses: actions/download-artifact@v7
         with:
           name: PowerAdb-release-zip
       - name: Import the extracted package
-        shell: ${{ matrix.shell }}
+        shell: pwsh
+        env:
+          USE_WINDOWS_POWERSHELL: ${{ matrix.desktop }}
         run: |
+          if ($env:USE_WINDOWS_POWERSHELL -eq 'true') {
+              $env:USE_WINDOWS_POWERSHELL = 'false'
+              & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $PSCommandPath
+              if ($LASTEXITCODE -ne 0) { throw 'Windows PowerShell failed to import the package.' }
+              return
+          }
           $destination = Join-Path $env:RUNNER_TEMP 'unpacked'
           Expand-Archive -LiteralPath "PowerAdb-$env:RELEASE_VERSION.zip" -DestinationPath $destination
           $package = Join-Path $destination 'PowerAdb'
