@@ -1,0 +1,17 @@
+{
+  "requestId": "d7afcf7a27cf0b4de6986a62b614ca52730c2930ad1e112f325277a188ba0025",
+  "classifications": [
+    {
+      "diffId": "f92c63d87881e2b0f86fa06020a9b4b9287d3b5311f4c2f8a9904c06f722a28e",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds -h to suppress highlighting and permits a day argument to highlight a date.",
+      "evidenceLines": [
+        "+usage: cal [-h] [[[DAY] MONTH] YEAR]",
+        "+With three arguments, highlights day within month and year.",
+        "+-h\tDon't highlight today"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

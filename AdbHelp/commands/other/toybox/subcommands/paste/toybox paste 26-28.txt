@@ -1,0 +1,6 @@
+usage: paste [-s] [-d DELIMITERS] [FILE...]
+
+Merge corresponding lines from each input file.
+
+-d	list of delimiter characters to separate fields with (default is \t)
+-s	sequential mode: turn each input file into one line of output

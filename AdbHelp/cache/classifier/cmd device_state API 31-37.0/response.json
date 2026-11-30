@@ -1,0 +1,25 @@
+{
+  "requestId": "e6b9ef90491d85e84f420702d700a6afc78c7efbf7437c2d54d2f177836717c4",
+  "classifications": [
+    {
+      "diffId": "2bda8725daf60adaea3321f00228741887c33a65b773c7f2362eb5f6cdd9891a",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds print-state; Return the current device state..",
+      "evidenceLines": [
+        "+  print-state",
+        "+    Return the current device state."
+      ]
+    },
+    {
+      "diffId": "7c5c4ab84ac22858368707dce3141c486993812d8c29bf209539cf523e817a8b",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes Return or override device state.; Return or override emulated device state. This will not change physical state of device.",
+      "evidenceLines": [
+        "-    Return or override device state.",
+        "+    Return or override emulated device state. This will not change physical state of device"
+      ]
+    }
+  ]
+}

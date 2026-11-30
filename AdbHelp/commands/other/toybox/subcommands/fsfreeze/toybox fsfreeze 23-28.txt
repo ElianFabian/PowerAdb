@@ -1,0 +1,6 @@
+usage: fsfreeze {-f | -u} MOUNTPOINT
+
+Freeze or unfreeze a filesystem.
+
+-f	freeze
+-u	unfreeze

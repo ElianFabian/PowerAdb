@@ -1,0 +1,8 @@
+Usage: logwrapper [-d] BINARY [ARGS ...]
+
+Forks and executes BINARY ARGS, redirecting stdout and stderr to
+the Android logging system. Tag is set to BINARY, priority is
+always LOG_INFO.
+
+-d: Causes logwrapper to SIGSEGV when BINARY terminates
+    fault address is set to the status of wait()

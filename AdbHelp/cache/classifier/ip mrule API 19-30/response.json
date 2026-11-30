@@ -1,0 +1,37 @@
+{
+  "requestId": "056fe7c474266dcb71b82ddce9bb2ab4a4b85ee9ba15e511ee2f97eac3605e58",
+  "classifications": [
+    {
+      "diffId": "8a0f2cbccb71982a99fafb53c05621de9b3c359ccaaa58e66d76b68dd233c220",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The selector syntax adds an optional uidrange UID1-UID2 criterion for ip rule.",
+      "evidenceLines": [
+        "+            [ iif STRING ] [ oif STRING ] [ pref NUMBER ] [ uidrange UID1-UID2 ]"
+      ]
+    },
+    {
+      "diffId": "eb4d027df386d46092e4185067cc82249d45e4cfeb9df43bfabd8c232defdf3b",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The help adds save/restore and suppressor syntax while removing the prior prohibit, reject, and unreachable actions.",
+      "evidenceLines": [
+        "+Usage: ip rule [ list | add | del | flush | save ] SELECTOR ACTION",
+        "-          [ prohibit | reject | unreachable ]",
+        "+          SUPPRESSOR"
+      ]
+    },
+    {
+      "diffId": "217dca4c99d5bcdd7f698b568dda1f4fa5cb73fed5361fac2fd6d13e2c0a555f",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The accepted rule forms and selectors change: add/del are separated from list/flush/save/restore, and l3mdev and nat are added while uidrange is restated.",
+      "evidenceLines": [
+        "+Usage: ip rule { add | del } SELECTOR ACTION",
+        "+            [ iif STRING ] [ oif STRING ] [ pref NUMBER ] [ l3mdev ]",
+        "+          [ nat ADDRESS ]"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

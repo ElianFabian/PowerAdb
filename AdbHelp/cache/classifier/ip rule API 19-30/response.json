@@ -1,0 +1,39 @@
+{
+  "requestId": "bd719f243426ce52f30f0c977c717cefbe9f5c2e9feead86223c96e10886d829",
+  "classifications": [
+    {
+      "diffId": "985ac185c69154851209d89aab4e03773be9f062965123a68f0443ea96e7aa2e",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The selector syntax adds uidrange UID1-UID2.",
+      "evidenceLines": [
+        "+            [ iif STRING ] [ oif STRING ] [ pref NUMBER ] [ uidrange UID1-UID2 ]"
+      ]
+    },
+    {
+      "diffId": "22acb6886c9a7e916c5edd99931572b4a00216b268cb6f2c45ac433e55d70b67",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The help adds save/restore and suppressor controls while removing prohibit, reject, and unreachable from the documented ACTION choices.",
+      "evidenceLines": [
+        "+Usage: ip rule [ list | add | del | flush | save ] SELECTOR ACTION",
+        "+       ip rule restore",
+        "-          [ prohibit | reject | unreachable ]",
+        "+SUPPRESSOR := [ suppress_prefixlength NUMBER ]"
+      ]
+    },
+    {
+      "diffId": "9f34ed97be1f8933ddce9d9dbeb4c36f196d8eba64e475bf610da8fb9d8ea0dc",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The syntax adds l3mdev selectors and nat actions, changes uidrange operand notation, and separates list from add/del invocations.",
+      "evidenceLines": [
+        "+Usage: ip rule { add | del } SELECTOR ACTION",
+        "+            [ iif STRING ] [ oif STRING ] [ pref NUMBER ] [ l3mdev ]",
+        "-            [ iif STRING ] [ oif STRING ] [ pref NUMBER ] [ uidrange UID1-UID2 ]",
+        "+          [ nat ADDRESS ]"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

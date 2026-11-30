@@ -1,0 +1,5 @@
+Ranging commands:
+  help or -h
+    Print this help text.
+  simulate-app-state-change <package-name> foreground|background
+    Simulate app moving to foreground/background to test stack handling

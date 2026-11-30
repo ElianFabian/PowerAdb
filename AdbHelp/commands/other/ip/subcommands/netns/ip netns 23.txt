@@ -1,0 +1,5 @@
+Usage: ip netns list
+       ip netns add NAME
+       ip netns delete NAME
+       ip netns exec NAME cmd ...
+       ip netns monitor

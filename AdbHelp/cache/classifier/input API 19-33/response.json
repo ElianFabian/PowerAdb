@@ -1,0 +1,36 @@
+{
+  "requestId": "fe502c0cd56242c7d65b41621c0c8edf0423d714adbe8e08bd818de70a4d5b57",
+  "classifications": [
+    {
+      "diffId": "ae8e03ea02187aa9016d46584efb1259fb3e747a389ef9b24120e8e8db704640",
+      "label": "SAME-REORDERING",
+      "needsReview": false,
+      "evidence": "The listed input sources are unchanged and only move to a different order.",
+      "evidenceLines": [
+        "-      trackball",
+        "+      trackball"
+      ]
+    },
+    {
+      "diffId": "01b4cc49dc53cfa6ca94cef6d07ae0c0e7d1bc04f516ffcb4a4c07459bbc7a1c",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds the optional display selector and an event command while retaining the existing commands and defaults.",
+      "evidenceLines": [
+        "+Usage: input [<source>] [-d DISPLAY_ID] <command> [<arg>...]",
+        "+-d: specify the display ID.",
+        "+      event <DOWN|UP|MOVE> <x> <y> (Default: touchscreen)"
+      ]
+    },
+    {
+      "diffId": "af63f1622a90fb7c462254813926247ccf2a602ad583067c8d894a8567e810b0",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The keycombination command gains an optional duration flag; the source list is only reordered.",
+      "evidenceLines": [
+        "-      keycombination <key code 1> <key code 2> ... (Default: keyboard)",
+        "+      keycombination [-t duration(ms)] <key code 1> <key code 2> ... (Default: keyboard, the key order is important here.)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Task List
+
+- [x] Implement `Analyze-CliDocWithAI` (with 1,000 char head/tail sampling) in `Export-RawAdbData.ps1`
+- [x] Integrate error analysis and switch re-probing into the command extraction loop in `Export-RawAdbData.ps1`
+- [x] Verify AST parsing and run a targeted test on `getprop` and `vmstat`

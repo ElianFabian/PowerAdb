@@ -1,0 +1,47 @@
+{
+  "requestId": "1bd44b0dfd750393d3e535be3f266c2292b6844b832b8fbb8e40608ee7062703",
+  "classifications": [
+    {
+      "diffId": "f91479a0f5c109660a908be37fa86a3ceb343a56d493da56468965c30edcef07",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The route help adds save/restore and mark lookup, removes monitor from the route action list, and narrows TIME units from s/ms/us/ns/j to s/ms.",
+      "evidenceLines": [
+        "+       ip route save SELECTOR",
+        "-       ip route { add | del | change | append | replace | monitor } ROUTE",
+        "+TIME := NUMBER[s|ms]"
+      ]
+    },
+    {
+      "diffId": "f674633bb731b7480dba16977c304a9465dd7127242d3e8bef7017e0e1f7b2c6",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The route-get syntax adds a uid NUMBER selector alongside the existing mark selector.",
+      "evidenceLines": [
+        "+                            [ mark NUMBER ] [ uid NUMBER ]"
+      ]
+    },
+    {
+      "diffId": "015ace59debf3be8a3ce402b1c7389355d6ab8d5abac30c12d4f2f56b9a55b62",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The route help adds the showdump operation; the other changed line only adjusts spacing.",
+      "evidenceLines": [
+        "+       ip route showdump"
+      ]
+    },
+    {
+      "diffId": "4586da3194ef5853c732915e0dae51d91ea265639f0b603a0a61e48ecdd2211c",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The route syntax adds selectors and route features including vrf, ttl propagation, route-get flags, and seg6 encapsulation; it also removes the MP_ALGO production.",
+      "evidenceLines": [
+        "+       ip route get [ ROUTE_GET_FLAGS ] ADDRESS",
+        "+            [ table TABLE_ID ] [ vrf NAME ] [ proto RTPROTO ]",
+        "+             [ ttl-propagate { enabled | disabled } ]",
+        "+ENCAPTYPE := [ mpls | ip | ip6 | seg6 | seg6local ]"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

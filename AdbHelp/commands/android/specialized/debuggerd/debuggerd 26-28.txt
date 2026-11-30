@@ -1,0 +1,3 @@
+usage: debuggerd [-b] PID
+
+-b, --backtrace    just a backtrace rather than a full tombstone

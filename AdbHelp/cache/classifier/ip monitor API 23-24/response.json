@@ -1,0 +1,17 @@
+{
+  "requestId": "a15370c742205c5caf35552f8b86eebb1824700b75f86048ebd0d8807795c32b",
+  "classifications": [
+    {
+      "diffId": "eea6ec28d106473dc359249602b009b431247633e6ff0ea5bca8ed488f313ee5",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds optional file, label, all-nsid, and device selectors and documents the monitored object set.",
+      "evidenceLines": [
+        "+Usage: ip monitor [ all | LISTofOBJECTS ] [ FILE ] [ label ] [all-nsid] [dev DEVICE]",
+        "+LISTofOBJECTS := link | address | route | mroute | prefix |",
+        "+FILE := file FILENAME"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

@@ -1,0 +1,7 @@
+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)
+
+usage: rmmod [-wf] [MODULE]
+
+Unload the module named MODULE from the Linux kernel.
+-f	Force unload of a module
+-w	Wait until the module is no longer used

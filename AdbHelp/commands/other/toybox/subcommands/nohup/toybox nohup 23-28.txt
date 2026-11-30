@@ -1,0 +1,5 @@
+usage: nohup COMMAND [ARGS...]
+
+Run a command that survives the end of its terminal.
+
+Redirect tty on stdin to /dev/null, tty on stdout to "nohup.out".

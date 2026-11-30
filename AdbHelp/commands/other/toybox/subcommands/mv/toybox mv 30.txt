@@ -1,0 +1,7 @@
+usage: mv [-finTv] SOURCE... DEST
+
+-f	Force copy by deleting destination file
+-i	Interactive, prompt before overwriting existing DEST
+-n	No clobber (don't overwrite DEST)
+-T	DEST always treated as file, max 2 arguments
+-v	Verbose

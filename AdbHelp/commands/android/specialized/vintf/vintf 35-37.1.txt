@@ -1,0 +1,10 @@
+vintf: dump VINTF metadata via libvintf.
+        -h, --help: Print help message.
+        -v, --verbose: Dump detailed and raw content, including kernel configurations
+        [legacy|dm|fm|dcm|fcm|ri]:
+            legacy: Print VINTF metadata.
+            dm: Print Device HAL Manifest.
+            fm: Print Framework HAL Manifest.
+            dcm: Print Device Compatibility Matrix.
+            fcm: Print Framework Compatibility Matrix.
+            ri: Print Runtime Information.

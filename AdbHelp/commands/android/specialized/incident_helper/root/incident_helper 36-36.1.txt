@@ -1,0 +1,4 @@
+incident_helper is not designed to run manually,it reads from stdin and writes to stdout, see README.md for details.
+usage: incident_helper -s SECTION
+REQUIRED:
+  -s           section id, must be positive

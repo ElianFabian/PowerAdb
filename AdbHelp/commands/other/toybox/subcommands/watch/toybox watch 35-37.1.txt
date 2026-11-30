@@ -1,0 +1,11 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: watch [-tebx] [-n SEC] COMMAND...
+
+Run COMMAND every -n seconds, showing output that fits terminal, q to quit.
+
+-n	Number of seconds between repeats (default 2.0)
+-t	Don't print header
+-e	Exit on error
+-b	Beep on command error
+-x	Exec command directly (without "sh -c")

@@ -1,0 +1,35 @@
+{
+  "requestId": "2c5b08ae1f1932c013cbe33fc30943666c5589d198b15217e110649007ffc9bf",
+  "classifications": [
+    {
+      "diffId": "6e496b9c49433818f659a2ba1cf7476f065c1c117294e9d324c407819c1fca17",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "GPU changes vkjson's documented output from Vulkan capabilities to Vulkan properties.",
+      "evidenceLines": [
+        "-  vkjson   dump Vulkan device capabilities as JSON",
+        "+  vkjson   dump Vulkan properties as JSON"
+      ]
+    },
+    {
+      "diffId": "29cd115bd312d62a1fa95efdb551ec5771f111b48fa3edbc105d3e6345cdf1d9",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "GPU adds vkprofiles support reporting while retaining vkjson.",
+      "evidenceLines": [
+        "-  vkjson   dump Vulkan properties as JSON",
+        "+  vkjson      dump Vulkan properties as JSON",
+        "+  vkprofiles  print support for select Vulkan profiles"
+      ]
+    },
+    {
+      "diffId": "9fd99c94ede7e719ba9a6cef8d7aa4f78b7a1d995cb3deb476ae61639f654c5d",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "GPU adds featureOverrides to update and output GPU service feature overrides.",
+      "evidenceLines": [
+        "+  featureOverrides  update and output gpuservice's feature overrides"
+      ]
+    }
+  ]
+}

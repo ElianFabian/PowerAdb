@@ -1,0 +1,8 @@
+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)
+
+usage: free [-bkmgt]
+
+Display the total, free and used amount of physical memory and swap space.
+
+-bkmgt	Output units (default is bytes)
+-h	Human readable (K=1024)

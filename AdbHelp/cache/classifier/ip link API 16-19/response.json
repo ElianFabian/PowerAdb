@@ -1,0 +1,18 @@
+{
+  "requestId": "b2a0152c53e500f5a71b881a1dc3e199500110c40da02ebc763e09f74e2c8e69",
+  "classifications": [
+    {
+      "diffId": "804af728fbcc5988d344dfeb6971cbfa5006861157c6105a20134d4fc8b2d844",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Makes the link device optional during add, adds group-based set/show syntax and netns-name selection, and expands supported link types and controls.",
+      "evidenceLines": [
+        "-Usage: ip link add link DEV [ name ] NAME",
+        "+Usage: ip link add [link DEV] [ name ] NAME",
+        "-       ip link set DEVICE [ { up | down } ]",
+        "+       ip link set { dev DEVICE | group DEVGROUP } [ { up | down } ]"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

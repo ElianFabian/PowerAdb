@@ -1,0 +1,15 @@
+{
+  "requestId": "8b28c736cbeeac72829a03876ac658b4cc0de34c9e919fe61de338ebd5abe2f1",
+  "classifications": [
+    {
+      "diffId": "e1628a9bf641a94aea7c31c5c74d80e59620c4a2723a1a4ded4d7c078d921e89",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "The cmd diagnostic only changes capitalization while retaining the same service-list instruction.",
+      "evidenceLines": [
+        "-cmd: no service specified; use -l to list all services",
+        "+cmd: No service specified; use -l to list all services"
+      ]
+    }
+  ]
+}

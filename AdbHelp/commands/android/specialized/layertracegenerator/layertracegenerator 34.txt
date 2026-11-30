@@ -1,0 +1,1 @@
+Usage: layertracegenerator [transaction-trace-path] [output-layers-trace-path]

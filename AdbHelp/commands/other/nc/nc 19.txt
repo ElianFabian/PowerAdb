@@ -1,0 +1,4 @@
+usage: nc [-46DdhklnrStUuvz] [-I length] [-i interval] [-O length]
+	  [-P proxy_username] [-p source_port] [-s source] [-T ToS]
+	  [-V rtable] [-w timeout] [-X proxy_protocol]
+	  [-x proxy_address[:port]] [destination] [port]

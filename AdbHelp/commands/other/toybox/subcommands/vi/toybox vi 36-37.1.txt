@@ -1,0 +1,47 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: vi [-s SCRIPT] FILE
+
+Visual text editor. Predates keyboards with standardized cursor keys.
+If you don't know how to use it, hit the ESC key, type :q! and press ENTER.
+
+-s	run SCRIPT as if typed at keyboard (like -c "source SCRIPT")
+-c	run SCRIPT of ex commands
+
+The editor is usually in one of three modes:
+
+  Hit ESC for "vi mode" where each key is a command.
+  Hit : for "ex mode" which runs command lines typed at bottom of screen.
+  Hit i (from vi mode) for "insert mode" where typing adds to the file.
+
+ex mode commands (ESC to exit ex mode):
+
+  q   Quit (exit editor if no unsaved changes)
+  q!  Quit discarding unsaved changes
+  w   Write changed contents to file (optionally to NAME argument)
+  wq  Write to file, then quit
+
+vi mode single key commands:
+  i  switch to insert mode (until next ESC)
+  u  undo last change (can be repeated)
+  a  append (move one character right, switch to insert mode)
+  A  append (jump to end of line, switch to insert mode)
+
+vi mode commands that prompt for more data on bottom line:
+  :  switch to ex mode
+  /  search forwards for regex
+  ?  search backwards for regex
+  .  repeat last command
+
+  [count][cmd][motion]
+  cmd: c d y
+  motion: 0 b e G H h j k L l M w $ f F
+
+  [count][cmd]
+  cmd: D I J O n o p x dd yy
+
+  [cmd]
+  cmd: / ? : A a i CTRL_D CTRL_B CTRL_E CTRL_F CTRL_Y \e \b
+
+  [cmd]
+  \b \e \n 'set list' 'set nolist' d $ % g v

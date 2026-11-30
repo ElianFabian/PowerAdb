@@ -1,0 +1,6 @@
+Usage: procmem [ -w | -W ] [ -p | -m ] [ -h ] pid
+    -w  Displays statistics for the working set only.
+    -W  Resets the working set of the process.
+    -p  Sort by PSS.
+    -m  Sort by mapping order (as read from /proc).
+    -h  Hide maps with no RSS.

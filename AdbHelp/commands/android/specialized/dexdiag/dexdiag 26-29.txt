@@ -1,0 +1,27 @@
+Usage: dexdiag [options] pid
+    --contains=<string>:  Display sections containing string.
+    --help:               Shows this message.
+    --verbose:            Makes displays verbose.
+L pagetype
+H Header
+S StringId
+T TypeId
+P ProtoId
+F FieldId
+M MethodId
+C ClassDef
+z CallSiteId
+Z MethodHandle
+L TypeMap
+t TypeList
+1 AnnotationSetReferenceItem
+2 AnnotationSetItem
+c ClassData
+X CodeItem
+s StringData
+D DebugInfo
+3 AnnotationItem
+E EncodedArrayItem
+4 AnnotationsDirectoryItem
+* (Executable page resident)
+. (Mapped page not resident)

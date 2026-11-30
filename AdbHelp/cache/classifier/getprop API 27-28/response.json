@@ -1,0 +1,17 @@
+{
+  "requestId": "b2ba7a6912a62d210df50274331a131431b16ab44e3480f04739c9f2505f805c",
+  "classifications": [
+    {
+      "diffId": "50935c9c2fb8674825d13dcc25c4e1d00335e29c03d6cc9d6a04629989b0c1d7",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Getprop adds -T and -Z options to display property types and contexts.",
+      "evidenceLines": [
+        "-usage: getprop [NAME [DEFAULT]]",
+        "+usage: getprop [-TZ] [NAME [DEFAULT]]",
+        "+",
+        "+-T\tShow property types instead of values"
+      ]
+    }
+  ]
+}

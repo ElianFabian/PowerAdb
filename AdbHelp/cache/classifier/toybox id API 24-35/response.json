@@ -1,0 +1,16 @@
+{
+  "requestId": "9b179af66434d3e854414cd55e9927020662a50e0380854d4bc35f90fe3c2198",
+  "classifications": [
+    {
+      "diffId": "c3ace69eeebf7581c8bef92945a5baca1976a3e9fc7603ad396057e223043fa8",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Adds optional USER operands and changes -G to select all group IDs.",
+      "evidenceLines": [
+        "+usage: id [-GZgnru] [USER...]",
+        "+-G\tShow all group IDs"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

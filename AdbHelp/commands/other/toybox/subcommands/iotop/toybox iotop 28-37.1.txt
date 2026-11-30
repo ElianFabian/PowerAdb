@@ -1,0 +1,24 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: iotop [-AaKObq] [-n NUMBER] [-d SECONDS] [-p PID,] [-u USER,]
+
+Rank processes by I/O.
+
+-A	All I/O, not just disk
+-a	Accumulated I/O (not percentage)
+-H	Show threads
+-K	Kilobytes
+-k	Fallback sort FIELDS (default -[D]IO,-ETIME,-PID)
+-m	Maximum number of tasks to show
+-O	Only show processes doing I/O
+-o	Show FIELDS (default PID,PR,USER,[D]READ,[D]WRITE,SWAP,[D]IO,COMM)
+-s	Sort by field number (0-X, default 6)
+-b	Batch mode (no tty)
+-d	Delay SECONDS between each cycle (default 3)
+-n	Exit after NUMBER iterations
+-p	Show these PIDs
+-u	Show these USERs
+-q	Quiet (no header lines)
+
+Cursor LEFT/RIGHT to change sort, UP/DOWN move list, space to force
+update, R to reverse sort, Q to exit.

@@ -1,0 +1,7 @@
+usage: sha1sum [FILE]...
+
+calculate sha1 hash for each input file, reading from stdin if none.
+Output one hash (20 hex digits) for each input file, followed by
+filename.
+
+-b	brief (hash only, no filename)

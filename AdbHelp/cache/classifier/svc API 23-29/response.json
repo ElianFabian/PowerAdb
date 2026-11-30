@@ -1,0 +1,32 @@
+{
+  "requestId": "f0aafe3d4c588fdb665a2eeba1ce29e33fd568ae48ed08b62ecd969367b97234",
+  "classifications": [
+    {
+      "diffId": "7cb8b48340a52ef7cb81aa66ff041621ead77ed42bd4d5a220ea400f4e03895d",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "svc adds the nfc service command.",
+      "evidenceLines": [
+        "+    nfc      Control NFC functions"
+      ]
+    },
+    {
+      "diffId": "150b7bf3f7a9d72b1932ccfa9fa673ad6f55d780af121408a377ea6a3b25943a",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "svc adds the bluetooth service command.",
+      "evidenceLines": [
+        "+    bluetooth    Control Bluetooth service"
+      ]
+    },
+    {
+      "diffId": "953495a4d01054a5df6f3186eb4b1d2e908441463a64a5e0d3909e74ecb52c8c",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "svc adds the system-server command.",
+      "evidenceLines": [
+        "+    system-server    System server process related command"
+      ]
+    }
+  ]
+}

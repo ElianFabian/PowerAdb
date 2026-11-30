@@ -1,0 +1,15 @@
+{
+  "requestId": "0089f509951fe5548644dada74303f1c88e031f1049ecb885999d249b95f26fc",
+  "classifications": [
+    {
+      "diffId": "1374b21ad04234bacbd68bab3b6792cf887e75b8feefefb559e337cd9b89cf17",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The default UI dump destination changes from /storage/sdcard/window_dump.xml to /sdcard/window_dump.xml.",
+      "evidenceLines": [
+        "-      /storage/sdcard/window_dump.xml",
+        "+      /sdcard/window_dump.xml"
+      ]
+    }
+  ]
+}

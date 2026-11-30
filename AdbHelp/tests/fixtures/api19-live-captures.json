@@ -1,0 +1,130 @@
+[
+  {
+    "command": "shell input",
+    "arguments": [
+      "shell",
+      "input"
+    ],
+    "capture": {
+      "output": "WARNING: linker: libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.\r\r\nUsage: input [<source>] <command> [<arg>...]\r\r\n\r\r\nThe sources are: \r\r\n      trackball\r\r\n      joystick\r\r\n      touchnavigation\r\r\n      mouse\r\r\n      keyboard\r\r\n      gamepad\r\r\n      touchpad\r\r\n      dpad\r\r\n      stylus\r\r\n      touchscreen\r\r\n\r\r\nThe commands and default sources are:\r\r\n      text <string> (Default: touchscreen)\r\r\n      keyevent [--longpress] <key code number or name> ... (Default: keyboard)\r\r\n      tap <x> <y> (Default: touchscreen)\r\r\n      swipe <x1> <y1> <x2> <y2> [duration(ms)] (Default: touchscreen)\r\r\n      press (Default: trackball)\r\r\n      roll <dx> <dy> (Default: trackball)\r\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 390,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "input"
+      ]
+    }
+  },
+  {
+    "command": "shell content",
+    "arguments": [
+      "shell",
+      "content",
+      "--help"
+    ],
+    "capture": {
+      "output": "WARNING: linker: libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.\r\r\nusage: adb shell content [subcommand] [options]\r\r\n\r\r\nusage: adb shell content insert --uri <URI> [--user <USER_ID>] --bind <BINDING> [--bind <BINDING>...]\r\r\n  <URI> a content provider URI.\r\r\n  <BINDING> binds a typed value to a column and is formatted:\r\r\n  <COLUMN_NAME>:<TYPE>:<COLUMN_VALUE> where:\r\r\n  <TYPE> specifies data type such as:\r\r\n  b - boolean, s - string, i - integer, l - long, f - float, d - double\r\r\n  Note: Omit the value for passing an empty string, e.g column:s:\r\r\n  Example:\r\r\n  # Add \"new_setting\" secure setting with value \"new_value\".\r\r\n  adb shell content insert --uri content://settings/secure --bind name:s:new_setting --bind value:s:new_value\r\r\n\r\r\nusage: adb shell content update --uri <URI> [--user <USER_ID>] [--where <WHERE>]\r\r\n  <WHERE> is a SQL style where clause in quotes (You have to escape single quotes - see example below).\r\r\n  Example:\r\r\n  # Change \"new_setting\" secure setting to \"newer_value\".\r\r\n  adb shell content update --uri content://settings/secure --bind value:s:newer_value --where \"name='new_setting'\"\r\r\n\r\r\nusage: adb shell content delete --uri <URI> [--user <USER_ID>] --bind <BINDING> [--bind <BINDING>...] [--where <WHERE>]\r\r\n  Example:\r\r\n  # Remove \"new_setting\" secure setting.\r\r\n  adb shell content delete --uri content://settings/secure --where \"name='new_setting'\"\r\r\n\r\r\nusage: adb shell content query --uri <URI> [--user <USER_ID>] [--projection <PROJECTION>] [--where <WHERE>] [--sort <SORT_ORDER>]\r\r\n  <PROJECTION> is a list of colon separated column names and is formatted:\r\r\n  <COLUMN_NAME>[:<COLUMN_NAME>...]\r\r\n  <SORT_ORDER> is the order in which rows in the result should be sorted.\r\r\n  Example:\r\r\n  # Select \"name\" and \"value\" columns from secure settings where \"name\" is equal to \"new_setting\" and sort the result by name in ascending order.\r\r\n  adb shell content query --uri content://settings/secure --projection name:value --where \"name='new_setting'\" --sort \"name ASC\"\r\r\n\r\r\nusage: adb shell content call --uri <URI> --method <METHOD> [--arg <ARG>]\r\r\n       [--extra <BINDING> ...]\r\r\n  <METHOD> is the name of a provider-defined method\r\r\n  <ARG> is an optional string argument\r\r\n  <BINDING> is like --bind above, typed data of the form <KEY>:{b,s,i,l,f,d}:<VAL>\r\r\n\r\r\n\r\r\n[ERROR] Unsupported operation: --help\r\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 375,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "content",
+        "--help"
+      ]
+    }
+  },
+  {
+    "command": "shell content",
+    "arguments": [
+      "shell",
+      "content"
+    ],
+    "capture": {
+      "output": "WARNING: linker: libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.\r\r\nusage: adb shell content [subcommand] [options]\r\r\n\r\r\nusage: adb shell content insert --uri <URI> [--user <USER_ID>] --bind <BINDING> [--bind <BINDING>...]\r\r\n  <URI> a content provider URI.\r\r\n  <BINDING> binds a typed value to a column and is formatted:\r\r\n  <COLUMN_NAME>:<TYPE>:<COLUMN_VALUE> where:\r\r\n  <TYPE> specifies data type such as:\r\r\n  b - boolean, s - string, i - integer, l - long, f - float, d - double\r\r\n  Note: Omit the value for passing an empty string, e.g column:s:\r\r\n  Example:\r\r\n  # Add \"new_setting\" secure setting with value \"new_value\".\r\r\n  adb shell content insert --uri content://settings/secure --bind name:s:new_setting --bind value:s:new_value\r\r\n\r\r\nusage: adb shell content update --uri <URI> [--user <USER_ID>] [--where <WHERE>]\r\r\n  <WHERE> is a SQL style where clause in quotes (You have to escape single quotes - see example below).\r\r\n  Example:\r\r\n  # Change \"new_setting\" secure setting to \"newer_value\".\r\r\n  adb shell content update --uri content://settings/secure --bind value:s:newer_value --where \"name='new_setting'\"\r\r\n\r\r\nusage: adb shell content delete --uri <URI> [--user <USER_ID>] --bind <BINDING> [--bind <BINDING>...] [--where <WHERE>]\r\r\n  Example:\r\r\n  # Remove \"new_setting\" secure setting.\r\r\n  adb shell content delete --uri content://settings/secure --where \"name='new_setting'\"\r\r\n\r\r\nusage: adb shell content query --uri <URI> [--user <USER_ID>] [--projection <PROJECTION>] [--where <WHERE>] [--sort <SORT_ORDER>]\r\r\n  <PROJECTION> is a list of colon separated column names and is formatted:\r\r\n  <COLUMN_NAME>[:<COLUMN_NAME>...]\r\r\n  <SORT_ORDER> is the order in which rows in the result should be sorted.\r\r\n  Example:\r\r\n  # Select \"name\" and \"value\" columns from secure settings where \"name\" is equal to \"new_setting\" and sort the result by name in ascending order.\r\r\n  adb shell content query --uri content://settings/secure --projection name:value --where \"name='new_setting'\" --sort \"name ASC\"\r\r\n\r\r\nusage: adb shell content call --uri <URI> --method <METHOD> [--arg <ARG>]\r\r\n       [--extra <BINDING> ...]\r\r\n  <METHOD> is the name of a provider-defined method\r\r\n  <ARG> is an optional string argument\r\r\n  <BINDING> is like --bind above, typed data of the form <KEY>:{b,s,i,l,f,d}:<VAL>\r\r\n\r\r\n\r\r\n[ERROR] Unsupported operation: null\r\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 332,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "content"
+      ]
+    }
+  },
+  {
+    "command": "shell svc",
+    "arguments": [
+      "shell",
+      "svc",
+      "help"
+    ],
+    "capture": {
+      "output": "WARNING: linker: libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.\r\r\nAvailable commands:\r\r\n    help     Show information about the subcommands\r\r\n    power    Control the power manager\r\r\n    data     Control mobile data connectivity\r\r\n    wifi     Control the Wi-Fi manager\r\r\n    usb      Control Usb state\r\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 344,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "svc",
+        "help"
+      ]
+    }
+  },
+  {
+    "command": "shell dumpsys",
+    "arguments": [
+      "shell",
+      "dumpsys",
+      "--help"
+    ],
+    "capture": {
+      "output": "Can't find service: --help\r\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 49,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "dumpsys",
+        "--help"
+      ]
+    }
+  },
+  {
+    "command": "shell dumpsys",
+    "arguments": [
+      "shell",
+      "dumpsys",
+      "-l"
+    ],
+    "capture": {
+      "output": "Currently running services:\r\r\n  SurfaceFlinger\r\r\n  accessibility\r\r\n  account\r\r\n  activity\r\r\n  alarm\r\r\n  android.security.keystore\r\r\n  appops\r\r\n  appwidget\r\r\n  assetatlas\r\r\n  audio\r\r\n  backup\r\r\n  battery\r\r\n  batterypropreg\r\r\n  batterystats\r\r\n  clipboard\r\r\n  commontime_management\r\r\n  connectivity\r\r\n  consumer_ir\r\r\n  content\r\r\n  country_detector\r\r\n  cpuinfo\r\r\n  dbinfo\r\r\n  device_policy\r\r\n  devicestoragemonitor\r\r\n  diskstats\r\r\n  display\r\r\n  dreams\r\r\n  drm.drmManager\r\r\n  dropbox\r\r\n  entropy\r\r\n  gfxinfo\r\r\n  hardware\r\r\n  input\r\r\n  input_method\r\r\n  iphonesubinfo\r\r\n  isms\r\r\n  location\r\r\n  lock_settings\r\r\n  media.audio_flinger\r\r\n  media.audio_policy\r\r\n  media.camera\r\r\n  media.player\r\r\n  media_router\r\r\n  meminfo\r\r\n  mount\r\r\n  netpolicy\r\r\n  netstats\r\r\n  network_management\r\r\n  notification\r\r\n  package\r\r\n  permission\r\r\n  phone\r\r\n  power\r\r\n  print\r\r\n  procstats\r\r\n  samplingprofiler\r\r\n  scheduling_policy\r\r\n  search\r\r\n  sensorservice\r\r\n  serial\r\r\n  servicediscovery\r\r\n  simphonebook\r\r\n  statusbar\r\r\n  telephony.registry\r\r\n  textservices\r\r\n  uimode\r\r\n  updatelock\r\r\n  usagestats\r\r\n  usb\r\r\n  user\r\r\n  vibrator\r\r\n  wallpaper\r\r\n  wifi\r\r\n  wifip2p\r\r\n  window\r\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 52,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "dumpsys",
+        "-l"
+      ]
+    }
+  }
+]

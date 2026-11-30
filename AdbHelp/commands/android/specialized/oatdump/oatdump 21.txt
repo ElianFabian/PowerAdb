@@ -1,0 +1,32 @@
+Usage: oatdump [options] ...
+    Example: oatdump --image=$ANDROID_PRODUCT_OUT/system/framework/boot.art
+    Example: adb shell oatdump --image=/system/framework/boot.art
+
+  --oat-file=<file.oat>: specifies an input oat filename.
+      Example: --oat-file=/system/framework/boot.oat
+
+  --image=<file.art>: specifies an input image filename.
+      Example: --image=/system/framework/boot.art
+
+  --boot-image=<file.art>: provide the image file for the boot class path.
+      Example: --boot-image=/system/framework/boot.art
+
+  --instruction-set=(arm|arm64|mips|x86|x86_64): for locating the image
+      file based on the image location set.
+      Example: --instruction-set=x86
+      Default: x86
+
+  --output=<file> may be used to send the output to a file.
+      Example: --output=/tmp/oatdump.txt
+
+  --dump:raw_mapping_table enables dumping of the mapping table.
+      Example: --dump:raw_mapping_table
+
+  --dump:raw_mapping_table enables dumping of the GC map.
+      Example: --dump:raw_gc_map
+
+  --no-dump:vmap may be used to disable vmap dumping.
+      Example: --no-dump:vmap
+
+  --no-disassemble may be used to disable disassembly.
+      Example: --no-disassemble

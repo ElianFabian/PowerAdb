@@ -1,0 +1,9 @@
+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)
+
+usage: pidof [-s] [-o omitpid[,omitpid...]] [NAME]...
+
+Print the PIDs of all processes with the given names.
+
+-s	Single shot, only return one pid
+-o	Omit PID(s)
+-x	Match shell scripts too

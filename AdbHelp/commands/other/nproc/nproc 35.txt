@@ -1,0 +1,7 @@
+Toybox 0.8.11-android multicall binary (see toybox --help)
+
+usage: nproc [--all]
+
+Print number of processors.
+
+--all	Show all processors, not just ones this task can run on

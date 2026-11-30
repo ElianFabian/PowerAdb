@@ -1,0 +1,46 @@
+{
+  "requestId": "ff26a140ac92e799ddc24a78868a52f303d9834777c654f10544d1bc90ce2762",
+  "classifications": [
+    {
+      "diffId": "420bf09deefd69a76af275e578a67bcec670f09ce0b5741e828c11f99230a238",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "log makes MESSAGE optional and documents reading stdin when it is omitted.",
+      "evidenceLines": [
+        "-usage: log [-p PRI] [-t TAG] MESSAGE...",
+        "+usage: log [-p PRI] [-t TAG] [MESSAGE...]",
+        "+Logs message (or stdin) to logcat."
+      ]
+    },
+    {
+      "diffId": "047f08e02b39f8f7c196e20714f48ec9c6577a71bb5f839b40123782b0cff345",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox version banner changes; the log usage and behavior are unchanged.",
+      "evidenceLines": [
+        "-Toybox 0.8.6-android multicall binary (see toybox --help)",
+        "+Toybox 0.8.9-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "a8ef5165d9beb1443a97004f0469f1813645662abceafe33b13f368751602901",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox version banner changes; the log usage and behavior are unchanged.",
+      "evidenceLines": [
+        "-Toybox 0.8.9-android multicall binary (see toybox --help)",
+        "+Toybox 0.8.11-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "4b2c1ff96168dc0e60306151c78a1d78fae482506502f3d55721ffdde7760859",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox version banner changes; the log usage and behavior are unchanged.",
+      "evidenceLines": [
+        "-Toybox 0.8.11-android multicall binary (see toybox --help)",
+        "+Toybox 0.8.12-android multicall binary (see toybox --help)"
+      ]
+    }
+  ]
+}

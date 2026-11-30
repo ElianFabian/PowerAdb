@@ -1,0 +1,11 @@
+Job scheduler (jobscheduler) commands:
+  help
+    Print this help text.
+
+  run [-f | --force] [-u | --user USER_ID] PACKAGE JOB_ID
+    Trigger immediate execution of a specific scheduled job.
+    Options:
+      -f or --force: run the job even if technical constraints such as
+         connectivity are not currently met
+      -u or --user: specify which user's job is to be run; the default is
+         the primary or system user

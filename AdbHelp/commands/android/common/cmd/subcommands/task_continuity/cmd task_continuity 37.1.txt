@@ -1,0 +1,8 @@
+Task Continuity Manager Service (task_continuity) commands:
+
+Available commands:
+  handoff
+    Handoff feature commands.
+
+  help
+    Print this help text.

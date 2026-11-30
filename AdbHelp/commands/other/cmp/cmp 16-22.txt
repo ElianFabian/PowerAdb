@@ -1,0 +1,1 @@
+Usage: cmp [-b] [-l] [-n count] file1 file2

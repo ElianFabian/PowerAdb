@@ -1,0 +1,5 @@
+usage: printenv [-0] [env_var...]
+
+Print environment variables.
+
+-0	Use \0 as delimiter instead of \n

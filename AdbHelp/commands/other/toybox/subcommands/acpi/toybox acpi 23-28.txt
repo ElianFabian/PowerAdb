@@ -1,0 +1,9 @@
+usage: acpi [-abctV]
+
+Show status of power sources and thermal devices.
+
+-a	show power adapters
+-b	show batteries
+-c	show cooling device state
+-t	show temperatures
+-V	show everything

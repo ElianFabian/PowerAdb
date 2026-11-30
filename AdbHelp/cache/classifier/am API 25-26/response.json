@@ -1,0 +1,16 @@
+{
+  "requestId": "86257165f759f5307115cec4e5587708f467768d88dad0a61596769b2bef055e",
+  "classifications": [
+    {
+      "diffId": "ee7be0335c25ffb9ad98ddb6cbf9ad94335990ef7357ec83534e335ac934f68e",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The help renames documented activity operations such as start to start-activity and adds multiple new operations, changing the shell am command surface.",
+      "evidenceLines": [
+        "-usage: am [subcommand] [options]",
+        "+Activity manager (activity) commands:",
+        "+  start-activity [-D] [-N] [-W] [-P <FILE>] [--start-profiler <FILE>]"
+      ]
+    }
+  ]
+}

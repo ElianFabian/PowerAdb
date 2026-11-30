@@ -1,0 +1,6 @@
+usage: mv [-finv] SOURCE... DEST"
+
+-f	force copy by deleting destination file
+-i	interactive, prompt before overwriting existing DEST
+-n	no clobber (don't overwrite DEST)
+-v	verbose

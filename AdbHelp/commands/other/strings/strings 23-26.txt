@@ -1,0 +1,7 @@
+usage: strings [-fo] [-n LEN] [FILE...]
+
+Display printable strings in a binary file
+
+-f	Precede strings with filenames
+-n	At least LEN characters form a string (default 4)
+-o	Precede strings with decimal offsets

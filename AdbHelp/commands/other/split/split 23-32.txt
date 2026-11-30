@@ -1,0 +1,10 @@
+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)
+
+usage: split [-a SUFFIX_LEN] [-b BYTES] [-l LINES] [INPUT [OUTPUT]]
+
+Copy INPUT (or stdin) data to a series of OUTPUT (or "x") files with
+alphabetically increasing suffix (aa, ab, ac... az, ba, bb...).
+
+-a	Suffix length (default 2)
+-b	BYTES/file (10, 10k, 10m, 10g...)
+-l	LINES/file (default 1000)

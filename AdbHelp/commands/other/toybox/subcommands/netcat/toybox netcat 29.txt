@@ -1,0 +1,27 @@
+usage: netcat [-46t] [-lL COMMAND...] [-u] [-wpq #] [-s addr] {IPADDR PORTNUM|-f FILENAME}
+
+Forward stdin/stdout to a file or network connection.
+
+-4	Force IPv4
+-6	Force IPv6
+-L	Listen for multiple incoming connections (server mode)
+-W	SECONDS timeout for more data on an idle connection
+-f	Use FILENAME (ala /dev/ttyS0) instead of network
+-l	Listen for one incoming connection
+-p	Local port number
+-q	Quit SECONDS after EOF on stdin, even if stdout hasn't closed yet
+-s	Local source address
+-t	Allocate tty (must come before -l or -L)
+-u	Use UDP
+-w	SECONDS timeout to establish connection
+
+Use "stty 115200 -F /dev/ttyS0 && stty raw -echo -ctlecho" with
+netcat -f to connect to a serial port.
+
+The command line after -l or -L is executed (as a child process) to handle
+each incoming connection. If blank -l waits for a connection and forwards
+it to stdin/stdout. If no -p specified, -l prints port it bound to and
+backgrounds itself (returning immediately).
+
+For a quick-and-dirty server, try something like:
+netcat -s 127.0.0.1 -p 1234 -tL /bin/bash -l

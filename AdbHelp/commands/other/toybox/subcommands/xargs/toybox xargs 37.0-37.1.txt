@@ -1,0 +1,20 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: xargs [-0Pprt] [-snE STR] [-a FILE] COMMAND...
+
+Run command line one or more times, appending arguments from stdin.
+
+If COMMAND exits with 255, don't launch another even if arguments remain.
+
+-0	Each argument is NULL terminated, no whitespace or quote processing
+-a FILE	Read arguments from FILE, don't close stdin
+-E	Stop at line matching string
+-n	Max number of arguments per command
+-o	Open tty for COMMAND's stdin (default /dev/null)
+-P	Parallel processes (default 1)
+-p	Prompt for y/n from tty before running each command
+-r	Don't run with empty input (otherwise always run command once)
+-s	Size in bytes per command line
+-t	Trace, print command line to stderr
+
+--process-slot-var NAME	Set environment variable NAME in children

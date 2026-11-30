@@ -1,0 +1,12 @@
+Copyright (C) 2007 The Android Open Source Project
+
+dexdump: [-c] [-d] [-f] [-h] [-i] [-l layout] [-m] [-t tempfile] dexfile...
+
+ -c : verify checksum and exit
+ -d : disassemble code sections
+ -f : display summary information from file header
+ -h : display file header details
+ -i : ignore checksum failures
+ -l : output layout, either 'plain' or 'xml'
+ -m : dump register maps (and nothing else)
+ -t : temp file name (defaults to /sdcard/dex-temp-*)

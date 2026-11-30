@@ -1,0 +1,3 @@
+USAGE: kcmdlinectrl get [PROPERTY]
+       kcmdlinectrl store [PROPERTY] [VALUE]
+       kcmdlinectrl update-props

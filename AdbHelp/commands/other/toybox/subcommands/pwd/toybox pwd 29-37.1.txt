@@ -1,0 +1,8 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: pwd [-L|-P]
+
+Print working (current) directory.
+
+-L	Use shell's path from $PWD (when applicable)
+-P	Print canonical absolute path

@@ -1,0 +1,17 @@
+{
+  "requestId": "764e8c924384f2c9b6a7e79850401c126f29d5cc26c3001e5fc1ccb57747597c",
+  "classifications": [
+    {
+      "diffId": "65a703a30ad4becd4f0d1c7ae31ceb223d9b8b239df835dc6acb43f24920883e",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "AppOps adds start and stop while changing existing set/get operands to accept UID and attribution arguments.",
+      "evidenceLines": [
+        "-  set [--user <USER_ID>] <PACKAGE> <OP> <MODE>",
+        "+  start [--user <USER_ID>] [--attribution <ATTRIBUTION_TAG>] <PACKAGE | UID> <OP>",
+        "+  set [--user <USER_ID>] <[--uid] PACKAGE | UID> <OP> <MODE>",
+        "+  get [--user <USER_ID>] [--attribution <ATTRIBUTION_TAG>] <PACKAGE | UID> [<OP>]"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+usage: stop [SERVICE...]
+
+Stop the given system service, or netd/surfaceflinger/zygotes.

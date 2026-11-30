@@ -1,0 +1,11 @@
+usage: mktemp [-dq] [-p DIR] [TEMPLATE]
+
+Safely create a new file "DIR/TEMPLATE" and print its name.
+
+-d	Create directory instead of file (--directory)
+-p	Put new file in DIR (--tmpdir)
+-q	Quiet, no error messages
+
+Each X in TEMPLATE is replaced with a random printable character. The
+default TEMPLATE is tmp.XXXXXX, and the default DIR is $TMPDIR if set,
+else "/tmp".

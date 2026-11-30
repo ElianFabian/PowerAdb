@@ -1,0 +1,40 @@
+{
+  "requestId": "7bd2c049bcaa53188a64e4f269c6cf91d2f0d89fb7d4d5bac7b086a435b6b138",
+  "classifications": [
+    {
+      "diffId": "b4e425234c6185179c79ad965653bd6db4409b898f0cc494b6d119931e755036",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds agent attachment, a force-GC dumpheap option, and watch-uids reporting.",
+      "evidenceLines": [
+        "+      --attach-agent <agent>: attach the given agent before binding",
+        "+  dumpheap [--user <USER_ID> current] [-n] [-g] <PROCESS> <FILE>",
+        "+  watch-uids [--oom <uid>"
+      ]
+    },
+    {
+      "diffId": "3aaeeb19244c9e1cfb4ab4f5940820aab2f3dbdad2e91aab6e9f63ae9f3ff50c",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The activity launch option changes from --stack to windowing and activity type selectors, and kill is narrowed to background processes.",
+      "evidenceLines": [
+        "-      --stack <STACK_ID>: Specify into which stack should the activity be put.",
+        "+      --windowingMode <WINDOWING_MODE>: The windowing mode to launch the activity into.",
+        "-      Kill all processes associated with the given application.",
+        "+      Kill all background processes associated with the given application."
+      ]
+    },
+    {
+      "diffId": "1526d80392ff0df6a5bc6651e3ef6d0a93b28cb0dabf3b1da305c5be8be7d066",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The combined profile form is split into separate start and stop forms, and sampling and streaming are now mutually exclusive for start.",
+      "evidenceLines": [
+        "-  profile [start|stop] [--user <USER_ID> current] [--sampling INTERVAL]",
+        "+  profile start [--user <USER_ID> current]",
+        "+          [--sampling INTERVAL | --streaming] <PROCESS> <FILE>",
+        "+  profile stop [--user <USER_ID> current] <PROCESS>"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "requestId": "975e5d8930a1670d45de99a9c77fe18376eead47b59f350349b71c3eb17ea888",
+  "classifications": [
+    {
+      "diffId": "8bfeb282e7a6d4078be5235b08be35535a7e56a78dde0c370d38f47a6493e5b9",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The settings command gains a delete operation for a namespace key.",
+      "evidenceLines": [
+        "+        settings [--user NUM] delete namespace key"
+      ]
+    }
+  ]
+}

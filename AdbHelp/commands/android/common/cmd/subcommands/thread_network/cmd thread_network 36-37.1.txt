@@ -1,0 +1,23 @@
+Thread network commands:
+  help or -h
+    Print this help text.
+  enable
+    Enables Thread radio
+  disable
+    Disables Thread radio
+  join <active-dataset-tlvs>
+    Joins a network of the given dataset
+  migrate <active-dataset-tlvs> <delay-seconds>
+    Migrate to the given network by a specific delay
+  leave
+    Leave the current network and erase datasets
+  force-stop-ot-daemon enabled | disabled
+    force stop ot-daemon service
+  get-country-code
+    Gets country code as a two-letter string
+  force-country-code enabled <two-letter code> | disabled
+    Sets country code to <two-letter code> or left for normal value
+  ot-ctl <subcommand>
+    Runs ot-ctl command
+  config [name] [value]
+    Gets the config or sets the value for a config entry

@@ -1,0 +1,94 @@
+{
+  "requestId": "8dae7fda68f5b54d73dcdcaccf28598c097b8406c303febebed3d3479f0fd176",
+  "classifications": [
+    {
+      "diffId": "78a7d43e8e2afceaa0e292b0dbc876cb51711122eef23f649cd18840251796e5",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes size [reset|WxH|WdpxHdp]; size [reset|WxH|WdpxHdp] [-d DISPLAY_ID].",
+      "evidenceLines": [
+        "-  size [reset|WxH|WdpxHdp]",
+        "+  size [reset|WxH|WdpxHdp] [-d DISPLAY_ID]"
+      ]
+    },
+    {
+      "diffId": "81125a1431019aca0b96b27e76de5abce250db18c1fadfd37791bbaaa78868e1",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes overscan [reset|LEFT,TOP,RIGHT,BOTTOM] [-d DISPLAY ID]; dump-visible-window-views.",
+      "evidenceLines": [
+        "-  overscan [reset|LEFT,TOP,RIGHT,BOTTOM] [-d DISPLAY ID]",
+        "+  dump-visible-window-views"
+      ]
+    },
+    {
+      "diffId": "2d17645622f3b45340532142942287f41b05351575dd6be4f80cefe062d12daf",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes set-user-rotation [free|lock] [-d DISPLAY_ID] [rotation]; disable-blur [true|1|false|0].",
+      "evidenceLines": [
+        "-  set-user-rotation [free|lock] [-d DISPLAY_ID] [rotation]",
+        "+  disable-blur [true|1|false|0]"
+      ]
+    },
+    {
+      "diffId": "575a242da4432e8c14fd3cad594a10755b6427a07077fc6760cc5463f3a2f0df",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds set-sandbox-display-apis [true|1|false|0]; Sets override of Display APIs getRealSize / getRealMetrics to reflect.",
+      "evidenceLines": [
+        "+  set-sandbox-display-apis [true|1|false|0]",
+        "+    Sets override of Display APIs getRealSize / getRealMetrics to reflect"
+      ]
+    },
+    {
+      "diffId": "e7a383a73a41b501ea234be67a24a9f74d73435a7a72bee860f3bae017aecf4a",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds density [reset|DENSITY] [-d DISPLAY_ID] [-u UNIQUE_ID].",
+      "evidenceLines": [
+        "+  density [reset|DENSITY] [-d DISPLAY_ID] [-u UNIQUE_ID]"
+      ]
+    },
+    {
+      "diffId": "22a3637ca4ecb28a105190e479edc0fb29c74cdd990892382b7895e48fadbc41",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes fixed-to-user-rotation [-d DISPLAY_ID] [enabled|disabled|default]; fixed-to-user-rotation [-d DISPLAY_ID] [enabled|disabled|default.",
+      "evidenceLines": [
+        "-  fixed-to-user-rotation [-d DISPLAY_ID] [enabled|disabled|default]",
+        "+  fixed-to-user-rotation [-d DISPLAY_ID] [enabled|disabled|default"
+      ]
+    },
+    {
+      "diffId": "d0d932887d8aef39961c966d64ba4344448960e0531d89535d93cacda2a8e6d8",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds set-ignore-orientation-request [-d DISPLAY_ID] [reset|true|1|false|0]; --cameraCompatAspectRatio aspectRatio.",
+      "evidenceLines": [
+        "+  set-ignore-orientation-request [-d DISPLAY_ID] [reset|true|1|false|0]",
+        "+      --cameraCompatAspectRatio aspectRatio"
+      ]
+    },
+    {
+      "diffId": "c3ca61793599c1dfbbf16bd18397312d107cc18c03df99b9311bc18715d2b1c5",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes density [reset|DENSITY] [-d DISPLAY_ID] [-u UNIQUE_ID]; density [reset|DENSITY] [-d DISPLAY_ID] [-u UNIQUE_ID] [-r].",
+      "evidenceLines": [
+        "-  density [reset|DENSITY] [-d DISPLAY_ID] [-u UNIQUE_ID]",
+        "+  density [reset|DENSITY] [-d DISPLAY_ID] [-u UNIQUE_ID] [-r]"
+      ]
+    },
+    {
+      "diffId": "c0932a22cd31808d74c9ea959753fe8c733aa5ff69d41fa50e696126d55d5056",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes --isCameraCompatSimReqOrientationTreatmentForceEnabled [true|1|false|0]; --isCameraCompatSimReqOrientationTreatmentEnabled [true|1|false|0].",
+      "evidenceLines": [
+        "-      --isCameraCompatSimReqOrientationTreatmentForceEnabled [true|1|false|0]",
+        "+      --isCameraCompatSimReqOrientationTreatmentEnabled [true|1|false|0]"
+      ]
+    }
+  ]
+}

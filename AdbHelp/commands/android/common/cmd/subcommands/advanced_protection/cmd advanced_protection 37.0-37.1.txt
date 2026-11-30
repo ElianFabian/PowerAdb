@@ -1,0 +1,10 @@
+Advanced Protection Mode commands:
+  help
+      Print this help text.
+  set-protection-enabled [true|false]
+  is-protection-enabled
+  set-usb-data-protection-enabled [true|false]
+  is-usb-data-protection-enabled
+  set-feature-provisioned [featureId]
+  set-feature-deprovisioned [featureId]
+  remove-feature-provisioning [featureId]

@@ -1,0 +1,7 @@
+Description:
+  Invoke IDL APIs.
+Usage:
+  idlcli <idl> [options] [arguments]
+Details:
+  -n <name>        Get named service, rather than default.
+  <idl>            vibrator

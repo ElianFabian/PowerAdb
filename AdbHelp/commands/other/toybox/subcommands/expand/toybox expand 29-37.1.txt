@@ -1,0 +1,12 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: expand [-t TABLIST] [FILE...]
+
+Expand tabs to spaces according to tabstops.
+
+-t	TABLIST
+
+Specify tab stops, either a single number instead of the default 8,
+or a comma separated list of increasing numbers representing tabstop
+positions (absolute, not increments) with each additional tab beyond
+that becoming one space.

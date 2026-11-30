@@ -1,0 +1,27 @@
+{
+  "requestId": "2201a4cc3ecd1354e2ddcf6fb7712cddd9bcc25f2623a9a01027c8376ce64690",
+  "classifications": [
+    {
+      "diffId": "b4d48267ac406eb29b3e4c3d1a804effc3360748248c5ac81dffa49d544dba1b",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Connectivity adds controls and queries for the OEM deny chain and background networking allow bits.",
+      "evidenceLines": [
+        "+  set-chain3-enabled [true|false]",
+        "+  get-chain3-enabled",
+        "+  set-package-networking-enabled [true|false] [package name]",
+        "+  set-background-networking-enabled-for-uid [uid] [true|false]"
+      ]
+    },
+    {
+      "diffId": "d1e4b195272bd95d3b459145d17c00a12e41559a0ab70723f7e34d0e3adad22f",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Connectivity adds log-list-update to trigger a CT log list refresh.",
+      "evidenceLines": [
+        "+  log-list-update",
+        "+    Triggers an update of the CT log list."
+      ]
+    }
+  ]
+}

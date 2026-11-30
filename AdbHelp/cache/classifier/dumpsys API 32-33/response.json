@@ -1,0 +1,16 @@
+{
+  "requestId": "775cedcbed17c0ba9ab4596c350d3b01c0cf7211dce2e7cbe5b70f10983bb0aa",
+  "classifications": [
+    {
+      "diffId": "6445acbe8b309442e597e1fad39ad2f7a20dc748ff7005d61955e3ab664cf4e5",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "dumpsys adds --clients, --dump, and --stability modes alongside the existing process and thread dump options.",
+      "evidenceLines": [
+        "+       dumpsys [-t TIMEOUT] [--priority LEVEL] [--clients] [--dump] [--pid] [--thread] [--help | -l | --skip SERVICES | SERVICE [ARGS]]",
+        "+         --clients: dump client PIDs instead of usual dump",
+        "+         --stability: dump binder stability information instead of usual dump"
+      ]
+    }
+  ]
+}

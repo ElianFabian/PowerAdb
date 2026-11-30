@@ -1,0 +1,17 @@
+{
+  "requestId": "792af112fa58373bf91f2aec800f22db71e12ce02d1c55f761d7341465aa5d27",
+  "classifications": [
+    {
+      "diffId": "71ff1af01a96cb439d5501cd8185354be11fedc2f359d2d4e4a802418da7bade",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The revised help changes operator documentation: operators are now described as integer-yielding with most requiring integer arguments, and adds regex matching details.",
+      "evidenceLines": [
+        "-Constants may be strings or integers. Comparison, logical, and regex",
+        "+All operators yield integers, and most operators expect integer arguments.",
+        "+Comparisons may alphabetically compare strings, logical operators treat a"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

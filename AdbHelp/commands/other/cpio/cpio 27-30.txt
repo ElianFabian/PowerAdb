@@ -1,0 +1,13 @@
+usage: cpio -{o|t|i|p DEST} [-v] [--verbose] [-F FILE] [--no-preserve-owner]
+       [ignored: -mdu -H newc]
+
+Copy files into and out of a "newc" format cpio archive.
+
+-F FILE	Use archive FILE instead of stdin/stdout
+-p DEST	Copy-pass mode, copy stdin file list to directory DEST
+-i	Extract from archive into file system (stdin=archive)
+-o	Create archive (stdin=list of files, stdout=archive)
+-t	Test files (list only, stdin=archive, stdout=list of files)
+-v	Verbose
+--no-preserve-owner (don't set ownership during extract)
+--trailer Add legacy trailer (prevents concatenation)

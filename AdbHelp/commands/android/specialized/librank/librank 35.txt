@@ -1,0 +1,20 @@
+Usage: librank [ -P | -L ] [ -v | -r | -p | -u | -s | -h ]
+
+Sort options:
+    -v  Sort processes by VSS.
+    -r  Sort processes by RSS.
+    -p  Sort processes by PSS.
+    -u  Sort processes by USS.
+    -o  Sort (and show) processes by oom score.
+    -s  Sort processes by swap.
+        (Default sort order is PSS.)
+    -a  Show all mappings, including stack, heap and anon.
+    -P /path  Limit libraries displayed to those in path.
+    -R  Reverse sort order (default is descending).
+    -m [r][w][x] Only list pages that exactly match permissions
+    -c  Only show cached (storage backed) pages
+    -C  Only show non-cached (ram/swap backed) pages
+    -k  Only show pages collapsed by KSM
+    -f  [raw][json][csv] Print output in the specified format.
+        (Default format is raw text.)
+    -h  Display this help screen.

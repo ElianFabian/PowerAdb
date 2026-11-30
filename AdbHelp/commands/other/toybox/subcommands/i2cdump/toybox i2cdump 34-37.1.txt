@@ -1,0 +1,8 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: i2cdump [-fy] BUS CHIP
+
+Dump i2c registers.
+
+-f	Force access to busy devices
+-y	Skip confirmation prompts (yes to all)

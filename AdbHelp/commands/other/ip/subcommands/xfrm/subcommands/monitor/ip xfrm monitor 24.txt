@@ -1,0 +1,2 @@
+Usage: ip xfrm monitor [all-nsid] [ all | OBJECTS | help ]
+OBJECTS := { acquire | expire | SA | aevent | policy | report }

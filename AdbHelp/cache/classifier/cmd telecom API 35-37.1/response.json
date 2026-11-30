@@ -1,0 +1,32 @@
+{
+  "requestId": "3d91ff39ac23278a92c097a8e3dbce85be3eea8b1ed66fcfa385c20b47004b5b",
+  "classifications": [
+    {
+      "diffId": "fc782ff1cda4c49203920dd64e71de5c24ce8884ce7a44b74a346b65fa8ad77a",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds commands to enable and disable metrics test mode.",
+      "evidenceLines": [
+        "+telecom set-metrics-test-enabled: Enable the metrics test mode."
+      ]
+    },
+    {
+      "diffId": "743d99d3f79385fed176370239f4943736df51cfcab90f96b43ca700b22a1e05",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds an override for local voicemail service.",
+      "evidenceLines": [
+        "+telecom set-local-voicemail-service: Override the local voicemail service to the specified package. To remove the override, send \"default\""
+      ]
+    },
+    {
+      "diffId": "b49b140278e978d4a26b13133132d9584fdb898bfe0e22fc516c466a6711fccb",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds an override for the OEM call screening service.",
+      "evidenceLines": [
+        "+telecom set-test-oem-call-screening-app: Override the OEM call screening service to the specified package. To remove the override, send \"default\""
+      ]
+    }
+  ]
+}

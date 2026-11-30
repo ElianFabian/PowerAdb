@@ -1,0 +1,27 @@
+{
+  "requestId": "e0cd87e33ff8f2f89043961be789b413f38bb10638aadeefb331bf5050133074",
+  "classifications": [
+    {
+      "diffId": "b0eb87dd8c467733637e97f107a51a879318c8761ecf5f9e87dab96806971824",
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "needsReview": false,
+      "evidence": "Removes the documented prefer operation for selecting mobile as the preferred data network.",
+      "evidenceLines": [
+        "-       svc data prefer",
+        "-          Set mobile as the preferred data network"
+      ]
+    },
+    {
+      "diffId": "18a13085c4f4c576a129a99bb17a960a76b471b3638da08dcd4775c2e9c80c70",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "The enable/disable usage is unchanged; the heading is rephrased and its duplicate explanatory sentence is omitted.",
+      "evidenceLines": [
+        "-Control mobile data connectivity",
+        "+Enable/Disable Mobile Data Connectivity",
+        "-         Turn mobile data on or off."
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

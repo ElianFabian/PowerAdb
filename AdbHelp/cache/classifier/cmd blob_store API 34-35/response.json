@@ -1,0 +1,15 @@
+{
+  "requestId": "055d34a09e1251579b11e385e14d473219737c305ea67cb17e057a6c68f16a99",
+  "classifications": [
+    {
+      "diffId": "de7895bc2680e5619ea74082a78fdc69b18f1db30bbfb2dcc4da4d2de03843b1",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "blob existence queries gain an optional user selector.",
+      "evidenceLines": [
+        "-query-blob-existence [-b BLOB_ID]",
+        "+query-blob-existence [-b BLOB_ID] [-u | --user USER_ID]"
+      ]
+    }
+  ]
+}

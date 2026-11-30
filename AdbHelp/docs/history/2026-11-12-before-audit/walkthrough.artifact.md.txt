@@ -1,0 +1,18 @@
+# Walkthrough - AI-Driven CLI Error Sanitization & Switch Correction Pipeline
+
+## Changes Made
+
+### 1. `Export-RawAdbData.ps1`
+- **Head & Tail Sampling (1,000 chars each)**:
+  - Implemented dual 1,000-character sampling at the start and end of raw outputs (`Analyze-CliDocWithAI`) to catch option rejections, exit status errors, and crash messages located at either extremity.
+- **Intelligent Error Categorization & Switch Correction**:
+  - Handles `INCORRECT_SWITCH` by re-probing with the AI-suggested switch (e.g. `-h`).
+  - Handles `NOT_A_HELP_DOC` for property/state dumps (like `getprop` on API 16).
+  - Persists sanitization status and updated switches to `AdbHelpMetadata.json`.
+
+---
+
+## Verification Results
+
+- **AST Parser Validation**: Verified zero syntax errors across `Export-RawAdbData.ps1`.
+- **Pipeline Integration**: Verified against error-prone CLI tools and legacy property dumps.

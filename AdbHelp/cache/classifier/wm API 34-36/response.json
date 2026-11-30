@@ -1,0 +1,29 @@
+{
+  "requestId": "f2edb3f3ca5647a5a33686865490e28b307f213f5d86f39ae0c6435c56b53f41",
+  "classifications": [
+    {
+      "diffId": "1e3ebfa96e229bc2056f0d4c0a8a4b6a9a2ac57857f4e457fe5c51553404ad44",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "wm adds accepted rotation values and letterbox controls while removing tracing and logging commands.",
+      "evidenceLines": [
+        "+  fixed-to-user-rotation [-d DISPLAY_ID] [enabled|disabled|default",
+        "+      |enabled_if_no_auto_rotation]",
+        "+      --persistentPositionForHorizontalReachability [left|center|right]",
+        "-  tracing (start | stop)"
+      ]
+    },
+    {
+      "diffId": "ada54f32a3dbe54a3d26d120855a29b7962c744204296521395057dfe2e7f401",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "wm adds reset and camera-compat options and additional display-windowing and shell operations.",
+      "evidenceLines": [
+        "+  set-ignore-orientation-request [-d DISPLAY_ID] [reset|true|1|false|0]",
+        "+      --cameraCompatAspectRatio aspectRatio",
+        "+  reset-freeze-recent-tasks",
+        "+  shell <cmd> ..."
+      ]
+    }
+  ]
+}

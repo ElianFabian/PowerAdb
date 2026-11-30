@@ -1,0 +1,21 @@
+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)
+
+usage: patch [-d DIR] [-i PATCH] [-p DEPTH] [-F FUZZ] [-Rlsu] [--dry-run] [FILE [PATCH]]
+
+Apply a unified diff to one or more files.
+
+-d	Modify files in DIR
+-i	Input patch file (default=stdin)
+-l	Loose match (ignore whitespace)
+-p	Number of '/' to strip from start of file paths (default=all)
+-R	Reverse patch
+-s	Silent except for errors
+-u	Ignored (only handles "unified" diffs)
+--dry-run Don't change files, just confirm patch applies
+
+This version of patch only handles unified diffs, and only modifies
+a file when all hunks to that file apply. Patch prints failed hunks
+to stderr, and exits with nonzero status if any hunks fail.
+
+A file compared against /dev/null (or with a date <= the epoch) is
+created/deleted as appropriate.

@@ -1,0 +1,16 @@
+usage: ulimit [-P PID] [-SHRacdefilmnpqrstuv] [LIMIT]
+
+Print or set resource limits for process number PID. If no LIMIT specified
+(or read-only -ap selected) display current value (sizes in bytes).
+Default is ulimit -P $PPID -Sf" (show soft filesize of your shell).
+
+-S  Set/show soft limit          -H  Set/show hard (maximum) limit
+-a  Show all limits              -c  Core file size
+-d  Process data segment         -e  Max scheduling priority
+-f  Output file size             -i  Pending signal count
+-l  Locked memory                -m  Resident Set Size
+-n  Number of open files         -p  Pipe buffer
+-q  Posix message queue          -r  Max Real-time priority
+-R  Realtime latency (usec)      -s  Stack size
+-t  Total CPU time (in seconds)  -u  Maximum processes (under this UID)
+-v  Virtual memory size          -P  PID to affect (default $PPID)

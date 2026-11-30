@@ -1,0 +1,5 @@
+usage: env [-i] [NAME=VALUE...] [command [option...]]
+
+Set the environment for command invocation.
+
+-i	Clear existing environment.

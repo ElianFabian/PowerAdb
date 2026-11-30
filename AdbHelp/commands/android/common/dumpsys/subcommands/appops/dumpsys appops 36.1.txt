@@ -1,0 +1,29 @@
+AppOps service (appops) dump options:
+  Default is `--op-data --restrictions`
+  -h
+    Print this help text.
+  -a, --all
+    Print all non-historical service state.
+  --[no-]op-data
+    Dump per-uid op data.
+  --[no-]restrictions
+    Dump appops restrictions (global, user, audio).
+  --[no-]watchers
+    Dump listeners for appop state changes.
+  --[no-]uid-state-changes
+    Include logs about uid state changes.
+  --history
+    Historical dump mode. Only outputs history. Incompatible with previous options
+  --include-discrete [n]
+    Include discrete ops limited to n per dimension. Use zero for no limit. Only for historical mode
+  --history-limit [n]
+    Include app ops limited to n recent records. Use zero for no limit. Only for historical mode.
+ Filter arguments (filters watcher and op state):
+  --op [OP]
+    Limit output to data associated with the given app op code.
+  --mode [MODE]
+    Limit output to data associated with the given app op mode.
+  --package [PACKAGE]
+    Limit output to data associated with the given package name.
+  --attributionTag [attributionTag]
+    Limit output to data associated with the given attribution tag.

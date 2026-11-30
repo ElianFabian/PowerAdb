@@ -1,0 +1,69 @@
+{
+  "requestId": "5462fb414328b676bee33b1e713c456aaa1460ff87df357864b93b29e20bbb82",
+  "classifications": [
+    {
+      "diffId": "da2e8a1a2d69015131b78c6a6223550b36188d50c5645ee63eb12f7f84e4e20f",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "user adds list options and a command to report system-user package whitelist problems.",
+      "evidenceLines": [
+        "+  list [-v] [-all]",
+        "+  report-system-user-package-whitelist-problems [-v | --verbose] [--critical-only] [--mode MODE]"
+      ]
+    },
+    {
+      "diffId": "296b6db9aca94a8455d95093afa630360959b4181cab106fd8e6933898600c9e",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The list options expand and --all replaces -all; whitelist terminology changes to allowlist.",
+      "evidenceLines": [
+        "-  list [-v] [-all]",
+        "+  list [-v | --verbose] [--all]",
+        "-    Reports all issues on user-type package whitelist XML files. Options:",
+        "+    Reports all issues on user-type package allowlist XML files. Options:"
+      ]
+    },
+    {
+      "diffId": "6a83dbac6f6ddafae0bca2a61c2c4692f514ce32b3ecbf28f294679a67a9f571",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "user adds system-user mode emulation and status queries for headless and visible background users.",
+      "evidenceLines": [
+        "+  set-system-user-mode-emulation [--reboot | --no-restart] <headless | full | default>",
+        "+  is-headless-system-user-mode [-v | --verbose]",
+        "+  is-user-visible [--display DISPLAY_ID] <USER_ID>",
+        "+  get-main-user"
+      ]
+    },
+    {
+      "diffId": "5e23da29f503a34f3df3682b7296028d972d6e933999dee8090bf2ce91df8e4d",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "user adds a very-verbose list option and grant-admin/revoke-admin operations.",
+      "evidenceLines": [
+        "+  list [-v | --verbose] [-V | --very-verbose] [--all]",
+        "+  grant-admin <USER_ID>",
+        "+  revoke-admin <USER_ID>"
+      ]
+    },
+    {
+      "diffId": "c06b921e35e0ff9746a90acbfefa6fce5ea2c03071b109bd120f49cd3a9c2ff7",
+      "label": "SAME-BLANK_SPACE",
+      "needsReview": false,
+      "evidence": "The only change is a blank line inserted between existing user capability entries.",
+      "evidenceLines": [
+        "+"
+      ]
+    },
+    {
+      "diffId": "f8f5ebb2e2ee76e4c3e1ca2d9ae185ec9216baff90e0ec8fbef6d280cfbac1e9",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "user adds set-quiet-mode to enable or disable quiet mode for a user.",
+      "evidenceLines": [
+        "+  set-quiet-mode <USER_ID> <true|false>",
+        "+    Enables or disables quiet mode for the given user."
+      ]
+    }
+  ]
+}

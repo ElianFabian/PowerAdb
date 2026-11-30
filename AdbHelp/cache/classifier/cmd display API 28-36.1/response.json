@@ -1,0 +1,65 @@
+{
+  "requestId": "aa824019aec6f8d79d3b5892b0faa6f2b901b84184a8d1dfb65b487ce235970a",
+  "classifications": [
+    {
+      "diffId": "172104f29b9ac03f2e3741bf18cd882bd928ad4d050f2a8592f805f29c11248c",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds ab-logging-enable; Enable auto-brightness logging..",
+      "evidenceLines": [
+        "+  ab-logging-enable",
+        "+    Enable auto-brightness logging."
+      ]
+    },
+    {
+      "diffId": "c241d32e11c6a6a6f28adf46a3a4352f51dbd1c9b8108da0aaa7b5ed239e1204",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds dmd-logging-enable; Enable display mode director logging..",
+      "evidenceLines": [
+        "+  dmd-logging-enable",
+        "+    Enable display mode director logging."
+      ]
+    },
+    {
+      "diffId": "d027cde711e342627255596748760708fc02f5563c5ba8dc7a3374edc81394b1",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds set-user-preferred-display-mode WIDTH HEIGHT REFRESH-RATE DISPLAY_ID (optional); Sets the user preferred display mode which has fields WIDTH, HEIGHT and REFRESH-RATE. If DISPLAY_ID is passed, the mode .",
+      "evidenceLines": [
+        "+  set-user-preferred-display-mode WIDTH HEIGHT REFRESH-RATE DISPLAY_ID (optional)",
+        "+    Sets the user preferred display mode which has fields WIDTH, HEIGHT and REFRESH-RATE. If DISPLAY_ID is passed, the mode change is applied to displaywith id = DISPLAY_ID, else mode change is applied globally."
+      ]
+    },
+    {
+      "diffId": "9c0041d03ca15f52dd8ab2951910e904b0588573b6c248e0bfbcf26bd00101d7",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds show-notification NOTIFICATION_TYPE; Show notification for one of the following types: on-hotplug-error, on-link-training-failure, on-cable-dp-incapable.",
+      "evidenceLines": [
+        "+  show-notification NOTIFICATION_TYPE",
+        "+    Show notification for one of the following types: on-hotplug-error, on-link-training-failure, on-cable-dp-incapable"
+      ]
+    },
+    {
+      "diffId": "11c6fc40620e39afb63d543dd9d1c5005962a8b2ad8241ac8146081bc80b8b4a",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds power-reset DISPLAY_ID; Turn the DISPLAY_ID power to a state the display supposed to have..",
+      "evidenceLines": [
+        "+  power-reset DISPLAY_ID",
+        "+    Turn the DISPLAY_ID power to a state the display supposed to have."
+      ]
+    },
+    {
+      "diffId": "d0165a13ae1c3f7c4e99f827ca436c6fdcb32627445d8057119f71bc3d601769",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes set-brightness BRIGHTNESS; get-brightness [--id DISPLAY_ID] [--unit UNIT].",
+      "evidenceLines": [
+        "-  set-brightness BRIGHTNESS",
+        "+  get-brightness [--id DISPLAY_ID] [--unit UNIT]"
+      ]
+    }
+  ]
+}

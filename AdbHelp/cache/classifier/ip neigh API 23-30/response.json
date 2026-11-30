@@ -1,0 +1,17 @@
+{
+  "requestId": "cc8458871bab7d7cd45dfe92c117bc0f152b58b0deff26c9a50b9ba9d8b9e771",
+  "classifications": [
+    {
+      "diffId": "904c04b9ae4cf3aca468d2dc3271e96b7ded69d5c8400ff0c92f4944808b668a",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The neighbor show/flush syntax adds proxy and vrf filters, and the documented NUD states are expanded.",
+      "evidenceLines": [
+        "+       ip neigh { show | flush } [ proxy ] [ to PREFIX ] [ dev DEV ] [ nud STATE ]",
+        "+                                 [ vrf NAME ]",
+        "+STATE := { permanent | noarp | stale | reachable | none |"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

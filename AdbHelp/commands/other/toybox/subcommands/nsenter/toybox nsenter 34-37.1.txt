@@ -1,0 +1,22 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: nsenter [-t pid] [-F] [-i] [-m] [-n] [-p] [-u] [-U] COMMAND...
+
+Run COMMAND in an existing (set of) namespace(s).
+
+-a	Enter all supported namespaces (--all)
+-F	don't fork, even if -p is used (--no-fork)
+-t	PID to take namespaces from    (--target)
+
+The namespaces to switch are:
+
+-C	Control groups (--cgroup)
+-i	SysV IPC: message queues, semaphores, shared memory (--ipc)
+-m	Mount/unmount tree (--mount)
+-n	Network address, sockets, routing, iptables (--net)
+-p	Process IDs and init, will fork unless -F is used (--pid)
+-u	Host and domain names (--uts)
+-U	UIDs, GIDs, capabilities (--user)
+
+If -t isn't specified, each namespace argument must provide a path
+to a namespace file, ala "-i=/proc/$PID/ns/ipc"

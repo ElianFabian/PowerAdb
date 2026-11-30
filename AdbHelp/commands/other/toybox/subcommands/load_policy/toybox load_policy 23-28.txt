@@ -1,0 +1,3 @@
+usage: load_policy FILE
+
+Load the specified policy file.

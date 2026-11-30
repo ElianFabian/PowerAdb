@@ -1,0 +1,4 @@
+usage: pkill [-l SIGNAL] [PATTERN]
+
+-l	SIGNAL to send
+-V	verbose

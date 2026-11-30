@@ -1,0 +1,63 @@
+usage: ps [-AadeflnwZ] [-gG GROUP,] [-k FIELD,] [-o FIELD,] [-p PID,] [-t TTY,] [-uU USER,]
+
+List processes.
+
+Which processes to show (selections may be comma separated lists):
+
+-A	All processes
+-a	Processes with terminals that aren't session leaders
+-d	All processes that aren't session leaders
+-e	Same as -A
+-g	Belonging to GROUPs
+-G	Belonging to real GROUPs (before sgid)
+-p	PIDs (--pid)
+-P	Parent PIDs (--ppid)
+-s	In session IDs
+-t	Attached to selected TTYs
+-u	Owned by USERs
+-U	Owned by real USERs (before suid)
+
+Output modifiers:
+
+-k	Sort FIELDs in +increasing or -decreasting order (--sort)
+-M	Measure field widths (expanding as necessary)
+-n	Show numeric USER and GROUP
+-w	Wide output (don't truncate at terminal width)
+
+Which FIELDs to show. (Default = -o PID,TTY,TIME,CMD)
+
+-f	Full listing (-o USER:8=UID,PID,PPID,C,STIME,TTY,TIME,CMD)
+-l	Long listing (-o F,S,UID,PID,PPID,C,PRI,NI,ADDR,SZ,WCHAN,TTY,TIME,CMD)
+-o	Output FIELDs instead of defaults, each with optional :size and =title
+-O  Add FIELDS to defaults
+-Z	Include LABEL
+
+Available -o FIELDs:
+
+  ADDR  Instruction pointer               ARGS    Command line (argv[] -path)
+  CMD   COMM without -f, ARGS with -f     CMDLINE Command line (argv[])
+  COMM  Original command name             COMMAND Original command path
+  CPU   Which processor running on        ETIME   Elapsed time since PID start
+  F     Flags (1=FORKNOEXEC 4=SUPERPRIV)  GID     Group id
+  GROUP Group name                        LABEL   Security label
+  MAJFL Major page faults                 MINFL   Minor page faults
+  NAME  Command name (argv[0])            NI      Niceness (lower is faster)
+  PCPU  Percentage of CPU time used       PGID    Process Group ID
+  PID   Process ID                        PPID    Parent Process ID
+  PRI   Priority (higher is faster)       PSR     Processor last executed on
+  RGID  Real (before sgid) group ID       RGROUP  Real (before sgid) group name
+  RSS   Resident Set Size (pages in use)  RTPRIO  Realtime priority
+  RUID  Real (before suid) user ID        RUSER   Real (before suid) user name
+  S     Process state:
+        R (running) S (sleeping) D (device I/O) T (stopped)  t (traced)
+        Z (zombie)  X (deader)   x (dead)       K (wakekill) W (waking)
+  SCHED Scheduling policy (0=other, 1=fifo, 2=rr, 3=batch, 4=iso, 5=idle)
+  STAT  Process state (S) plus:
+        < high priority          N low priority L locked memory
+        s session leader         + foreground   l multithreaded
+  STIME Start time of process in hh:mm (size :19 shows yyyy-mm-dd hh:mm:ss)
+  SZ    Memory Size (4k pages needed to completely swap out process)
+  TIME  CPU time consumed                 TTY     Controlling terminal
+  UID   User id                           USER    User name
+  VSZ   Virtual memory size (1k units)    %VSZ    VSZ as % of physical memory
+  WCHAN Waiting in kernel for

@@ -1,0 +1,15 @@
+{
+  "requestId": "e566cec563a2a54cf7ea58addb2185bb6463d08523abdfa17b688d7945949b0d",
+  "classifications": [
+    {
+      "diffId": "935ac7bf1b7f023793ab6a2eeb828907c851521250bc373aed4fada7f7acc455",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "set-device-owner gains the optional --device-owner-only argument.",
+      "evidenceLines": [
+        "-  set-device-owner [ --user <USER_ID> | current *EXPERIMENTAL* ] [ --name <NAME> ] <COMPONENT>",
+        "+  set-device-owner [ --user <USER_ID> | current *EXPERIMENTAL* ] [ --name <NAME> ] [ --device-owner-only ]<COMPONENT>"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)
+
+usage: tty [-s]
+
+Show filename of terminal connected to stdin.
+
+Prints "not a tty" and exits with nonzero status if no terminal
+is connected to stdin.
+
+-s	Silent, exit code only

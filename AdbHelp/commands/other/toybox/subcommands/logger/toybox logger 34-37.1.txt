@@ -1,0 +1,9 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: logger [-s] [-t TAG] [-p [FACILITY.]PRIORITY] [MESSAGE...]
+
+Log message (or stdin) to syslog.
+
+-s	Also write message to stderr
+-t	Use TAG instead of username to identify message source
+-p	Specify PRIORITY with optional FACILITY. Default is "user.notice"

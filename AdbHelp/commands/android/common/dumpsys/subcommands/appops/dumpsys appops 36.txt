@@ -1,0 +1,19 @@
+AppOps service (appops) dump options:
+  -h
+    Print this help text.
+  --op [OP]
+    Limit output to data associated with the given app op code.
+  --mode [MODE]
+    Limit output to data associated with the given app op mode.
+  --package [PACKAGE]
+    Limit output to data associated with the given package name.
+  --attributionTag [attributionTag]
+    Limit output to data associated with the given attribution tag.
+  --include-discrete [n]
+    Include discrete ops limited to n per dimension. Use zero for no limit.
+  --watchers
+    Only output the watcher sections.
+  --history
+    Only output history.
+  --uid-state-changes
+    Include logs about uid state changes.

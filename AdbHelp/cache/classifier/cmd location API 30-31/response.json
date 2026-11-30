@@ -1,0 +1,16 @@
+{
+  "requestId": "2cc436495240e39f2101cb250f6b5550d3a992ae686fb0ab6716b2818c3428bf",
+  "classifications": [
+    {
+      "diffId": "3bc75f7f0d9854e3c43093fcb6df9061e9b5a3786f497fb31dd953b98acf61e4",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Adds a location-enabled query and a suite of test-provider controls, while changing the set command syntax.",
+      "evidenceLines": [
+        "-  set-location-enabled [--user <USER_ID>] true|false",
+        "+  is-location-enabled [--user <USER_ID>]",
+        "+    add-test-provider <PROVIDER> [--requiresNetwork] [--requiresSatellite]"
+      ]
+    }
+  ]
+}

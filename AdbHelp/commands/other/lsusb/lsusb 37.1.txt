@@ -1,0 +1,9 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: lsusb [-vti]
+
+List USB hosts/devices.
+
+-v	Verbose
+-t	Tree format
+-i	ID database (default /etc/usb.ids[.gz])

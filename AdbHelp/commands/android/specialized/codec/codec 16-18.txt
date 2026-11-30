@@ -1,0 +1,4 @@
+usage: codec [-a] use audio
+		[-v] use video
+		[-p] playback
+		[-S] allocate buffers from a surface

@@ -1,0 +1,5 @@
+usage: setsid [-t] command [args...]
+
+Run process in a new session.
+
+-t	Grab tty (become foreground process, receiving keyboard signals)

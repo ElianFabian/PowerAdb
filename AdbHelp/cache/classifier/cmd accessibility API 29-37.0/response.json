@@ -1,0 +1,58 @@
+{
+  "requestId": "b5df53f4d2b9b9e55a88096c2e4433211912b92754d4c802815bd8953e7e3be2",
+  "classifications": [
+    {
+      "diffId": "82ab8f7584014419bedbd6d70c87f0aedd90a6a4a71a4cc5bd86cb7924679b93",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Accessibility adds call-system-action with an action ID.",
+      "evidenceLines": [
+        "+  call-system-action <ACTION_ID>",
+        "+    Calls the system action with the given action id."
+      ]
+    },
+    {
+      "diffId": "c4bd386bfbab8693004276ca63b33bd2d63f3b20983985cb48554e6a731977ee",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Accessibility adds start-trace and stop-trace commands for debug tracing.",
+      "evidenceLines": [
+        "+  start-trace",
+        "+  stop-trace"
+      ]
+    },
+    {
+      "diffId": "d075ed21bdc887f9f8abebdd51b967a241c48b770d6877dd7db6a4858fe14876",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Accessibility adds optional -t logging-type filters to start-trace while preserving the no-option full-trace form.",
+      "evidenceLines": [
+        "-  start-trace",
+        "+  start-trace [-t LOGGING_TYPE [LOGGING_TYPE...]]",
+        "+    Start the debug tracing. If no option is present, full trace will be"
+      ]
+    },
+    {
+      "diffId": "26e62062d9a6357153effa5689bddf6fd4c81cff420c37afb56b8f1fde77eac9",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Accessibility adds check-hidraw and replaces the documented IWindowMagnificationConnection trace names with IMagnificationConnection names.",
+      "evidenceLines": [
+        "-            IWindowMagnificationConnection",
+        "+            IMagnificationConnection",
+        "-            IWindowMagnificationConnectionCallback",
+        "+            IMagnificationConnectionCallback"
+      ]
+    },
+    {
+      "diffId": "69e4e692c825cb50235447de4d834c7d26cb4f88088df3f7f1c0b408765a10a3",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Accessibility adds dump to dump accessibility system state.",
+      "evidenceLines": [
+        "+  dump",
+        "+    Dump accessibility system state. Identical to 'dumpsys accessibility'."
+      ]
+    }
+  ]
+}

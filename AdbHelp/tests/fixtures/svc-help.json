@@ -1,0 +1,73 @@
+[
+  {
+    "name": "shell svc 16-23.txt",
+    "origin": "historical-reference",
+    "sourceCommit": "8454f4fde006b3923b08ca14e85c2fcef6ab67e8",
+    "sourcePath": "AdbHelp/commands/shell svc/shell svc 16-23.txt",
+    "text": "Available commands:\n    help     Show information about the subcommands\n    power    Control the power manager\n    data     Control mobile data connectivity\n    wifi     Control the Wi-Fi manager\n    usb      Control Usb state\n",
+    "expectedNames": [
+      "power",
+      "data",
+      "wifi",
+      "usb"
+    ]
+  },
+  {
+    "name": "shell svc 24-26.txt",
+    "origin": "historical-reference",
+    "sourceCommit": "8454f4fde006b3923b08ca14e85c2fcef6ab67e8",
+    "sourcePath": "AdbHelp/commands/shell svc/shell svc 24-26.txt",
+    "text": "Available commands:\n    help         Show information about the subcommands\n    power        Control the power manager\n    data         Control mobile data connectivity\n    wifi         Control the Wi-Fi manager\n    usb          Control Usb state\n    nfc          Control NFC functions\n",
+    "expectedNames": [
+      "power",
+      "data",
+      "wifi",
+      "usb",
+      "nfc"
+    ]
+  },
+  {
+    "name": "shell svc 27-28.txt",
+    "origin": "historical-reference",
+    "sourceCommit": "8454f4fde006b3923b08ca14e85c2fcef6ab67e8",
+    "sourcePath": "AdbHelp/commands/shell svc/shell svc 27-28.txt",
+    "text": "Available commands:\n    help         Show information about the subcommands\n    power        Control the power manager\n    data         Control mobile data connectivity\n    wifi         Control the Wi-Fi manager\n    usb          Control Usb state\n    nfc          Control NFC functions\n    bluetooth    Control Bluetooth service\n",
+    "expectedNames": [
+      "power",
+      "data",
+      "wifi",
+      "usb",
+      "nfc",
+      "bluetooth"
+    ]
+  },
+  {
+    "name": "shell svc 29-35.txt",
+    "origin": "historical-reference",
+    "sourceCommit": "8454f4fde006b3923b08ca14e85c2fcef6ab67e8",
+    "sourcePath": "AdbHelp/commands/shell svc/shell svc 29-35.txt",
+    "text": "Available commands:\n    help             Show information about the subcommands\n    power            Control the power manager\n    data             Control mobile data connectivity\n    wifi             Control the Wi-Fi manager\n    usb              Control Usb state\n    nfc              Control NFC functions\n    bluetooth        Control Bluetooth service\n    system-server    System server process related command\n",
+    "expectedNames": [
+      "power",
+      "data",
+      "wifi",
+      "usb",
+      "nfc",
+      "bluetooth",
+      "system-server"
+    ]
+  },
+  {
+    "name": "shell svc 36.0-37.1.txt",
+    "origin": "historical-reference",
+    "sourceCommit": "8454f4fde006b3923b08ca14e85c2fcef6ab67e8",
+    "sourcePath": "AdbHelp/commands/shell svc/shell svc 36.0-37.1.txt",
+    "text": "Available commands:\n    help             Show information about the subcommands\n    power            Control the power manager\n    usb              Control Usb state\n    nfc              Control NFC functions\n    system-server    System server process related command\n",
+    "expectedNames": [
+      "power",
+      "usb",
+      "nfc",
+      "system-server"
+    ]
+  }
+]

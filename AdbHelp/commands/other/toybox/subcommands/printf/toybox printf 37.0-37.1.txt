@@ -1,0 +1,6 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: printf FORMAT [ARGUMENT...]
+
+Format and print ARGUMENT(s) according to FORMAT, using C printf syntax
+(% escapes for cdeEfgGiosuxX, \ escapes for abefnrtv0 or \OCTAL or \xHEX).

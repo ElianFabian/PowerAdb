@@ -1,0 +1,8 @@
+Toybox 0.8.11-android multicall binary (see toybox --help)
+
+usage: getconf -a [PATH] | -l | NAME [PATH]
+
+Get system configuration values. Values from pathconf(3) require a path.
+
+-a	Show all (defaults to "/" if no path given)
+-l	List available value names (grouped by source)

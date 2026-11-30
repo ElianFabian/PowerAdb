@@ -1,0 +1,3 @@
+usage: fallocate [-l size] file
+
+Tell the filesystem to allocate space for a file.

@@ -1,0 +1,63 @@
+{
+  "requestId": "b6939cc991d475eb4e90626e87d9c3ae4f7317c7e148a4d6883ab361371d505b",
+  "classifications": [
+    {
+      "diffId": "37cd378560ad524a27835c4fc89f25622de27d91f1156426497805ea46ea6260",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Autofill adds get and set commands for visible datasets, full-screen mode, field scores, and instant-service binding.",
+      "evidenceLines": [
+        "+  get max_visible_datasets",
+        "+    Gets the maximum number of visible datasets in the UI.",
+        "+",
+        "+  get full_screen_mode"
+      ]
+    },
+    {
+      "diffId": "7064a55ccd034bd01b11d8130fa1647b344172474d087f9b17ee2f683f132a3d",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Autofill adds commands to set temporary augmented services and query or change default augmented-service state.",
+      "evidenceLines": [
+        "+  set temporary-augmented-service USER_ID [COMPONENT_NAME DURATION]",
+        "+    Temporarily (for DURATION ms) changes the augmented autofill service implementation.",
+        "+    To reset, call with just the USER_ID argument.",
+        "+"
+      ]
+    },
+    {
+      "diffId": "da96cd3c9e33e75b7080d20c318d7dfe086e81006f449d87d7690d46bdf033ec",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Autofill adds saved-password-count retrieval.",
+      "evidenceLines": [
+        "+  get saved-password-count",
+        "+    Gets the number of saved passwords in the current service.",
+        "+"
+      ]
+    },
+    {
+      "diffId": "8dff9651ce1946048d20353b21ee9bee7ec65f1f8bba8871576ae4787dc21e39",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Autofill adds a command to set a temporary detection service.",
+      "evidenceLines": [
+        "+  set temporary-detection-service USER_ID [COMPONENT_NAME DURATION]",
+        "+    Temporarily (for DURATION ms) changes the autofill detection service implementation.",
+        "+    To reset, call with [COMPONENT_NAME 0].",
+        "+"
+      ]
+    },
+    {
+      "diffId": "40fbe8d2c4b65ab0080144b78f96893cea55a798a0dabd522b26ca03e92c8db3",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Autofill adds flags to print autofill-related feature flags.",
+      "evidenceLines": [
+        "+",
+        "+  flags",
+        "+    Prints out all autofill related flags."
+      ]
+    }
+  ]
+}

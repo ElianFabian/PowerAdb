@@ -1,0 +1,5 @@
+usage: rmdir [-p] [dirname...]
+
+Remove one or more directories.
+
+-p	Remove path.

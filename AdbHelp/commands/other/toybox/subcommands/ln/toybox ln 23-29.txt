@@ -1,0 +1,9 @@
+usage: ln [-sfnv] [FROM...] TO
+
+Create a link between FROM and TO.
+With only one argument, create link in current directory.
+
+-s	Create a symbolic link
+-f	Force the creation of the link, even if TO already exists
+-n	Symlink at destination treated as file
+-v	Verbose

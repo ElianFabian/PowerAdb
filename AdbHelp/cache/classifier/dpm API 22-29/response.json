@@ -1,0 +1,50 @@
+{
+  "requestId": "994da72ed4bb6c2215483d539decf7f885f8d896304fef31b3c7cb5002f7ddd7",
+  "classifications": [
+    {
+      "diffId": "2dbc620cdb12ac0b194a5ed945443a884427cdff20a295535ee9334da1603671",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Dpm changes set-profile-owner from a positional user ID to an optional --user argument.",
+      "evidenceLines": [
+        "-usage: dpm set-profile-owner <COMPONENT> <USER_ID>",
+        "+usage: dpm set-profile-owner [ --user <USER_ID> ] <COMPONENT>"
+      ]
+    },
+    {
+      "diffId": "050899a8558ee2455f82167a0fcf1e1d2e54b4ad0ae16073a9a70eeb9889b60a",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Dpm adds remove-active-admin and changes owner command syntax with user and name options.",
+      "evidenceLines": [
+        "-usage: dpm set-active-admin [ --user <USER_ID> ] <COMPONENT>",
+        "-usage: dpm set-device-owner <COMPONENT>",
+        "-usage: dpm set-profile-owner [ --user <USER_ID> ] <COMPONENT>",
+        "+usage: dpm set-active-admin [ --user <USER_ID> | current ] <COMPONENT>"
+      ]
+    },
+    {
+      "diffId": "0a44d238238d488f9db6b8e725d91c45359ecc107c28b6588f942a22da5d3411",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Dpm adds clear-freeze-period-record and force-security-logs operations.",
+      "evidenceLines": [
+        "-dpm remove-active-admin: Disables an active admin, the admin must have declared android:testOnly in the application in its manifest. This will also remove device and profile owners",
+        "+dpm remove-active-admin: Disables an active admin, the admin must have declared android:testOnly in the application in its manifest. This will also remove device and profile owners.",
+        "+",
+        "+dpm clear-freeze-period-record: clears framework-maintained record of past freeze periods that the device went through. For use during feature development to prevent triggering restriction on setting freeze periods."
+      ]
+    },
+    {
+      "diffId": "8681598d28bc12562e1bf3833a9402d711f4417a197db765d9960e618d155cb5",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Dpm adds force-network-logs and grant-profile-owner-device-ids-access operations.",
+      "evidenceLines": [
+        "+dpm force-network-logs: makes all network logs available to the DPC and triggers DeviceAdminReceiver.onNetworkLogsAvailable() if needed.",
+        "+",
+        "+usage: dpm grant-profile-owner-device-ids-access: [ --user <USER_ID> | current ] <COMPONENT>"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "requestId": "56f049011446286891995dd23e047955b4351a242937b8530473093d0ca72599",
+  "classifications": [
+    {
+      "diffId": "8b20f613b4804caa3b42c7957bfa9c6d790b83c9d566fadc9cd94665c8d161d8",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The help adds bug-report capture but removes the rotate option, while clarifying bit-rate units and accepted forms.",
+      "evidenceLines": [
+        "+--bugreport",
+        "---rotate",
+        "+    Set the video bit rate, in bits per second.  Value may be specified as"
+      ]
+    }
+  ]
+}

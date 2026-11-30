@@ -1,0 +1,24 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: expr ARG1 OPERATOR ARG2...
+
+Evaluate expression and print result. For example, "expr 1 + 2" prints "3".
+
+The supported operators are (grouped from highest to lowest priority):
+
+  ( )    :    * / %    + -    != <= < >= > =    &    |
+
+Each constant and operator must be a separate command line argument.
+All operators are infix, requiring a value on each side of the operator.
+Operators of the same priority are evaluated left to right. Parentheses
+elevate the priority of expression they contain. The & and | operators
+are logical (not bitwise).
+
+All operators yield integers, and most operators expect integer arguments.
+Comparisons may alphabetically compare strings, logical operators treat a
+blank string as false and nonblank as true, and the regex operator
+(str : pattern) yields the initial number of matching bytes. (So
+"abc : ab" is 2, but "abc : bc" is 0.)
+
+Calling expr from a command shell requires a lot of \( or '*' escaping
+to avoid interpreting shell control characters, vs the shell's "$((1+6/3))".

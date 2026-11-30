@@ -1,0 +1,11 @@
+usage: pgrep [-flnovx] [-s SID|-P PPID|PATTERN]
+       pkill [-l|-SIGNAL] [-fnovx] [-s SID|-P PPID|PATTERN]
+
+-l  Show command name too / List all signals
+-f  Match against entire command line
+-n  Show/Signal the newest process only
+-o  Show/Signal the oldest process only
+-v  Negate the match
+-x  Match whole name (not substring)
+-s  Match session ID (0 for current)
+-P  Match parent process ID

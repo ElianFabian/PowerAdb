@@ -1,0 +1,38 @@
+{
+  "requestId": "7fde380ce95f5539aeac06d786b852d61d4448cb8259aeb75ba2160c9cb5cd1f",
+  "classifications": [
+    {
+      "diffId": "c3c41f27c1359ef69c9ad1dd13176db170e976e039f3846e2e2159912ccd0867",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The splash-screen option is renamed from --splashscreen-icon to --splashscreen-show-icon, while new status and tracing operations are added.",
+      "evidenceLines": [
+        "-      --splashscreen-icon: Show the splash screen icon on launch.",
+        "+      --splashscreen-show-icon: Show the splash screen icon on launch.",
+        "+  isfrozen <PROCESS>"
+      ]
+    },
+    {
+      "diffId": "450e14381cde57612aa22742cb772c4c6fbb5e310fe93967c7a3e02b5305ec92",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds profiler flags and a memory-limiter command with status, ignore, and manual limit controls.",
+      "evidenceLines": [
+        "+      --flags<FLAGS> Specify the bit mask of flags to pass",
+        "+  memory-limiter <SUBCOMMAND>",
+        "+      manual <PID> <PERCENT|none>: set a manual memory limit for a process."
+      ]
+    },
+    {
+      "diffId": "38506887a48840e1e2bbb5c0dd868e71ef4b86a719ac5331d64eaa22eda33a57",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The manual memory limit operand changes from a percentage to an absolute MB value or max, and secure-layer-notification is added.",
+      "evidenceLines": [
+        "-      manual <PID> <PERCENT|none>: set a manual memory limit for a process.",
+        "+      manual <PID> <MB|max|none>: set a manual memory limit for a process.",
+        "+  secure-layer-notification [--task <TASK_ID>] [--uid <OWNER_UID>]"
+      ]
+    }
+  ]
+}

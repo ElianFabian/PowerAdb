@@ -1,0 +1,25 @@
+{
+  "apiLevel": "35",
+  "avdName": "Pixel_8_Pro_API_35",
+  "buildFingerprint": "google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.036/12592187:user/release-keys",
+  "capture": {
+    "output": "Available commands:\r\n    help             Show information about the subcommands\r\n    power            Control the power manager\r\n    usb              Control Usb state\r\n    nfc              Control NFC functions\r\n    system-server    System server process related command\r\n",
+    "localError": "",
+    "exitCode": 0,
+    "timedOut": false,
+    "incomplete": false,
+    "durationMs": 1609,
+    "serialNumber": "emulator-5580",
+    "arguments": [
+      "shell",
+      "svc",
+      "help"
+    ]
+  },
+  "expectedNames": [
+    "power",
+    "usb",
+    "nfc",
+    "system-server"
+  ]
+}

@@ -1,0 +1,15 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: install [-dDpsv] [-o USER] [-g GROUP] [-m MODE] [-t TARGET] [SOURCE...] [DEST]
+
+Copy files and set attributes.
+
+-d	Act like mkdir -p
+-D	Create leading directories for DEST
+-g	Make copy belong to GROUP
+-m	Set permissions to MODE
+-o	Make copy belong to USER
+-p	Preserve timestamps
+-s	Call "strip -p"
+-t	Copy files to TARGET dir (no DEST)
+-v	Verbose

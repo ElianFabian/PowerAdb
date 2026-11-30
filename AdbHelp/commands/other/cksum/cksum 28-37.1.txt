@@ -1,0 +1,12 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: cksum [-HIPLN] [FILE...]
+
+For each file, output crc32 checksum value, length and name of file.
+If no files listed, copy from stdin.  Filename "-" is a synonym for stdin.
+
+-H	Hexadecimal checksum (defaults to decimal)
+-I	Skip post-inversion
+-P	Pre-inversion
+-L	Little endian (defaults to big endian)
+-N	Do not include length in CRC calculation (or output)

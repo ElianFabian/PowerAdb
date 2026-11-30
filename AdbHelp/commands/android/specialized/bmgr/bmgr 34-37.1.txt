@@ -1,0 +1,106 @@
+usage: bmgr [--user <userId>] [backup|restore|list|transport|run]
+       bmgr backup PACKAGE
+       bmgr enable BOOL
+       bmgr enabled
+       bmgr list transports [-c]
+       bmgr list sets
+       bmgr transport WHICH|-c WHICH_COMPONENT
+       bmgr restore TOKEN [--monitor|--monitor-verbose]
+       bmgr restore TOKEN PACKAGE... [--monitor|--monitor-verbose]
+       bmgr run
+       bmgr wipe TRANSPORT PACKAGE
+       bmgr fullbackup PACKAGE...
+       bmgr backupnow [--monitor|--monitor-verbose] --all|PACKAGE...
+       bmgr cancel backups
+       bmgr init TRANSPORT...
+       bmgr activate BOOL
+       bmgr activated
+       bmgr autorestore BOOL
+       bmgr scheduling BOOL
+
+The '--user' option specifies the user on which the operation is run.
+It must be the first argument before the operation.
+The default value is 0 which is the system user.
+
+The 'backup' command schedules a backup pass for the named package.
+Note that the backup pass will effectively be a no-op if the package
+does not actually have changed data to store.
+
+The 'enable' command enables or disables the entire backup mechanism.
+If the argument is 'true' it will be enabled, otherwise it will be
+disabled.  When disabled, neither backup or restore operations will
+be performed.
+
+The 'enabled' command reports the current enabled/disabled state of
+the backup mechanism.
+
+The 'list transports' command reports the names of the backup transports
+BackupManager is currently bound to. These names can be passed as arguments
+to the 'transport' and 'wipe' commands.  The currently active transport
+is indicated with a '*' character. If -c flag is used, all available
+transport components on the device are listed. These can be used with
+the component variant of 'transport' command.
+
+The 'list sets' command reports the token and name of each restore set
+available to the device via the currently active transport.
+
+The 'transport' command designates the named transport as the currently
+active one.  This setting is persistent across reboots. If -c flag is
+specified, the following string is treated as a component name.
+
+The 'restore' command when given just a restore token initiates a full-system
+restore operation from the currently active transport.  It will deliver
+the restore set designated by the TOKEN argument to each application
+that had contributed data to that restore set.
+    --monitor flag prints monitor events (important events and errors
+              encountered during restore).
+    --monitor-verbose flag prints monitor events with all keys.
+
+The 'restore' command when given a token and one or more package names
+initiates a restore operation of just those given packages from the restore
+set designated by the TOKEN argument.  It is effectively the same as the
+'restore' operation supplying only a token, but applies a filter to the
+set of applications to be restored.
+    --monitor flag prints monitor events (important events and errors
+              encountered during restore).
+    --monitor-verbose flag prints monitor events with all keys.
+
+The 'run' command causes any scheduled backup operation to be initiated
+immediately, without the usual waiting period for batching together
+data changes.
+
+The 'wipe' command causes all backed-up data for the given package to be
+erased from the given transport's storage.  The next backup operation
+that the given application performs will rewrite its entire data set.
+Transport names to use here are those reported by 'list transports'.
+
+The 'fullbackup' command induces a full-data stream backup for one or more
+packages.  The data is sent via the currently active transport.
+
+The 'backupnow' command runs an immediate backup for one or more packages.
+    --all flag runs backup for all eligible packages.
+    --monitor flag prints monitor events (important events and errors
+              encountered during backup).
+    --monitor-verbose flag prints monitor events with all keys.
+For each package it will run key/value or full data backup
+depending on the package's manifest declarations.
+The data is sent via the currently active transport.
+
+The 'cancel backups' command cancels all running backups.
+
+The 'init' command initializes the given transports, wiping all data
+from their backing data stores.
+
+The 'activate' command activates or deactivates the backup service.
+If the argument is 'true' it will be activated, otherwise it will be
+deactivated. When deactivated, the service will not be running and no
+operations can be performed until activation.
+
+The 'activated' command reports the current activated/deactivated
+state of the backup mechanism.
+
+The 'autorestore' command enables or disables automatic restore when
+a new package is installed.
+
+The 'scheduling' command enables or disables backup scheduling in the
+framework.

@@ -1,0 +1,4 @@
+usage: pkill [-SIGNAL|-l SIGNAL] [PATTERN]
+
+-l	Send SIGNAL (default SIGTERM)
+-V	verbose

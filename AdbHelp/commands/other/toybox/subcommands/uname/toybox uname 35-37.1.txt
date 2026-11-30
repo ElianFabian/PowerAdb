@@ -1,0 +1,14 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: uname [-asnrvmo]
+
+Print system information.
+
+-s	System name
+-n	Network (domain) name
+-r	Kernel Release number
+-v	Kernel Version
+-m	Machine (hardware) name
+-a	All of the above (in order)
+
+-o	Userspace type

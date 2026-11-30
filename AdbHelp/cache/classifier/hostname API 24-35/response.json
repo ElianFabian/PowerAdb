@@ -1,0 +1,18 @@
+{
+  "requestId": "901fb5858df9061dc785b835d4fc92341639280fef9c434622241c9e1e86d76f",
+  "classifications": [
+    {
+      "diffId": "b3e8f81ab04e31a1d5d37c6c1b79255be15da91cc150fd000df3d0ab3a614af6",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds options to set localhost when unset, display DNS or short/FQDN names, and set from a file.",
+      "evidenceLines": [
+        "+usage: hostname [-bdsf] [-F FILENAME] [newname]",
+        "+-b\tSet hostname to 'localhost' if otherwise unset",
+        "+-F\tSet hostname to contents of FILENAME",
+        "+-s\tShow short host name (no domain)"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

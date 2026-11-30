@@ -1,0 +1,34 @@
+{
+  "requestId": "0c1c6a976846c2088dba69e08b54adad1fb3b390f40a7b3f19755bb0d88c14b4",
+  "classifications": [
+    {
+      "diffId": "14bdfea013f61966fd0ac584b4957f063b4d8a30562052a3483a323c2ac26998",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "DND suppression is documented for duration vibrations.",
+      "evidenceLines": [
+        "-    Vibrates for duration milliseconds.",
+        "+    Vibrates for duration milliseconds; ignored when device is on DND"
+      ]
+    },
+    {
+      "diffId": "dfa0855383ec23f7530d36c2edf81ab1f744eae4fc6e266864b992c29967bd54",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds waveform, prebaked effects, cancellation, and force option.",
+      "evidenceLines": [
+        "+  cancel"
+      ]
+    },
+    {
+      "diffId": "5518038f31db8e4296d14b7418f3ed514e7449af635c66b622954d0341ccbc35",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Adds a fallback option, capability query, and feedback-strength scaling.",
+      "evidenceLines": [
+        "+  prebaked [-b] effect-id [description]",
+        "+  capabilities"
+      ]
+    }
+  ]
+}

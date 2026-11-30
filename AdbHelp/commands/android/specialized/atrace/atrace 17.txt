@@ -1,0 +1,13 @@
+usage: atrace [options]
+options include:
+  -b N            use a trace buffer size of N KB
+  -c              trace into a circular buffer
+  -d              trace disk I/O
+  -f              trace clock frequency changes
+  -l              trace CPU frequency governor load
+  -s              trace the kernel scheduler switches
+  -t N            trace for N seconds [defualt 5]
+  -u              trace bus utilization
+  -w              trace the kernel workqueue
+  -y              trace sync timelines and waits
+  -z              compress the trace dump

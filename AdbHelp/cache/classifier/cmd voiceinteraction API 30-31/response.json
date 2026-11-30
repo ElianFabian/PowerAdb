@@ -1,0 +1,15 @@
+{
+  "requestId": "2fe5e561cd0352ee5fec7a6c85b49ebad13adbe6bfbbe48e6ed1fe2315700ddc",
+  "classifications": [
+    {
+      "diffId": "ac8bee370a969383b1576f546f8181be2e6ce0c5b40ca7d87b556bad5b01a918",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "voiceinteraction adds hotword detection restart and temporary debug logging controls.",
+      "evidenceLines": [
+        "+  restart-detection",
+        "+  set-debug-hotword-logging [true|false]"
+      ]
+    }
+  ]
+}

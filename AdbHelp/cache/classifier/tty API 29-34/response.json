@@ -1,0 +1,18 @@
+{
+  "requestId": "3c0f7bdfb5fe46414677d45787c9d237e8d594e8cbb34d6f1eac53e7ba8224c7",
+  "classifications": [
+    {
+      "diffId": "10b620377762b946fa9446443e5d356577d47ac3b94f7f609a0eab8a89e908d7",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Rephrases the tty diagnostic in the summary while preserving the same no-terminal output and nonzero exit behavior.",
+      "evidenceLines": [
+        "-Show filename of terminal connected to stdin.",
+        "+Show filename of terminal connected to stdin. If none print \"not a tty\"",
+        "-is connected to stdin.",
+        "+and exit with nonzero status."
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

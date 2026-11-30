@@ -1,0 +1,4 @@
+usage: debuggerd [-bj] PID
+
+-b, --backtrace    just a backtrace rather than a full tombstone
+-j                 collect java traces

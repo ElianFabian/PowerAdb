@@ -1,0 +1,34 @@
+Toybox 0.8.12-android multicall binary (see toybox --help)
+
+usage: dhcp [-fbnqvoCRB] [-i IFACE] [-r IP] [-s PROG] [-p PIDFILE]
+            [-H HOSTNAME] [-V VENDOR] [-x OPT:VAL] [-O OPT]
+
+     Configure network dynamically using DHCP.
+
+   -i Interface to use (default eth0)
+   -p Create pidfile
+   -s Run PROG at DHCP events (default /usr/share/dhcp/default.script)
+   -B Request broadcast replies
+   -t Send up to N discover packets
+   -T Pause between packets (default 3 seconds)
+   -A Wait N seconds after failure (default 20)
+   -f Run in foreground
+   -b Background if lease is not obtained
+   -n Exit if lease is not obtained
+   -q Exit after obtaining lease
+   -R Release IP on exit
+   -S Log to syslog too
+   -a Use arping to validate offered address
+   -O Request option OPT from server (cumulative)
+   -o Don't request any options (unless -O is given)
+   -r Request this IP address
+   -x OPT:VAL  Include option OPT in sent packets (cumulative)
+   -F Ask server to update DNS mapping for NAME
+   -H Send NAME as client hostname (default none)
+   -V VENDOR Vendor identifier (default 'toybox VERSION')
+   -C Don't send MAC as client identifier
+   -v Verbose
+
+   Signals:
+   USR1  Renew current lease
+   USR2  Release current lease

@@ -1,0 +1,17 @@
+{
+  "requestId": "a10e5e0ac8112f77930da51ef284308331bd46aa3a9c35596ceb329e8351e486",
+  "classifications": [
+    {
+      "diffId": "d2796c119d3d67304eb30c481e48360a6dadc8be964edd7b773cb728897e9bad",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The service renames set_server_config, replaces its hostname/port options with URI-based server options, and removes clear_time while adding a reset operation.",
+      "evidenceLines": [
+        "-  clear_time",
+        "-  set_server_config",
+        "+  set_server_config_for_tests",
+        "+  reset_server_config_for_tests"
+      ]
+    }
+  ]
+}

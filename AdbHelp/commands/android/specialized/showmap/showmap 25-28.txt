@@ -1,0 +1,5 @@
+showmap [-t] [-v] [-c] [-q] <pid>
+        -t = terse (show only items with private pages)
+        -v = verbose (don't coalesce maps with the same name)
+        -a = addresses (show virtual memory map)
+        -q = quiet (don't show error if map could not be read)

@@ -1,0 +1,12 @@
+Invalid argument "--help".
+Usage: librank [ -P | -L ] [ -v | -r | -p | -u | -h ]
+
+Sort options:
+    -v  Sort processes by VSS.
+    -r  Sort processes by RSS.
+    -p  Sort processes by PSS.
+    -u  Sort processes by USS.
+        (Default sort order is PSS.)
+    -P /path  Limit libraries displayed to those in path.
+    -R  Reverse sort order (default is descending).
+    -h  Display this help screen.

@@ -1,0 +1,65 @@
+{
+  "requestId": "05f57003774b8ddadf18f7e7d5b56c9ebf61299988fd68731de7365443104057",
+  "classifications": [
+    {
+      "diffId": "1efc7a9c038425f01091f7764d3f10ab5768c15af608ff37415af1134e67550c",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds set [-f] [ac|usb|wireless|status|level|temp|present|invalid] <value>; -f: force a battery change broadcast be sent, prints new sequence..",
+      "evidenceLines": [
+        "+  set [-f] [ac|usb|wireless|status|level|temp|present|invalid] <value>",
+        "+    -f: force a battery change broadcast be sent, prints new sequence."
+      ]
+    },
+    {
+      "diffId": "d667d94b8e56a7ff56008d4ec55c83f9ecfaf3300f0ea191903055e15a464b9c",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds disable_charge; Suspend charging even if plugged in..",
+      "evidenceLines": [
+        "+  disable_charge",
+        "+    Suspend charging even if plugged in."
+      ]
+    },
+    {
+      "diffId": "e0511f861f530d20970b35e964006f5a3ae89892b8b8c3ca86261d8d5aab775c",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes set [-f] [ac|usb|wireless|status|level|temp|present|invalid] <value>; get [-f] [ac|usb|wireless|status|level|temp|present|counter|invalid].",
+      "evidenceLines": [
+        "-  set [-f] [ac|usb|wireless|status|level|temp|present|invalid] <value>",
+        "+  get [-f] [ac|usb|wireless|status|level|temp|present|counter|invalid]"
+      ]
+    },
+    {
+      "diffId": "b2d1dc39b106cbac010c42eba3743d7ca2dfb9a29f0dbd88261d609b7ae1a892",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds get [-f] [ac|usb|wireless|dock|status|level|temp|present|counter|invalid]; set [-f] [ac|usb|wireless|dock|status|level|temp|present|counter|invalid] <value>.",
+      "evidenceLines": [
+        "+  get [-f] [ac|usb|wireless|dock|status|level|temp|present|counter|invalid]",
+        "+  set [-f] [ac|usb|wireless|dock|status|level|temp|present|counter|invalid] <value>"
+      ]
+    },
+    {
+      "diffId": "95fed65e4d49d0c97b3323e7b95322e7351c1b6ee9958e7f0d92c7ba0f8ebe2f",
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "needsReview": false,
+      "evidence": "The documented interface removes suspend_input; Suspend charging even if plugged in..",
+      "evidenceLines": [
+        "-  suspend_input",
+        "-    Suspend charging even if plugged in."
+      ]
+    },
+    {
+      "diffId": "00dec82606757c9674fc8b288d9c1783fdd39692ad32ee14ce7b017e7a05e28a",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds get [-f] [ac|usb|wireless|dock|status|level|temp|present|counter|invalid|current_now|current_average]; Gets the value of a battery state..",
+      "evidenceLines": [
+        "+  get [-f] [ac|usb|wireless|dock|status|level|temp|present|counter|invalid|current_now|current_average]",
+        "+    Gets the value of a battery state."
+      ]
+    }
+  ]
+}

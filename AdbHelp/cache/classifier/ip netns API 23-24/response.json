@@ -1,0 +1,17 @@
+{
+  "requestId": "d625c8f6b52e0a9469d6c9baebfbe938a855b3ad7e3a1a719cf071f4619fdc8e",
+  "classifications": [
+    {
+      "diffId": "d9645b00cd234121c617094d01f5aaa24f21df7c96f8ab31ee511af9868c3caf",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The netns interface adds set, identify, pids, and list-id operations while changing delete and exec to allow optional names and -all.",
+      "evidenceLines": [
+        "+       ip netns set NAME NETNSID",
+        "+       ip [-all] netns delete [NAME]",
+        "+       ip [-all] netns exec [NAME] cmd ..."
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

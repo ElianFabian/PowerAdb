@@ -1,0 +1,17 @@
+{
+  "requestId": "6d0dfce5066ef987870ce552bb83c67c8aa66e0bee104f7f8f0a109ebb3fdc2f",
+  "classifications": [
+    {
+      "diffId": "5e69a1d09ecfbfba6ef3017d5ba18fd3913a7bfeced22de21c53a6e9030c0f8b",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Changes list and flush from members of the brace-form operation set to optional operations, while adding a help action.",
+      "evidenceLines": [
+        "-Usage: ip addrlabel [ list | add | del | flush ] prefix PREFIX [ dev DEV ] [ label LABEL ]",
+        "+Usage: ip addrlabel { add | del } prefix PREFIX [ dev DEV ] [ label LABEL ]",
+        "+       ip addrlabel [ list | flush | help ]"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

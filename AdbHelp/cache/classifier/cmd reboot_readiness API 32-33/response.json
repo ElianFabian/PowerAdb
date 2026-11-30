@@ -1,0 +1,15 @@
+{
+  "requestId": "692f2d526c063ddba76ce97a57f9f0d4f2ce6e4bc76d1fb23fd5113e0586466b",
+  "classifications": [
+    {
+      "diffId": "2a8de6b64621d87d669551dcb0eedc04aa74bd30c97e816a6c282264c67e01ef",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Reboot readiness changes the documented option from --disable-interactivity-checks to --disable-interactivity-check.",
+      "evidenceLines": [
+        "-    --disable-interactivity-checks:",
+        "+    --disable-interactivity-check / disable-interactivity-check:"
+      ]
+    }
+  ]
+}

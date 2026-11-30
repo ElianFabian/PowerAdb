@@ -1,0 +1,16 @@
+{
+  "requestId": "eac9e293db9960831a0bfac9fd975d8eaa06737bccf3d2f6acb57b9c5d74149f",
+  "classifications": [
+    {
+      "diffId": "48e2ef41544f6725d0f051e60fb3f2f53b638f805a79f2264134939385dec20c",
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "needsReview": false,
+      "evidence": "Removes the documented prefer operation for selecting Wi-Fi as the preferred data network.",
+      "evidenceLines": [
+        "-       svc wifi prefer",
+        "-          Set Wi-Fi as the preferred data network"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

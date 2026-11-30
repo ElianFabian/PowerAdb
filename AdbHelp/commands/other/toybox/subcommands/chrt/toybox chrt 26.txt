@@ -1,0 +1,11 @@
+usage: chrt [-m] [-p PID] [POLICY PRIO] [COMMAND [ARGS...]]
+
+Get/set a process' real-time (scheduling) attributes.
+
+-p	Apply to given pid
+-R	Set SCHED_RESET_ON_FORK
+-m	Show min/max priorities available
+
+Policies:
+  -b  SCHED_BATCH    -f  SCHED_FIFO    -i  SCHED_IDLE
+  -o  SCHED_OTHER    -r  SCHED_RR

@@ -1,0 +1,29 @@
+{
+  "requestId": "c461e4e93e72aecaef6ef0d1135a7c9b00d6f3fde35282316f1d4c2b56f344bb",
+  "classifications": [
+    {
+      "diffId": "5b17889fbdfd469aaea72716e2b0a8e1aca39f5922478c37d6b9f8393497e9dc",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "IME adds the reset command while retaining the listed existing operations.",
+      "evidenceLines": [
+        "-usage: ime list [-a] [-s]",
+        "-       ime enable ID",
+        "-       ime disable ID",
+        "-       ime set ID"
+      ]
+    },
+    {
+      "diffId": "128f9ad2f98a3a46128b67262673b8e204c2b3a8d3f887d0cc79c62479c05c12",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "IME adds optional --user arguments to enable, disable, set, and reset while the prior invocations remain optional.",
+      "evidenceLines": [
+        "-  enable <ID>",
+        "+  enable [--user <USER_ID>] <ID>",
+        "-  disable <ID>",
+        "+      --user <USER_ID>: Specify which user to enable. Assumes the current user if not specified."
+      ]
+    }
+  ]
+}

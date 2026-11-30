@@ -1,0 +1,12 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: mknod [-m MODE] [-Z CONTEXT] NAME TYPE [MAJOR MINOR]
+
+Create new device node NAME. TYPE is b for block device, c for character
+device, p for named pipe (which ignores MAJOR/MINOR).
+
+-m	Mode (file permissions) of new device, in octal or u+x format
+-Z	Set security context of new device
+
+These days devtmpfs usually creates nodes for you. For the historical list,
+See https://www.kernel.org/pub/linux/docs/lanana/device-list/devices-2.6.txt

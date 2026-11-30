@@ -1,0 +1,8 @@
+Toybox 0.8.6-android multicall binary (see toybox --help)
+
+usage: i2cset [-fy] BUS CHIP ADDR VALUE... MODE
+
+Write an i2c register. MODE is b for byte, w for 16-bit word, i for I2C block.
+
+-f	Force access to busy devices
+-y	Answer "yes" to confirmation prompts (for script use)

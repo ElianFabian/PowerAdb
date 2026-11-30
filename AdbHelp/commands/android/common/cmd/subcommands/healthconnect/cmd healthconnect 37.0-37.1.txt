@@ -1,0 +1,19 @@
+HealthConnect service commands:
+  help
+    Print this help text.
+  get-current-device-id
+    Get the current device ID.
+  advertise-device
+    Advertise a test device for the shell package.
+  advertise-current-device
+    Advertise the current device for the shell package.
+  insert-current-device-records
+    Insert a step record for the current device for the shell package.
+  insert-records
+    Insert a step record for a test device for the shell package.
+  read-records
+    Read device records of the test device for the shell package.
+  delete-records
+    Delete device records of the test device for the shell package.
+  get-device-data-sources
+    Get the number of available device data sources for the shell package.

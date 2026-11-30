@@ -1,0 +1,27 @@
+{
+  "requestId": "319e2f2b844ba31239dcba0e88f08ddcb2426643bca65042cbabcd66f3f471b7",
+  "classifications": [
+    {
+      "diffId": "017eb5f8443bcf45283ca85c59806ec268f86fe46a0e6ac03cbccdebddc591f4",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The sync-status query is renamed from is_sync_disabled_for_tests to get_sync_disabled_for_tests and reports the disabled mode.",
+      "evidenceLines": [
+        "-  is_sync_disabled_for_tests",
+        "+  get_sync_disabled_for_tests",
+        "+      Prints one of the SYNC_DISABLED_MODE values, see set_sync_disabled_for_tests"
+      ]
+    },
+    {
+      "diffId": "f5b789d9b9c1b5c1572e25be79fbf9abaf8a4ceef56c5d7c501e956dbee81b43",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "device_config adds sticky local overrides, namespace listing, and local-override listing operations.",
+      "evidenceLines": [
+        "+  override NAMESPACE KEY VALUE",
+        "+  list_namespaces [--public]",
+        "+  list_local_overrides"
+      ]
+    }
+  ]
+}

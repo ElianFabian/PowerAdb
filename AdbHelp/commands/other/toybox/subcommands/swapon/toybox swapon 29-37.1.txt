@@ -1,0 +1,8 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: swapon [-d] [-p priority] filename
+
+Enable swapping on a given device/file.
+
+-d	Discard freed SSD pages
+-p	Priority (highest priority areas allocated first)

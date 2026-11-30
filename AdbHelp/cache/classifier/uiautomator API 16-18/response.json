@@ -1,0 +1,27 @@
+{
+  "requestId": "b02ce07f5184ae0276edefbbf44ad106893d1d00b26251dcd7efd5fee8596851",
+  "classifications": [
+    {
+      "diffId": "369b19f2837f76e9ac0659b0e7225f55aad1db4b12a70e224cbf6d2f4da5a649",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The test runner documents automatic execution of all jar tests when no class filter is supplied and adds a simpler output format.",
+      "evidenceLines": [
+        "+        all the tests in provided jars will be run automatically.",
+        "+      -e outputFormat simple | -s: enabled less verbose JUnit style output."
+      ]
+    },
+    {
+      "diffId": "787f9c138477eaa8783d539f2e1647a5a6ccc3c6c7669aadfa153abd85b24e95",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The dump command adds verbose and compressed options and changes its documented default output path.",
+      "evidenceLines": [
+        "-    dump [file]",
+        "+    dump [--verbose][file]",
+        "-      /mnt/sdcard/window_dump.xml",
+        "+      /storage/sdcard/window_dump.xml"
+      ]
+    }
+  ]
+}

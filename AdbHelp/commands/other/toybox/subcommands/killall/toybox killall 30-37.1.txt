@@ -1,0 +1,12 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: killall [-l] [-iqv] [-SIGNAL|-s SIGNAL] PROCESS_NAME...
+
+Send a signal (default: TERM) to all processes with the given names.
+
+-i	Ask for confirmation before killing
+-l	Print list of all available signals
+-q	Don't print any warnings or error messages
+-s	Send SIGNAL instead of SIGTERM
+-v	Report if the signal was successfully sent
+-w	Wait until all signaled processes are dead

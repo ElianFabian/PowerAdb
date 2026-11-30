@@ -1,0 +1,280 @@
+{
+  "description": "Saved native ls/ps captures. Positive runtime evidence is separate from completed evaluated help queries; no device is needed.",
+  "cases": [
+    {
+      "apiLevel": "19",
+      "command": "shell ls",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.4.2/KK/6761301:eng/test-keys",
+      "attempts": [
+        {
+          "arguments": [
+            "shell",
+            "ls"
+          ],
+          "helpSwitch": "",
+          "capture": {
+            "output": "acct\r\r\ncache\r\r\nconfig\r\r\nd\r\r\ndata\r\r\ndefault.prop\r\r\ndev\r\r\netc\r\r\nfile_contexts\r\r\nfstab.goldfish\r\r\nfstab.ranchu\r\r\ninit\r\r\ninit.environ.rc\r\r\ninit.goldfish.rc\r\r\ninit.ranchu.rc\r\r\ninit.rc\r\r\ninit.trace.rc\r\r\ninit.usb.rc\r\r\nmnt\r\r\nproc\r\r\nproperty_contexts\r\r\nroot\r\r\nsbin\r\r\nsdcard\r\r\nseapp_contexts\r\r\nsepolicy\r\r\nstorage\r\r\nsys\r\r\nsystem\r\r\nueventd.goldfish.rc\r\r\nueventd.ranchu.rc\r\r\nueventd.rc\r\r\nvendor\r\r\n",
+            "localError": "",
+            "exitCode": 0,
+            "timedOut": false,
+            "incomplete": false,
+            "durationMs": 103,
+            "stopReason": "COMPLETED",
+            "bytesCaptured": 384,
+            "sample": "acct\r\r\ncache\r\r\nconfig\r\r\nd\r\r\ndata\r\r\ndefault.prop\r\r\ndev\r\r\netc\r\r\nfile_contexts\r\r\nfstab.goldfish\r\r\nfstab.ranchu\r\r\ninit\r\r\ninit.environ.rc\r\r\ninit.goldfish.rc\r\r\ninit.ranchu.rc\r\r\ninit.rc\r\r\ninit.trace.rc\r\r\ninit.usb.rc\r\r\nmnt\r\r\nproc\r\r\nproperty_contexts\r\r\nroot\r\r\nsbin\r\r\nsdcard\r\r\nseapp_contexts\r\r\nsepolicy\r\r\nstorage\r\r\nsys\r\r\nsystem\r\r\nueventd.goldfish.rc\r\r\nueventd.ranchu.rc\r\r\nueventd.rc\r\r\nvendor\r\r\n",
+            "sampleDecision": "COMPLETE",
+            "sampleCharacters": 1000,
+            "maxOutputBytes": 1048576,
+            "serialNumber": "emulator-5580",
+            "arguments": [
+              "shell",
+              "ls"
+            ],
+            "cacheHit": false,
+            "cacheKey": "ff05576ce96ce9202674ca703c131d0615410026b816b2228f6af702c235efc1"
+          },
+          "assessment": {
+            "contentKind": "UNKNOWN",
+            "status": "UNRESOLVED",
+            "hasHelp": false,
+            "normalizedText": "",
+            "switchAccepted": null,
+            "diagnostics": [],
+            "matchedHelpPatterns": [],
+            "normalizationSteps": [],
+            "rawHash": "f69544087a8cbfa3f16c2a171e49178e7184089d7e823fad629ef4940d640f09"
+          }
+        },
+        {
+          "arguments": [
+            "shell",
+            "ls",
+            "--help"
+          ],
+          "helpSwitch": "--help",
+          "capture": {
+            "output": "ls: Unknown option '--'. Aborting.\r\r\n",
+            "localError": "",
+            "exitCode": 0,
+            "timedOut": false,
+            "incomplete": false,
+            "durationMs": 61,
+            "stopReason": "COMPLETED",
+            "bytesCaptured": 37,
+            "sample": "",
+            "sampleDecision": "NOT_SAMPLED",
+            "sampleCharacters": 0,
+            "maxOutputBytes": 1048576,
+            "serialNumber": "emulator-5580",
+            "arguments": [
+              "shell",
+              "ls",
+              "--help"
+            ],
+            "cacheHit": false,
+            "cacheKey": "f216403ed1fbb5bf6b925ae0515c1d8005d16776c23b8d34fb51084ce3b53995"
+          },
+          "assessment": {
+            "contentKind": "UNKNOWN",
+            "status": "UNRESOLVED",
+            "hasHelp": false,
+            "normalizedText": "",
+            "switchAccepted": false,
+            "diagnostics": [
+              {
+                "kind": "SWITCH_REJECTED",
+                "line": 1,
+                "text": "ls: Unknown option '--'. Aborting.",
+                "removed": true
+              }
+            ],
+            "matchedHelpPatterns": [],
+            "normalizationSteps": [],
+            "rawHash": "c4be5a84153ff781e4123d96684b0e96d2fc3837d4e76af38900225abc49aedd"
+          }
+        }
+      ]
+    },
+    {
+      "apiLevel": "19",
+      "command": "shell ps",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.4.2/KK/6761301:eng/test-keys",
+      "attempts": [
+        {
+          "arguments": [
+            "shell",
+            "ps"
+          ],
+          "helpSwitch": "",
+          "capture": {
+            "output": "USER     PID   PPID  VSIZE  RSS     WCHAN    PC         NAME\r\r\nroot      1     0     724    428   c02cb2ef 0805d376 S /init\r\r\nroot      2     0     0      0     c023edb3 00000000 S kthreadd\r\r\nroot      3     2     0      0     c0244320 00000000 S ksoftirqd/0\r\r\nroot      4     2     0      0     c023ae80 00000000 S kworker/0:0\r\r\nroot      5     2     0      0     c023ae80 00000000 S kworker/0:0H\r\r\nroot      6     2     0      0     c023ae80 00000000 S kworker/u8:0\r\r\nroot      7     2     0      0     c0244320 00000000 S migration/0\r\r\nroot      8     2     0      0     c026ffe2 00000000 S rcu_preempt\r\r\nroot      9     2     0      0     c026ffe2 00000000 S rcu_bh\r\r\nroot      10    2     0      0     c026ffe2 00000000 S rcu_sched\r\r\nroot      11    2     0      0     c0244320 00000000 S migration/1\r\r\nroot      12    2     0      0     c0244320 00000000 S ksoftirqd/1\r\r\nroot      13    2     0      0     c023ae80 00000000 S kworker/1:0\r\r\nroot      14    2     0      0     c023ae80 00000000 S",
+            "localError": "",
+            "exitCode": -1,
+            "timedOut": false,
+            "incomplete": true,
+            "durationMs": 76,
+            "stopReason": "SAMPLE_DATA",
+            "bytesCaptured": 1000,
+            "sample": "USER     PID   PPID  VSIZE  RSS     WCHAN    PC         NAME\r\r\nroot      1     0     724    428   c02cb2ef 0805d376 S /init\r\r\nroot      2     0     0      0     c023edb3 00000000 S kthreadd\r\r\nroot      3     2     0      0     c0244320 00000000 S ksoftirqd/0\r\r\nroot      4     2     0      0     c023ae80 00000000 S kworker/0:0\r\r\nroot      5     2     0      0     c023ae80 00000000 S kworker/0:0H\r\r\nroot      6     2     0      0     c023ae80 00000000 S kworker/u8:0\r\r\nroot      7     2     0      0     c0244320 00000000 S migration/0\r\r\nroot      8     2     0      0     c026ffe2 00000000 S rcu_preempt\r\r\nroot      9     2     0      0     c026ffe2 00000000 S rcu_bh\r\r\nroot      10    2     0      0     c026ffe2 00000000 S rcu_sched\r\r\nroot      11    2     0      0     c0244320 00000000 S migration/1\r\r\nroot      12    2     0      0     c0244320 00000000 S ksoftirqd/1\r\r\nroot      13    2     0      0     c023ae80 00000000 S kworker/1:0\r\r\nroot      14    2     0      0     c023ae80 00000000 S",
+            "sampleDecision": "DATA",
+            "sampleCharacters": 1000,
+            "maxOutputBytes": 1048576,
+            "serialNumber": "emulator-5580",
+            "arguments": [
+              "shell",
+              "ps"
+            ],
+            "cacheHit": false,
+            "cacheKey": "5a33dbfbaaa27b45060538f61873a50b4fe399c6c06b8ed92a1e8a9ca614a18e"
+          },
+          "assessment": {
+            "contentKind": "DATA",
+            "status": "UNRESOLVED",
+            "hasHelp": false,
+            "normalizedText": "",
+            "switchAccepted": null,
+            "diagnostics": [],
+            "matchedHelpPatterns": [],
+            "normalizationSteps": [],
+            "rawHash": "1bc3fb2c3ee3e7ab0a1ad1d80e0b060e056688f15e8f115aeb29f20c40702315"
+          }
+        },
+        {
+          "arguments": [
+            "shell",
+            "ps",
+            "--help"
+          ],
+          "helpSwitch": "--help",
+          "capture": {
+            "output": "USER     PID   PPID  VSIZE  RSS     WCHAN    PC         NAME\r\r\n",
+            "localError": "",
+            "exitCode": 0,
+            "timedOut": false,
+            "incomplete": false,
+            "durationMs": 75,
+            "stopReason": "COMPLETED",
+            "bytesCaptured": 63,
+            "sample": "",
+            "sampleDecision": "NOT_SAMPLED",
+            "sampleCharacters": 0,
+            "maxOutputBytes": 1048576,
+            "serialNumber": "emulator-5580",
+            "arguments": [
+              "shell",
+              "ps",
+              "--help"
+            ],
+            "cacheHit": false,
+            "cacheKey": "b170269f9de65ab38f78d2c449d39630cec3161458a1971bec8e81d0614b7db3"
+          },
+          "assessment": {
+            "contentKind": "UNKNOWN",
+            "status": "UNRESOLVED",
+            "hasHelp": false,
+            "normalizedText": "",
+            "switchAccepted": null,
+            "diagnostics": [],
+            "matchedHelpPatterns": [],
+            "normalizationSteps": [],
+            "rawHash": "70a7f22d31ca3667271aaad268fa2b1979f2154ffba11f88669721e8d7d06b75"
+          }
+        }
+      ]
+    },
+    {
+      "apiLevel": "24",
+      "command": "shell ps",
+      "buildFingerprint": "google/sdk_google_phone_x86/generic_x86:7.0/NYC/4409132:user/release-keys",
+      "attempts": [
+        {
+          "arguments": [
+            "shell",
+            "ps"
+          ],
+          "helpSwitch": "",
+          "capture": {
+            "output": "USER      PID   PPID  VSIZE  RSS   WCHAN            PC  NAME\r\nroot      1     0     8232   1516  SyS_epoll_ 00000000 S /init\r\nroot      2     0     0      0       kthreadd 00000000 S kthreadd\r\nroot      3     2     0      0     smpboot_th 00000000 S ksoftirqd/0\r\nroot      5     2     0      0     worker_thr 00000000 S kworker/0:0H\r\nroot      7     2     0      0     smpboot_th 00000000 S migration/0\r\nroot      8     2     0      0     rcu_gp_kth 00000000 S rcu_preempt\r\nroot      9     2     0      0     rcu_gp_kth 00000000 S rcu_bh\r\nroot      10    2     0      0     rcu_gp_kth 00000000 S rcu_sched\r\nroot      11    2     0      0     smpboot_th 00000000 S migration/1\r\nroot      12    2     0      0     smpboot_th 00000000 S ksoftirqd/1\r\nroot      13    2     0      0     worker_thr 00000000 S kworker/1:0\r\nroot      14    2     0      0     worker_thr 00000000 S kworker/1:0H\r\nroot      15    2     0      0     smpboot_th 00000000 S migration/2\r\nroot      16    2     0      0     smpboot",
+            "localError": "",
+            "exitCode": -1,
+            "timedOut": false,
+            "incomplete": true,
+            "durationMs": 64,
+            "stopReason": "SAMPLE_DATA",
+            "bytesCaptured": 1000,
+            "sample": "USER      PID   PPID  VSIZE  RSS   WCHAN            PC  NAME\r\nroot      1     0     8232   1516  SyS_epoll_ 00000000 S /init\r\nroot      2     0     0      0       kthreadd 00000000 S kthreadd\r\nroot      3     2     0      0     smpboot_th 00000000 S ksoftirqd/0\r\nroot      5     2     0      0     worker_thr 00000000 S kworker/0:0H\r\nroot      7     2     0      0     smpboot_th 00000000 S migration/0\r\nroot      8     2     0      0     rcu_gp_kth 00000000 S rcu_preempt\r\nroot      9     2     0      0     rcu_gp_kth 00000000 S rcu_bh\r\nroot      10    2     0      0     rcu_gp_kth 00000000 S rcu_sched\r\nroot      11    2     0      0     smpboot_th 00000000 S migration/1\r\nroot      12    2     0      0     smpboot_th 00000000 S ksoftirqd/1\r\nroot      13    2     0      0     worker_thr 00000000 S kworker/1:0\r\nroot      14    2     0      0     worker_thr 00000000 S kworker/1:0H\r\nroot      15    2     0      0     smpboot_th 00000000 S migration/2\r\nroot      16    2     0      0     smpboot",
+            "sampleDecision": "DATA",
+            "sampleCharacters": 1000,
+            "maxOutputBytes": 1048576,
+            "serialNumber": "emulator-5554",
+            "arguments": [
+              "shell",
+              "ps"
+            ],
+            "cacheHit": false,
+            "cacheKey": "f6b7974fcdbfca958b8cb1c5cef6a1417cc525e1a0c2519646329202485d350e"
+          },
+          "assessment": {
+            "contentKind": "DATA",
+            "status": "UNRESOLVED",
+            "hasHelp": false,
+            "normalizedText": "",
+            "switchAccepted": null,
+            "diagnostics": [],
+            "matchedHelpPatterns": [],
+            "normalizationSteps": [],
+            "rawHash": "5f7b49af2b0293155b41bfeb787349db64828e780faa256ec1c11cc15eb52130"
+          }
+        },
+        {
+          "arguments": [
+            "shell",
+            "ps",
+            "--help"
+          ],
+          "helpSwitch": "--help",
+          "capture": {
+            "output": "bad pid '--help'\r\n",
+            "localError": "",
+            "exitCode": 1,
+            "timedOut": false,
+            "incomplete": false,
+            "durationMs": 75,
+            "stopReason": "COMPLETED",
+            "bytesCaptured": 18,
+            "sample": "",
+            "sampleDecision": "NOT_SAMPLED",
+            "sampleCharacters": 0,
+            "maxOutputBytes": 1048576,
+            "serialNumber": "emulator-5554",
+            "arguments": [
+              "shell",
+              "ps",
+              "--help"
+            ],
+            "cacheHit": false,
+            "cacheKey": "16390a073b90187f7b46d0da7cab7cce27c1b9e8e62d3558f297768e4bd85857"
+          },
+          "assessment": {
+            "contentKind": "UNKNOWN",
+            "status": "UNRESOLVED",
+            "hasHelp": false,
+            "normalizedText": "",
+            "switchAccepted": false,
+            "diagnostics": [
+              {
+                "kind": "HELP_ARGUMENT_OPERAND",
+                "line": 1,
+                "text": "bad pid '--help'",
+                "removed": false
+              }
+            ],
+            "matchedHelpPatterns": [],
+            "normalizationSteps": [],
+            "rawHash": "126c93dd5b696ee3c124697651aea83f6cf937a18b5c28575fdc11f9dd94c591"
+          }
+        }
+      ]
+    }
+  ]
+}

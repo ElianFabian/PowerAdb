@@ -1,0 +1,7 @@
+debug:
+    lshal debug [-E] <interface> [options [options [...]]]
+        Print debug information of a specified interface.
+        -E: excludes debug output if HIDL HAL is actually a subclass.
+        <interface>: Format is `android.hardware.foo@1.0::IFoo/default`.
+            If instance name is missing `default` is used.
+        options: space separated options to IBase::debug.

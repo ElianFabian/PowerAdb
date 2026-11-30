@@ -1,0 +1,13 @@
+Usage: simpleperf [common options] subcommand [args_for_subcommand]
+common options:
+    -h/--help     Print this help information.
+    --log <severity> Set the minimum severity of logging. Possible severities
+                     include verbose, debug, warning, error, fatal. Default is
+                     warning.
+subcommands:
+    dump                dump perf record file
+    help                print help information for simpleperf
+    list                list available event types
+    record              record sampling info in perf.data
+    report              report sampling information in perf.data
+    stat                gather performance counter information

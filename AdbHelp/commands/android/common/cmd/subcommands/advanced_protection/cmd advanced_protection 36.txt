@@ -1,0 +1,5 @@
+Advanced Protection Mode commands:
+  help
+      Print this help text.
+  set-protection-enabled [true|false]
+  is-protection-enabled

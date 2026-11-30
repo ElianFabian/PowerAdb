@@ -1,0 +1,15 @@
+{
+  "requestId": "5539c8009d92ae9184ad1a32d0e7fd876f2a3865f2b1a092be7f7ef5e0b9b48d",
+  "classifications": [
+    {
+      "diffId": "627308a0efe1603218bde38442ddf102331bca7489bf10eb72834fac5c4c019d",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Alarm adds get-config-version to retrieve the synchronized device-config version.",
+      "evidenceLines": [
+        "+  get-config-version",
+        "+    Returns an integer denoting the version of device_config keys the service is sync'ed to. As long as this returns the same version, the values of the config are guaranteed to remain the same."
+      ]
+    }
+  ]
+}

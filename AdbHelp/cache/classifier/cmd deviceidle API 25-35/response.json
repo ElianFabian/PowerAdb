@@ -1,0 +1,53 @@
+{
+  "requestId": "8941f57d021a680754cde11fdfd85d149ef256cea003ec003f0e876f82a5bad3",
+  "classifications": [
+    {
+      "diffId": "3a06c3a48dfb1c4f4e71280e4edb93a2f04e0a79411e508e3133778d098642ec",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Device idle changes tempwhitelist user and duration syntax, makes its duration explicit in milliseconds, and adds an except-idle whitelist command.",
+      "evidenceLines": [
+        "+  except-idle-whitelist [package ...|reset]",
+        "+    Prefix the package with '+' to add it to whitelist or '=' to check if it is already whitelisted",
+        "+    [reset] will reset the whitelist to it's original state",
+        "+    Note that unlike <whitelist> cmd, changes made using this won't be persisted across boots"
+      ]
+    },
+    {
+      "diffId": "4f37b333cb722ea4367e4ccf6b7eb555d133637a6e504ceaa1143b07200b3e68",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Device idle changes tempwhitelist behavior with -r while also adding system whitelist and motion commands.",
+      "evidenceLines": [
+        "+  sys-whitelist [package ...|reset]",
+        "+    Prefix the package with '-' to remove it from the system whitelist or '+' to put it back in the system whitelist.",
+        "+    Note that only packages that were earlier removed from the system whitelist can be added back.",
+        "+    reset will reset the whitelist to the original state"
+      ]
+    },
+    {
+      "diffId": "4ee277db782bdc126286f12ba1b15b6d5897df3f1257b959e2908cdb4c7b0390",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Device idle adds commands to set and reset the pre-idle factor.",
+      "evidenceLines": [
+        "+  pre-idle-factor [0|1|2]",
+        "+    Set a new factor to idle time before step to idle(inactive_to and idle_after_inactive_to)",
+        "+  reset-pre-idle-factor",
+        "+    Reset factor to idle time to default"
+      ]
+    },
+    {
+      "diffId": "96479f5f560ecadec02dd968078e03708ea79d25b4f9450883367b2943484b2b",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Device idle expands get values and replaces pre-idle controls with force modemanager state commands.",
+      "evidenceLines": [
+        "-    Resume normal functioning after force-idle or force-inactive.",
+        "-  get [light|deep|force|screen|charging|network]",
+        "+    Resume normal functioning after force-idle or force-inactive or force-modemanager-quickdoze.",
+        "+  get [light|deep|force|screen|charging|network|offbody|forceoffbody]"
+      ]
+    }
+  ]
+}

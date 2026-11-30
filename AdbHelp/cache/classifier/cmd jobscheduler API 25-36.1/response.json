@@ -1,0 +1,67 @@
+{
+  "requestId": "e47d7c298b5c450480add4d6eff23ff0dc9656bce9daae557803282528684081",
+  "classifications": [
+    {
+      "diffId": "251be4e952662e369c292684011223de566ea56c09691a37ac377c069a9622e6",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "jobscheduler adds timeout, battery/storage diagnostics, and job-state inspection commands.",
+      "evidenceLines": [
+        "+  timeout [-u | --user USER_ID] [PACKAGE] [JOB_ID]",
+        "+  get-job-state [-u | --user USER_ID] PACKAGE JOB_ID"
+      ]
+    },
+    {
+      "diffId": "0117acb9090f415369c7ed2d9bf3a1e6c3a586e6df3490752915f0311a1c6395",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "jobscheduler adds cancel, heartbeat, and dock-state trigger commands.",
+      "evidenceLines": [
+        "+  cancel [-u | --user USER_ID] PACKAGE [JOB_ID]",
+        "+  trigger-dock-state [idle|active]"
+      ]
+    },
+    {
+      "diffId": "fdd3b34a60604495c5a47c0a539f19c89650bcd60ad3c744a104c540b74fb692",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "run gains a satisfied-constraints mode, and heartbeat is documented as no longer used.",
+      "evidenceLines": [
+        "-  run [-f | --force] [-u | --user USER_ID] PACKAGE JOB_ID",
+        "+  run [-f | --force] [-s | --satisfied] [-u | --user USER_ID] PACKAGE JOB_ID",
+        "+    No longer used."
+      ]
+    },
+    {
+      "diffId": "3e7c35a62f384b938e64a1c7b1d31776b59544932bacdb76b8c229d19973a73c",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Jobs gain namespace selection, immediate stop reasons, and byte-transfer queries, while timeout behavior is reframed as a specific stop.",
+      "evidenceLines": [
+        "-  timeout [-u | --user USER_ID] [PACKAGE] [JOB_ID]",
+        "+  stop [-u | --user USER_ID] [-n | --namespace NAMESPACE] [-s | --stop-reason STOP_REASON] [-i | --internal-stop-reason STOP_REASON] [PACKAGE] [JOB_ID]",
+        "+  get-estimated-download-bytes [-u | --user USER_ID] [-n | --namespace NAMESPACE] PACKAGE JOB_ID"
+      ]
+    },
+    {
+      "diffId": "3d66c7722ee0baa7c71a19a1276360df4bdeeb4d30ea111581ccdf4b111cbf83",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "jobscheduler adds config-cache controls, flex-policy management, and aconfig flag inspection.",
+      "evidenceLines": [
+        "+  cache-config-changes [on|off]",
+        "+  enable-flex-policy --option <option>",
+        "+  get-config-value KEY"
+      ]
+    },
+    {
+      "diffId": "de9411803acca658174f6bf761068ae5a29dd7841fcc2bf6f23a69af307e5d2a",
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "needsReview": false,
+      "evidence": "The get-aconfig-flag-state inspection command is removed from the help.",
+      "evidenceLines": [
+        "-  get-aconfig-flag-state FULL_FLAG_NAME"
+      ]
+    }
+  ]
+}

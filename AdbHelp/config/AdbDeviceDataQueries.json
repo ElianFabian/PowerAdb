@@ -1,0 +1,59 @@
+{
+  "queries": [
+    {
+      "command": "shell getprop",
+      "minApi": 16,
+      "maxApi": "latest"
+    },
+    {
+      "command": "shell settings list system",
+      "minApi": 23,
+      "maxApi": "latest"
+    },
+    {
+      "command": "shell settings list global",
+      "minApi": 23,
+      "maxApi": "latest"
+    },
+    {
+      "command": "shell settings list secure",
+      "minApi": 23,
+      "maxApi": "latest"
+    },
+    {
+      "command": "shell pm list features",
+      "minApi": 16,
+      "maxApi": "latest"
+    },
+    {
+      "command": "shell pm list permissions",
+      "minApi": 16,
+      "maxApi": "latest"
+    },
+    {
+      "command": "shell pm list permission-groups",
+      "minApi": 16,
+      "maxApi": "latest"
+    },
+    {
+      "command": "shell pm list packages",
+      "minApi": 16,
+      "maxApi": "latest"
+    },
+    {
+      "command": "shell device_config list",
+      "minApi": 29,
+      "maxApi": "latest"
+    },
+    {
+      "command": "shell device_config list_namespaces",
+      "minApi": 35,
+      "maxApi": "latest"
+    },
+    {
+      "command": "shell dumpsys",
+      "minApi": 16,
+      "maxApi": "latest"
+    }
+  ]
+}

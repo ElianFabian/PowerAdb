@@ -1,0 +1,15 @@
+{
+  "requestId": "470483693ac5d33cdd1a768db45e1bbe755436c52b24f06eec9288dc7fa4527f",
+  "classifications": [
+    {
+      "diffId": "011b9e702ce296473e45cab2e522f2da66b0ec6b6b9edde05aaab3d09e12a74f",
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "needsReview": false,
+      "evidence": "sensor_privacy removes reset USER_ID SENSOR, which previously reset the sensor privacy state.",
+      "evidenceLines": [
+        "-  reset USER_ID SENSOR",
+        "-    Reset privacy state for a certain sensor."
+      ]
+    }
+  ]
+}

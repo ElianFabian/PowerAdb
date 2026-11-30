@@ -1,0 +1,7 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: nohup COMMAND...
+
+Run a command that survives the end of its terminal.
+
+Redirect tty on stdin to /dev/null, tty on stdout to "nohup.out".

@@ -1,0 +1,16 @@
+{
+  "requestId": "bdafa997efce704cd46ebd4bc82e3f215afb045cea79ffb8b9cf977d17d469c2",
+  "classifications": [
+    {
+      "diffId": "a102dc99bab11a3fd7703bcc6f8650a245432f22546e0fc4f0f6a4942add53dd",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Remote provisioning removes the list minimum-version filter and adds certificate-chain output for a named component.",
+      "evidenceLines": [
+        "-list [--min-version MIN_VERSION]",
+        "+list",
+        "+certify NAME"
+      ]
+    }
+  ]
+}

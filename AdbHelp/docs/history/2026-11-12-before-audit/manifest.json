@@ -1,0 +1,32 @@
+[
+  {
+    "source": "AdbHelp/README.md",
+    "snapshot": "README.md.txt",
+    "sha256": "689c2e9c2cdc781f2f0145f27f08b69eb330536eaa2b7dff72e754add4e5a8ad"
+  },
+  {
+    "source": "AdbHelp/PROJECT_KNOWLEDGE.md",
+    "snapshot": "PROJECT_KNOWLEDGE.md.txt",
+    "sha256": "43ac8388d65d3a1d1cf5254e4ab74a32e93bc060a272f0bd7566b56e0296be67"
+  },
+  {
+    "source": "AdbHelp/PROJECT_HANDOFF.md",
+    "snapshot": "PROJECT_HANDOFF.md.txt",
+    "sha256": "401bfa29a34fc7da8091657650c32d7c9b7f97a1d638401778278bd4bc5ed0db"
+  },
+  {
+    "source": "AdbHelp/Export and processing adb help guide.md",
+    "snapshot": "Export and processing adb help guide.md.txt",
+    "sha256": "2d91bb50348e3df527c971b9a7eac933f858c09df32dd267302590ae9c9f3b16"
+  },
+  {
+    "source": "AdbHelp/task.artifact.md",
+    "snapshot": "task.artifact.md.txt",
+    "sha256": "145b3ff941e0adcb13758a368ec4d04f71e75cfe2c200a914813e62701efefde"
+  },
+  {
+    "source": "AdbHelp/walkthrough.artifact.md",
+    "snapshot": "walkthrough.artifact.md.txt",
+    "sha256": "269536813a1953e9f64e545c117fd664f021e776a5c91612be306f4099d237e3"
+  }
+]

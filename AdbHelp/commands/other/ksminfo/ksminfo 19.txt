@@ -1,0 +1,5 @@
+Usage: ksminfo [-s | -v | -a | -h ] <pid>
+    -s  Sort pages by usage count.
+    -v  Verbose: print virtual addresses.
+    -a  Display all the KSM pages in the system. Ignore the pid argument.
+    -h  Display this help screen.

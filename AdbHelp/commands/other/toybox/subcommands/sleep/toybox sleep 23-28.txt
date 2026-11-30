@@ -1,0 +1,4 @@
+usage: sleep LENGTH
+
+Wait before exiting. An optional suffix can be "m" (minutes), "h" (hours),
+"d" (days), or "s" (seconds, the default).

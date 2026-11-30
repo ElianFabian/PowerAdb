@@ -1,0 +1,2205 @@
+{
+  "schemaVersion": 1,
+  "usageHeadings": [
+    {
+      "command": "shell ndk_translation_compiler",
+      "apiLevel": "27",
+      "buildFingerprint": "google/sdk_gphone_x86/generic_x86:8.1.0/OSM1.180201.037/6739391:userdebug/dev-keys",
+      "heading": "compiler",
+      "explanation": "The API 27 system image binary embeds the full Usage: compiler text at file offset 0xb4a0. The emulator returned the same text after rejecting -h.",
+      "sourceUrl": null
+    },
+    {
+      "command": "shell realpath",
+      "apiLevel": "33",
+      "buildFingerprint": "google/sdk_gphone64_x86_64/emu64x:13/TE1A.240213.009/12342917:userdebug/dev-keys",
+      "heading": "readlink",
+      "explanation": "The Android 13 Toybox command table registers realpath as an alias of readlink. The captured realpath invocation prints the shared readlink help.",
+      "sourceUrl": "https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-13.0.0_r28/android/device/generated/newtoys.h"
+    },
+    {
+      "command": "shell whoami",
+      "apiLevel": "24",
+      "buildFingerprint": "google/sdk_google_phone_x86/generic_x86:7.0/NYC/4409132:user/release-keys",
+      "heading": "logname",
+      "explanation": "Captured whoami help matches the same-build logname help byte for byte. The Android 7 Toybox command table registers whoami under logname.",
+      "sourceUrl": "https://android.googlesource.com/platform/external/toybox/+/android-7.0.0_r17%5E2..android-7.0.0_r17/"
+    },
+    {
+      "command": "shell whoami",
+      "apiLevel": "35",
+      "buildFingerprint": "google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.036/12592187:user/release-keys",
+      "heading": "logname",
+      "explanation": "Captured whoami help matches the same-build logname help byte for byte. The Toybox implementation registers whoami under logname.",
+      "sourceUrl": "https://android.googlesource.com/platform/external/toybox/+/dc973f12b2fe4086165b8df1552f7dcb3929e8d1/toys/posix/id.c"
+    },
+    {
+      "command": "shell egrep",
+      "apiLevel": "30",
+      "buildFingerprint": "google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys",
+      "heading": "grep",
+      "explanation": "The egrep, fgrep, and grep help captures on this build match byte for byte. AOSP records the transition from NetBSD grep to the shared Toybox grep implementation.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+/63b07755c764f3b09de3cbe034249beb7321f253"
+    },
+    {
+      "command": "shell fgrep",
+      "apiLevel": "30",
+      "buildFingerprint": "google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys",
+      "heading": "grep",
+      "explanation": "The egrep, fgrep, and grep help captures on this build match byte for byte. AOSP records the transition from NetBSD grep to the shared Toybox grep implementation.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+/63b07755c764f3b09de3cbe034249beb7321f253"
+    },
+    {
+      "command": "shell debuggerd",
+      "apiLevel": "16",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "heading": "-b",
+      "explanation": "The AOSP usage routine hardcodes the -b syntax first. The marker is an option heading for the debuggerd executable.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+/android-4.1.2_r1/debuggerd/debuggerd.c#491"
+    },
+    {
+      "command": "shell debuggerd",
+      "apiLevel": "17",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.2.2/JB_MR1.1/eng.wdu.20191212.215704:eng/test-keys",
+      "heading": "-b",
+      "explanation": "The AOSP usage routine hardcodes the -b syntax first. The marker is an option heading for the debuggerd executable.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+/android-4.1.2_r1/debuggerd/debuggerd.c#491"
+    },
+    {
+      "command": "shell debuggerd",
+      "apiLevel": "18",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.3.1/JB_MR2/3876170:eng/test-keys",
+      "heading": "-b",
+      "explanation": "The AOSP usage routine hardcodes the -b syntax first. The marker is an option heading for the debuggerd executable.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+/android-4.1.2_r1/debuggerd/debuggerd.c#491"
+    },
+    {
+      "command": "shell debuggerd",
+      "apiLevel": "19",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.4.2/KK/6761301:eng/test-keys",
+      "heading": "-b",
+      "explanation": "The AOSP usage routine hardcodes the -b syntax first. The marker is an option heading for the debuggerd executable.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+/android-4.1.2_r1/debuggerd/debuggerd.c#491"
+    },
+    {
+      "command": "shell debuggerd",
+      "apiLevel": "21",
+      "buildFingerprint": "generic_x86/sdk_google_phone_x86/generic_x86:5.0.2/LSY66K/6695550:eng/test-keys",
+      "heading": "-b",
+      "explanation": "The AOSP usage routine hardcodes the -b syntax first. The marker is an option heading for the debuggerd executable.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+/android-4.1.2_r1/debuggerd/debuggerd.c#491"
+    },
+    {
+      "command": "shell debuggerd",
+      "apiLevel": "22",
+      "buildFingerprint": "Android/sdk_google_phone_x86_64/generic_x86_64:5.1.1/LMY48X/6695563:userdebug/test-keys",
+      "heading": "-b",
+      "explanation": "The AOSP usage routine hardcodes the -b syntax first. The marker is an option heading for the debuggerd executable.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+/android-4.1.2_r1/debuggerd/debuggerd.c#491"
+    },
+    {
+      "command": "shell debuggerd",
+      "apiLevel": "23",
+      "buildFingerprint": "Android/sdk_google_phone_x86_64/generic_x86_64:6.0/MASTER/6695544:userdebug/test-keys",
+      "heading": "-b",
+      "explanation": "The AOSP usage routine hardcodes the -b syntax first. The marker is an option heading for the debuggerd executable.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+/android-4.1.2_r1/debuggerd/debuggerd.c#491"
+    },
+    {
+      "command": "shell debuggerd64",
+      "apiLevel": "22",
+      "buildFingerprint": "Android/sdk_google_phone_x86_64/generic_x86_64:5.1.1/LMY48X/6695563:userdebug/test-keys",
+      "heading": "-b",
+      "explanation": "The debuggerd64 build uses the debuggerd usage routine, which hardcodes the -b syntax first.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+/android-7.1.1_r1/debuggerd/debuggerd.cpp#914"
+    },
+    {
+      "command": "shell debuggerd64",
+      "apiLevel": "23",
+      "buildFingerprint": "Android/sdk_google_phone_x86_64/generic_x86_64:6.0/MASTER/6695544:userdebug/test-keys",
+      "heading": "-b",
+      "explanation": "The debuggerd64 build uses the debuggerd usage routine, which hardcodes the -b syntax first.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+/android-7.1.1_r1/debuggerd/debuggerd.cpp#914"
+    },
+    {
+      "command": "shell dexoptanalyzerd",
+      "apiLevel": "27",
+      "buildFingerprint": "google/sdk_gphone_x86/generic_x86:8.1.0/OSM1.180201.037/6739391:userdebug/dev-keys",
+      "heading": "dexoptanalyzer",
+      "explanation": "The Android 8.1 ART build defines the debug binary using the shared dexoptanalyzer target defaults.",
+      "sourceUrl": "https://android.googlesource.com/platform/art/+/refs/tags/android-8.1.0_r1/dexoptanalyzer/Android.bp#48"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "25",
+      "buildFingerprint": "Android/sdk_google_phone_x86_64/generic_x86_64:7.1.1/NYC/6695155:userdebug/test-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "26",
+      "buildFingerprint": "Android/sdk_gphone_x86_64/generic_x86_64:8.0.0/OSR1.180418.026/6741039:userdebug/dev-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "27",
+      "buildFingerprint": "google/sdk_gphone_x86/generic_x86:8.1.0/OSM1.180201.037/6739391:userdebug/dev-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "28",
+      "buildFingerprint": "google/sdk_gphone_x86_64/generic_x86_64:9/PSR1.180720.122/6736742:userdebug/dev-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "29",
+      "buildFingerprint": "google/sdk_gphone_x86_64/generic_x86_64:10/QSR1.211112.011/13135432:userdebug/dev-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "30",
+      "buildFingerprint": "google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "31",
+      "buildFingerprint": "google/sdk_gphone64_x86_64/emulator64_x86_64_arm64:12/SE1A.220826.008/10564458:userdebug/dev-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "32",
+      "buildFingerprint": "google/sdk_gphone64_x86_64/emulator64_x86_64_arm64:12/SE1B.240122.005/11418786:userdebug/dev-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "33",
+      "buildFingerprint": "google/sdk_gphone64_x86_64/emu64x:13/TE1A.240213.009/12342917:userdebug/dev-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "34",
+      "buildFingerprint": "google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "35",
+      "buildFingerprint": "google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.036/12592187:user/release-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "36",
+      "buildFingerprint": "google/sdk_gphone64_x86_64/emu64xa:16/BE2A.250530.026.D1/13818094:user/release-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "36.1",
+      "buildFingerprint": "google/sdk_gphone64_x86_64/emu64xa:16/BE4B.251210.005/14574095:user/release-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "37.0",
+      "buildFingerprint": "google/sdk_gphone16k_x86_64/emu64xa16k:17/CE2A.260420.051.A2/16418371:user/dev-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell keystore_cli_v2",
+      "apiLevel": "37.1",
+      "buildFingerprint": "google/sdk_gphone16k_x86_64/emu64xa16k:17/CP31.260623.012/16064790:user/dev-keys",
+      "heading": "keystore_client_v2",
+      "explanation": "The keystore_cli_v2 implementation prints the literal keystore_client_v2 heading in its own usage routine.",
+      "sourceUrl": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-10.0.0_r1/keystore/keystore_cli_v2.cpp#60"
+    },
+    {
+      "command": "shell profmand",
+      "apiLevel": "27",
+      "buildFingerprint": "google/sdk_gphone_x86/generic_x86:8.1.0/OSM1.180201.037/6739391:userdebug/dev-keys",
+      "heading": "profman",
+      "explanation": "The Android 8.1 ART build defines the debug binary using the shared profman target defaults.",
+      "sourceUrl": "https://android.googlesource.com/platform/art/+/refs/tags/android-8.1.0_r1/profman/Android.bp#50"
+    }
+  ],
+  "reviewedClassifications": {
+    "cc2cdf3bf61d43cc9c18e259344412fe8b57aa0437eb4eb408ae5d3d7eca399f": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The API 25 parser resets zero columns to 76. The API 26 parser uses zero to disable line wrapping. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-7.1.1_r1/toys/other/base64.c#83 https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-8.0.0_r1/toys/other/base64.c#35"
+    },
+    "d250feaae1bde9c2c15cb1a28b5dda2c495bef2c32d00f83b3f5b69726427f8f": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The newer wrapper tracks changes of indentation and preserves each input line's indentation when starting a new output line. The older wrapper uses the paragraph's first indentation. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-9.0.0_r1/toys/pending/fmt.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-10.0.0_r1/toys/other/fmt.c#65"
+    },
+    "f8cd26582dc1f76a3c32185c9db11f28141777d8cf5fa6486142f0ec141c7f73": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 8.0 option table adds -b to escape nongraphic characters. The earlier Android 7.1.1 option table lacks -b. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-7.1.1_r1/toys/posix/ls.c#8 https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-8.0.0_r1/toys/posix/ls.c#8"
+    },
+    "907055022660a6d7cce4121772020cde47ade7b112d0138764fbaf76e141686d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Android 8.1 adds --full-time and documents the repeated -l form for nanosecond timestamps. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-8.0.0_r1/toys/posix/ls.c#8 https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-8.1.0_r1/toys/posix/ls.c#33"
+    },
+    "7ce70e38f076cf6b214b8b970312aa0eda12ce8f69b6e7968e3b887cfe80ebd8": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer implementation accepts -o HELP to enumerate fields. The earlier page lists fields inline and the Android 9 implementation lacks this HELP operand. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-9.0.0_r1/toys/posix/ps.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-10.0.0_r1/toys/posix/ps.c#1053"
+    },
+    "bccfd7342b467fdcb4344f000ae2391fb4f5bc0d420b9def8fe809b94ffbe122": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "Only capitalization changes in the descriptions of the same options."
+    },
+    "158aa3c71308064b059f82879815212bdfaa4e1169d52664b8b9b13f01ef32ae": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "Only the capitalization of the variadic file operand placeholder changes."
+    },
+    "a09b00aafcd6384a7ac5194cb6bbccb7bd3e408b4bfa48f03ff17fbf8474948c": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The updated synopsis includes -H, which both versions already describe as hexadecimal checksum output. The remaining options are reordered and keep the same descriptions."
+    },
+    "0d70d3852d5b2a8393bc6f8381885048a0c8b7e47e92a19c847f5c43c03b56c4": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The documented switches change from -b, -l and -n to -l and -s when the Toybox help replaces the earlier usage."
+    },
+    "ad73b299d98e88307d35a33ecaaea5f783e6fee74dcecda2f39ee3aa05e7810f": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The capture adds an operand-count diagnostic. Both pages document the same two required paths and options."
+    },
+    "b16be90f4e47655c3d1b4c8f1ecb55f66dbcc80ecb491af5cd51516c26ca7869": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds optional skip offsets and supports comparing one named file with standard input."
+    },
+    "c3c2c7e646c76e145b7ebe89dd600b126185fb16f3af7ab17e614a1e9a7916f2": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The new -n LEN option limits the number of bytes compared."
+    },
+    "802aa777f17a9575af00878160947ccda4fc3119ebce78f6338d8eaedc8e9a06": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The additional operand-count diagnostic leaves the two required files and the same options in the synopsis."
+    },
+    "91ba5e998c2e5ef2bb548fc887bcab0d5ce05ca325f8dd39457164e728bc02d7": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "Grammar and capitalization change while each of the three suppression options retains the same meaning."
+    },
+    "2a45445d6a22c0dea5585166771adf0edda3cd15b878034d4cfc7de3e5c19045": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "UTF-8 gains its standard spelling in both default encoding descriptions."
+    },
+    "54ae3fe9e51d31140f66cb43eae674f32934eb07e25827a4fbcd39841ce0c85a": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis and option list add -w to set the column width."
+    },
+    "db74e77beadf3570ccff9bce08048d248e1ceb80f16e290fe72ecf656c71cc02": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer help exposes additional output and sorting options, including --sort and -N."
+    },
+    "12c62fec858c93af8373dd4f8c3aa0881c80e2ec9807e65c408e1baa0e71bf37": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer help documents configurable --block-size and -k to reset it. The previous page describes fixed 1024-byte units for -s."
+    },
+    "5392a616c18aa7b3c78edf8a76b7fd30b4784fd35a4820949f1a58e2a43b458d": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The operand placeholder changes from NAME to FILE and the description rephrases which open files are selected. The switches and operand structure stay the same."
+    },
+    "f5a01718735bd65de8a0ed4c0417cde85a6cca5ed98e29393f059055a369e7e1": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer help documents -b and -c and corrects the printed description of the MD5 digest width."
+    },
+    "d00b8483410d4ab6c6170193b58ec105c0498e5239c5ddd4edbba613c61af82a": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The documented -s option suppresses output and reports verification through the exit status."
+    },
+    "a55d5c5e7e1a93b3464d3642c6ac1d794ea33586aed73ed8663a35c293094f62": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The shared checksum heading and prose expand to cover additional applets. The MD5 digest width, operands, and flags for this invocation stay the same."
+    },
+    "fe6b24653bb3a0364d88c9d2739926fe512699c2d9b007e2596402435c3935a7": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The new help documents resolving UUID= device operands with blkid -U. Prior help only documents path operands."
+    },
+    "db25874c37b440edb152cb7d0467f13fb927b7c7133ccb4e228683b0446fc661": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds LABEL= resolution through blkid -L alongside existing UUID= resolution."
+    },
+    "968e41ce656dd3910ed822b6995804eb46dfe81a01258a6700130130956773d9": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer synopsis adds -v to set the first line number of each section."
+    },
+    "9d755a09ac76c153437162b674e9da865ead3f679ca176babba9d8c85d2371e8": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The new -w option configures the byte width of an output line."
+    },
+    "044a2130dd9b1d254fb4081c05f5fff7c20adaa826292cde8b5866d1fd69c9b5": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The new sentence summarizes the existing purpose and corrects the spelling of hexadecimal. The address bases and options stay the same."
+    },
+    "fd77940b08ac598fb23d5b7d0c4f401e66cbc9bbdaef5de853c29ca59750f7f2": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "Only the capitalization of the delimiter and sequential mode descriptions changes."
+    },
+    "a2e067d809db39a283a9a580e31ec6c1307db9493aafc034a83041313b3d9323": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer help adds -b and -c and corrects the SHA-1 digest width while providing a shared heading."
+    },
+    "79616194c05ca4fc358d1e8bc898f1c073b08caeeffec650a6c4173eb2c887a0": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer help documents verification with -s and exit-status-only results."
+    },
+    "8463d9e522eaa157eb283d9568cbe2a88044db904d470200f1230e609c1b6420": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The shared checksum synopsis covers additional applets. SHA-1 retains its 40-digit digest and the same CLI options."
+    },
+    "08a7a9db8da7366f70f6dafffb57c863db7ae619239d6606dd24176155bb5f9e": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer help documents verification with -s and exit-status-only results."
+    },
+    "44d89198b9fc1aa2df40f786ce1d3ae68da44f2acc276300ffc8fe82a52b8f14": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The shared checksum synopsis covers additional applets. SHA-256 retains its 64-digit digest and the same CLI options."
+    },
+    "9624d6fd0453befe4412e9c011ca87e56b5c446aaa8d400790006bc90df4910e": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer help documents verification with -s and exit-status-only results."
+    },
+    "256d443513f5feaa29298b2cfc1714ea93562fd2fe0acd43def04e8af7bd98be": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The shared checksum synopsis covers additional applets. SHA-512 retains its 128-digit digest and the same CLI options."
+    },
+    "e607c437b2f304e3ead790a641c91e298d5a02b2a6d9fc3e4eecfc65f3299dcb": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The new -n PARTS option splits the input into a specified number of equal-length parts."
+    },
+    "d55835242369b12876301736d35437eb2b968ae9f123646c209aa42d8f506c06": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer help adds -s to show when the system started."
+    },
+    "6d6a714a640a2828252658c61cb8bdb7100580e5340c0a73481ab33fe38737f0": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer help adds -p for human-readable uptime."
+    },
+    "ad9f85b20f0b6306383b8084adc9790efa3de526b8956cc9d6b52a14241916bb": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The exact operand-count diagnostic is absent in API 26. The two required file operands and all documented options remain the same."
+    },
+    "919eb239f8e2dbf2bff9c68db6a8d65b22ea3d5186a7397697346460dc8a9e2b": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The exact operand-count diagnostic is absent in API 26. The synopsis still requires the same two files."
+    },
+    "aa6ee0aeb5d5be9bb3f9a742618136c4b617b4ba2880059283c612feb85886fa": {
+      "label": "SAME-BLANK_SPACE",
+      "evidence": "The option descriptions use tabs instead of spaces. The text and option order are identical."
+    },
+    "633aab7884abfa7aa6a8757331423d31c7c7973f36eb5595b16dffad9ca6e042": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The synopsis places the existing optional color flag in brackets and moves the unchanged sort section. The listed choices and defaults stay the same."
+    },
+    "e0dcca5d9a1a9a4c6a04cc1e5dcaeb6a83fe0a5cab7045551658d8519b169c48": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The version banner changes and the descriptions clarify that --block-size sets the units for -s. The same options and 1024-byte default are documented."
+    },
+    "cfe264c693eaef1c722532560d097f5fe26fa3a40751f76b3e7557cee5012968": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The final period in the -c description changes."
+    },
+    "0ee6aace17fadae9b1a6335cad7ea3de3c818551bdaa0ea51396dd7ebf497cfe": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The -o placeholder is rephrased. Both captures explicitly describe the same comma-separated list of options and show the same flag set."
+    },
+    "be54f1459c367df4d5030885a1fa5831677053b8538e476003a936913f9c4de1": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The flag set is unchanged. Both release implementations select TCP, UDP, raw, and Unix sockets for an invocation without options. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-7.1.1_r1/toys/pending/netstat.c#591 https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-8.0.0_r1/toys/net/netstat.c#337"
+    },
+    "90eaa224a259d9f7865738f1218ec788d387ddee8ea12d97bc9dce7cedf79623": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The text corrects the command name in the example for the default and adjusts capitalization and wording for the same flags."
+    },
+    "3eead92322011f410d68c7b5418ef1dae79c40c3abe9a27c50a1472774ad6057": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The final period in the -w description changes. The 16-byte default remains."
+    },
+    "65aded74f405819520bbebff54dde42543eb1c24d7ca5415048264f410b5f543": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Both pages document the same parallel paste with tabs by default, a delimiter list with -d, and sequential mode with -s. The newer wording explains the resulting lines."
+    },
+    "feb9a784ecaa95848c01f84142905816c176da3fbd412346ad2fb317db0f0f37": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The final period in the -c description changes."
+    },
+    "6ecafcd1a4c2ddf5babba717860912d1d24d060fb202d06822ee8d7023165708": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The final period in the -c description changes."
+    },
+    "8568fd8cfaa80b33560f5849e1a99e6041d961c5b221f6f428992bbfa97ec5c9": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The final period in the -c description changes."
+    },
+    "5cdcf169fcb4ad1edc225c0e2e7c63945e9f0215026a495f6048e3a0c81f6b63": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The wording changes from null-terminated input to null-terminated lines. The synopsis and null delimiter are unchanged."
+    },
+    "9475cdfe50d520dc56770aa3278a50d68e092fb2d91ff413c49c2b142d5561df": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The hyphenation of human-readable in the -p description changes."
+    },
+    "227b4bb48702eb594395b3904c733ccf546a4b278e612323fff53f91c25a2545": {
+      "label": "SAME-REORDERING",
+      "evidence": "Input lists the same sources, command syntax, and defaults on APIs 23 and 24. Only the order of the source names changes."
+    },
+    "7331bce27eb01615bd80f4ded95fd052eb7c657f6860f9362ff4b9310c8812c0": {
+      "label": "SAME-BLANK_SPACE",
+      "evidence": "API 35 puts allow_dnd on its own line after set_dnd. Both entries and their arguments are present in the API 34 capture."
+    },
+    "4e86e7af3e757e276e739039dd5303ba816a8b9cf719f9b6cea4223619247543": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "API 36.1 documents set-device-locale, get-device-locale, and list-device-locales for the first time in the captured help. App locale operations retain their syntax."
+    },
+    "e21cd3d40ec440388c6c35007b09bf8aca45be64ca77d707d7d5ee299b88f63a": {
+      "label": "DIFFERENT-MISCELLANEOUS",
+      "evidence": "The API 26 parent help begins documenting shared applet options, special operands, and numeric suffixes. API 25 already accepts the parent --help probe. The new guidance warrants a separate help page."
+    },
+    "b1b1aa2e7cfe7fba82b07021f102089588751f3a77fb692b2bf4ffa9fe3441c1": {
+      "label": "DIFFERENT-MISCELLANEOUS",
+      "evidence": "The API 29 help adds stdout to its description of the dash operand and documents fractional durations and unit suffixes. This adds usage information for applets."
+    },
+    "75132ce9f396dbe85e09be2e864778b91154eeb7e0a11483075611f743217f76": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "API 30 adds a flat-directory symlink example using existing commands. The dispatcher synopsis, options, and applet conventions stay the same."
+    },
+    "d106d89771d72d40c2800106ac32efc689420484879ee74541d5f418a36f5a51": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "API 31 adds a banner and replaces the symlink examples with an installation FAQ link. The dispatcher syntax and the behavior described for --long remain equivalent."
+    },
+    "bc213aa2d4fc7022b41c95fa1de6b40b356627736685b3bd3a14780b6708ab27": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Only the version banner changes in the parent help. The individual applet help is compared separately."
+    },
+    "0f56d3e9a1d3abf89d51a8b5e9c28005bead9aabeb9fce998717115c8d5bf38a": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Only the version banner changes in the parent help. The individual applet help is compared separately."
+    },
+    "e137c12f97c67bd9e83cdd79af9830dcc583e1742f9a15bae6a9ab177b0caf59": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Only the version banner changes in the parent help. The individual applet help is compared separately."
+    },
+    "c4bc7b52f747d545d9b99445bb2071d949c17d2087a3b3da966a8ff9b236cc48": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Only the version banner changes in the parent help. The individual applet help is compared separately."
+    },
+    "b57498ca9e54ebe5168d0f8f4ec09c944eb718f5c704daf86445b1578ae017e0": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Only the version banner changes in the parent help. The individual applet help is compared separately."
+    },
+    "5770ebaa947388b9afc04a27e2cb9752338d5db493ea65b6da8963c18aaa0a90": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Both releases implement the documented operators with equivalent result types. The newer help statement that every operator yields an integer is inaccurate: the regex operator can return a parenthesized match as a string, and logical operators can preserve string operands. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-14.0.0_r1/toys/pending/expr.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-15.0.0_r1/toys/pending/expr.c"
+    },
+    "4bd6c9c5ee33f0d910cb044576547a108f7fd7639703e505451bb9eb97401faf": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Android 10 recognizes a UUID= device operand and looks it up with blkid -U. The Android 7 implementation lacks UUID device resolution. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-7.0.0_r1/toys/lsb/mount.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-10.0.0_r1/toys/lsb/mount.c"
+    },
+    "a1d0e9a0b63950707f8388b6bd87d87e18279b6a8d5e9372b886e1d4acb62821": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Android 9 enables floating-point parsing, and sleep already passes a fractional result to nanosleep. Android 10 explicitly scans decimal digits and the help documents decimal durations. The displayed help does not describe other floating-point syntaxes. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-9.0.0_r1/generated/config.h https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-9.0.0_r1/lib/xwrap.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-10.0.0_r1/lib/xwrap.c"
+    },
+    "4d53c200a9ad3224f62d3d4952c09eb98f21854532fa1e37226346a72957a76e": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Both releases format inode status-change time for %z and %Z and modification time for %y and %Y. The newer help incorrectly calls status-change time creation time. The implementation keeps the same fields. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-9.0.0_r1/toys/other/stat.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-10.0.0_r1/toys/other/stat.c"
+    },
+    "6355bd57f26b107ff50174413575fe6af472e995ac0def77d66e990514cd0b4a": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Android 11 prints f_frsize for %s and f_bsize for %S. Android 12 swaps those outputs on Linux through statfs_bsize and statfs_frsize. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/heads/android11-release/toys/other/stat.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-12.0.0_r1/toys/other/stat.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-12.0.0_r1/lib/portability.h"
+    },
+    "dbd23755e09007c6b118ac0a020bb803542e4b6eb48a88119a25f64a3a09ff20": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 16 QPR2 implementation accepts direct in iflag and oflag and sets O_DIRECT for each I/O direction independently. The base Android 16 source lacks both modifiers. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/heads/android16-release/toys/posix/dd.c https://android.googlesource.com/platform/external/toybox/+/refs/heads/android16-qpr2-release/toys/posix/dd.c"
+    },
+    "f503755ea1a4a9e9403c9781f5394415055dec57d454437d1074926b284f1e34": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 16 QPR2 source accepts --no-dereference and handles links directly. The Android 15 parser lacks the option. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-15.0.0_r1/toys/pending/diff.c https://android.googlesource.com/platform/external/toybox/+/refs/heads/android16-qpr2-release/toys/pending/diff.c"
+    },
+    "92c102f35cf97bb3f240be7b3afe65a3fbb26e95bf8284bcee7f9575999dfb29": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The implementation of -t / --systz changes. Android 14 supplies a time value to settimeofday. Android 15 supplies a null time pointer and passes the timezone to the kernel. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-14.0.0_r1/toys/other/hwclock.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-15.0.0_r1/toys/other/hwclock.c"
+    },
+    "4d9bf92f01b059985801d3d8ffde3623b1b9ff31984032da4c6c4696ee07061b": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The tagged source diff changes only the help block. Both versions already accept -n and default to an adjustment of 10. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-14.0.0_r1/toys/posix/nice.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-15.0.0_r1/toys/posix/nice.c"
+    },
+    "aae4adfcbc93677ee977ae67bab7d17c1765bc20667addea1fa92d916f808fa5": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Both releases parse -x for hexadecimal sorting. Android 15 adds signed key positions to count fields and characters from the end. Android 14 uses unsigned key positions. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-14.0.0_r1/toys/posix/sort.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-15.0.0_r1/toys/posix/sort.c"
+    },
+    "bbdb99b912a1d1f1744b4686a0ecbaf022998f34ae736708d1a5e954c006e1f0": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Both versions already pass PID zero to the affinity syscall on the -p path, where zero refers to the calling task. The changed help documents that existing behavior. The separate no-argument implementation change is outside the shown help diff. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/heads/android16-release/toys/other/taskset.c https://android.googlesource.com/platform/external/toybox/+/refs/heads/android16-qpr2-release/toys/other/taskset.c"
+    },
+    "dad057dce228d48bb4a5c9552666c68a7a549abaae1da1f76bb598f7ff620192": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "Option descriptions change capitalization."
+    },
+    "e60e234d4507d21b3a43b52b5cf0a7e486746c4a28dec44f43df38e76e98eedd": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds multiple names and explicit suffix selection."
+    },
+    "95062ff321b865cc3dff0d6176fdd0ec206c62ca577662e8d65a440080b2b01e": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The bzip2 banner changes version and date while the options stay the same."
+    },
+    "12639de23c4a1ee68e8bf2ee2a965897ca4eaa8fa053e377c482060a3887b44b": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "FILE replaces filename as the same repeated operand."
+    },
+    "2ea35871db6d5dfc75f1ad8806a27f44375223fed1f76f41ed13d9fef4861898": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help switches to the bzip2 interface and lists decompression flags."
+    },
+    "d0402bc18707bb0748be96f1197c942ef2e52935d5a4a5a4c6a586b20e6515e4": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Only the bzip2 version banner changes."
+    },
+    "fc40d171594a7a41d050a1e5ba451794041ddbd1caf259b5cc1be00f0d291f10": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Only the bzip2 version banner changes."
+    },
+    "1475dfe580e9e7bddbe8b0db388f02deaa90271a59b825ee45735fdbdf016bc2": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The library banner changes while the displayed interface stays the same."
+    },
+    "f5206e041a9e73cd042589328693d1da5e09b6eb33ee8c4943209b4ee4e06b3e": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds a day operand for highlighting a chosen date."
+    },
+    "93bedf6ebf7b399e4673175f1efa5a3c1c4154aa3c950089a5e425ea7cf617e1": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The synopsis includes the already documented -h option."
+    },
+    "30418ef5857ebdf8469a631bd46f94da00a203e8fcba3be46a3e1f77f7c064a9": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage adds -u and -B."
+    },
+    "decf16a7bb809784ae8e6fac3e5f6b289be293790cacafe4b18ed2b808570b18": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The documented flag set changes from the Toolbox forms to the Toybox forms."
+    },
+    "1aaf7f415d9545d498f6a1d0ae67c52a38987fda0004002afbcbe32ac55565b7": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The descriptions of -u and -v retain the same behavior and examples."
+    },
+    "6dd43b0fb3ec073cf51a82bbe35162c5dd62483a5f662de1664c7280f8ac4e3f": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The file operand changes capitalization."
+    },
+    "c0f0f7ea6ceea74b78a4235be94d9fb020c65a63758f186cebad2c0c28c3ac95": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The Android 10 parser already accepts -H. The later synopsis exposes it and reorders -L and -P. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-10.0.0_r1/toys/posix/cksum.c"
+    },
+    "e8a4d7d9b7afd55712ace6cd81da4d356e146d86d8860866d61d68c589b15f27": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The usage trades -b and -n for -s while retaining -l."
+    },
+    "614db80b735652e4dcab86f0d259d2ef923611aeb970c57743f3a800e5d1e620": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The -l and -s descriptions change capitalization."
+    },
+    "531c6ed1ad46c2695aa589188ac906a7b45a3bcb353f53feb026cb2c42d65e98": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage adds -n, optional stdin comparison and skip operands."
+    },
+    "862b9209af24c5d165996c662ebf610e11a23d40e848f01e9251f79818c9f9c2": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The same three output columns and suppression switches are described with revised wording."
+    },
+    "4a8218c9206c3ad28421bc21c5048262155e81f536cbdae4b2edfe41998326fa": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds --no-preserve-owner."
+    },
+    "7d13cef34ddcd19e34d1ceadb9a476ce64f375a66073cfcc8580acb1d12315c9": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The archive modes retain their usage and descriptions and the redundant note under -v is shortened."
+    },
+    "816fa54a7bb0d0409ce93f0ac6865b6e459090faf08b9259e6fa527712cfe462": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Only the Toybox banner and blank lines change."
+    },
+    "902efe7f78fcee302a7088505dd2759516307667fd10daa47c7d8a28f2fe7504": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -R USER:GROUP."
+    },
+    "e8cc8c5f8f21fa453aaa30cbbee2adac7f34888261f39da53f9873236323e840": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis and description add -L for following symlinks."
+    },
+    "feee059e8535d5cb1a3e60afa154c59715eed83031a32a2be3d44d75a25f7173": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The same option descriptions lose punctuation and standardize capitalization."
+    },
+    "f642f063f536b979c859d0ea340504485671bcd8636dadb7a42e02a274b5ec1d": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The synopsis is rewritten with a new field mode, delimiter options and ordering controls."
+    },
+    "14b9e3ad7ba5d198dc4231a8202a5428ca4722f624b52aea2d2fe48151b16dc4": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The synopsis includes -C, which the older options already describe."
+    },
+    "b5346cbfa43abb5ef6b6d2885b545f4de0b8a2a3d61628622d2f83c857d8b46f": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The input delimiter and output separator retain the same defaults."
+    },
+    "37db1cf5080ac26b32df6939c474102a973e22a06b2bd11b7920097e7a8f579c": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The same operand syntax gains a command prefix."
+    },
+    "3d5dbf9ee5203673cd387e5f9670202463d4be4f53b31b332bc056af1c20c5be": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help expands generic operands into concrete block, conversion and status forms."
+    },
+    "acee02e21836b228a978550043fc6ea81d5a6f9dfc9bf0d44fde33cd6cc44d42": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis exposes input and output flag operands."
+    },
+    "9e617e43bf6a7bae1e691604a5868a7cf684a0aedd1b14b5f5877b025d00719b": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help documents the --color option."
+    },
+    "60f70beae3a4e50e8e1a44092dc40c7fad0b611ceb3f630a24c8f6da4487f8c8": {
+      "label": "SAME-BLANK_SPACE",
+      "evidence": "Indentation between the same switches and descriptions changes."
+    },
+    "90e0ff43f7f6a4e37b69b0c8c317b57e9279497b6fb3e657b76490bc3a9055c2": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -F REGEX for function context."
+    },
+    "4d665806c2edd2a0972f1579356319cb92ba49c2137dd38d04978594498f69a6": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "Extraneous whitespace inside the -F synopsis is corrected."
+    },
+    "f0bfe669bff1d6abacb8d86382bcfb35fadfa8cb918fbcaa068c8e8526f51a03": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "PATH becomes a repeatable operand."
+    },
+    "9655da62ff15642c0eb0c44c9f294027adc2ff306ef17e9fc00c26c2ad435e69": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Toolbox usage includes additional short flags h, i and n."
+    },
+    "508c77246da5c3728a6e5248441ed80049438d2cf07855789a9b71ce2535c3fc": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The Toolbox options give way to a different Toybox syntax and block-size interface."
+    },
+    "5e0d80e8d57b2d78b8a6bfcfd51cb85774e9893fffd619904084841b97066e17": {
+      "label": "SAME-BLANK_SPACE",
+      "evidence": "Alignment changes while the same options and descriptions remain."
+    },
+    "acc5ca9f3cc83feb5812afdb38aab0278325b02c65313f63ffe33aed9fb0a1af": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The displayed grep implementation changes and its documented options differ."
+    },
+    "05b1012c9a70e5e23f914704230395241b4d488638a521d1dbaa6902182175d1": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help adds -L and -Z and revises option descriptions across the shared grep interface."
+    },
+    "d68febd0a87689eafed64ac983cac7369a1096d7fcc3f0d002dbf80df78e6bb5": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The documented flag set changes across the shared grep interface."
+    },
+    "81aebd4898a1bc79ab1a63091a1a3b936293b99ee0a3573e48912fa86a0d8561": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The same command and arguments use different placeholder spelling."
+    },
+    "b90bf67ad4f573f039a9a23bef2102203b86474bb12319fb97bde8e3b261409e": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The variadic form abbreviates the same command and argument sequence."
+    },
+    "ff24fee4e37b3d68ec4864c9e78c04e51094e192aa968326006ef166b7137269": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -e FILE to override the executable and includes already described -0."
+    },
+    "bb45a76a427559911fb4a513fb23df46fc4de4890ca436a95d0edc85aedbba75": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The spelling of beyond is corrected."
+    },
+    "5dcf8202ee073917e050fdf48118cd20477bd7d6bdcb29e807924af30515b22c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -o offset."
+    },
+    "bfc4d2e800c73f272d363c7830d81c65526755d9249264028796a79d17600c83": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The displayed grep implementation changes and its documented options differ."
+    },
+    "371a704e9607e34edb374e477d775c3b079b87509377ee452661d670b8323816": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help adds -L and -Z and revises option descriptions across the shared grep interface."
+    },
+    "fe6e17ea783f769041e49fdb71013cac4d25e557e5fe4255ad757c8d2d5a3d45": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The documented flag set changes across the shared grep interface."
+    },
+    "1058060c316ca06ff0939632f631daf703ad3ed768a50ab832133cc884e5fdc0": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help adds /MODE permission matching and revises the documented predicates."
+    },
+    "8a50887f3fa14be8e7f8d515923f76daf47f4cac6c74f5ea28a063e6f15e3dab": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The time predicates gain explicit hour, minute and second suffixes."
+    },
+    "e0598d8be213f732f6bcb3cfa4df07c028a437b43c05480b6a142ee2a2f5635a": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds the -executable predicate."
+    },
+    "e473bb33974670f7c42c35530611e826c93d287aaf9e908dbdb4dd4da202b9b2": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds -samefile and -quit."
+    },
+    "cfe4192b05e8423fb70271bf49290a83f101369139e28006b07096f38a8a53c3": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The predicate table adds -readable and is rearranged."
+    },
+    "6b815d6f1da14e21b89d59bf9c5b0f39a036b03e3488ddc22ef557ded9af5038": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The same four option descriptions lose terminal punctuation."
+    },
+    "0e7cd9fe23b8b2e7825d6d00b4e58cd0b139c18cb3cd8ecf8c7ff17c46654b14": {
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "evidence": "The displayed grep usage drops the --color operand."
+    },
+    "5beb2bfc6daebe393a1a5a658216b0acfff816b57b93326d785f56ebe4914cac": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The displayed grep implementation changes and its documented options differ."
+    },
+    "97c62bafd09dbbea7ffbf0463ce5dbeec25910db62ee34822db8b1f8ae7ab98c": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help adds -L and -Z and revises option descriptions across the shared grep interface."
+    },
+    "3761d3ac7bdcb417a2601a29f3a654b2fefcb25bf835e126bef096f2e03d5de0": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The documented flag set changes across the shared grep interface."
+    },
+    "52c27e72f1f369d7be8551d5e5c38ddf6674abc2662314cd11d9cb2cafcd7a96": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis and descriptions add -t for an integrity test."
+    },
+    "78f24d7e14dc353a6852479ddfc0f4d89a4e64cda9f09ec618ca231e376ca68a": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis and descriptions add -t for an integrity test."
+    },
+    "9cb9946f30d9a2c23b73962e9feaa1613023a540cf3ab758a1a2d331072e6fc7": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The synopsis renames placeholders for the same count and file operands."
+    },
+    "3dba291c380cae5c532ca12dcc6b21dce819eb1a3f24ba3089399d90a0c26d91": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -b and -F to the hostname interface."
+    },
+    "04008a16c235c0d981b137bcaef8321b8a7d053bcb22669cfda0ffcc26d8edc3": {
+      "label": "SAME-BLANK_SPACE",
+      "evidence": "The separator between switches and their descriptions changes to a tab."
+    },
+    "a9066f655672113f10919a3daaf2964e059ceba58cc5a8dc634b525ca54b4654": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds the d, s and f hostname forms."
+    },
+    "c67c997d4d0138895add999cbbb1f2040bb650283d5474575442c8cf893d1805": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The hardware-clock options keep their descriptions and the new introduction summarizes them."
+    },
+    "063c42f71e794c91e81b1f718267a9e583d5e65a5d5470b27e347f85fb141c11": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help changes the default device from /dev/rtc to /dev/rtc0."
+    },
+    "7544bb188ffb2c39775bb1d2e30ae60b1ef7a4262db7d1434bbfd45e65f0d807": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "UTF-8 is restyled while the default encodings stay the same."
+    },
+    "c5edf8802194deb284bd1920820ab2d8fd671d504a8b9dbad58e2824f8e42f5f": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage adds -S for a short interface view."
+    },
+    "da06edc0de3101c84f1bb4e8c1bcc68ed34a18f59ad0dfd6740369e7a02cd1c9": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds a rename interface action."
+    },
+    "feaba20b1de0ce82886b6b4fc3bfbf3b1376e9f719981777e6ac546a29ba181b": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Machine-readable and machine-parseable describe the same output mode."
+    },
+    "3a6205aff23e0f1939e39a9bbd9130ae47c84e14ee697cc6d2c46c068dd2070b": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds numeric output and an ID database file."
+    },
+    "17ea1ba837dd9da563f3be9cd2aaf70b100beab390fa2a857d03d36b963bc6de": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds the -x configuration-space dump option."
+    },
+    "7019cdc3905b91b7b122116be06a9ca3420fa32fbea19a2b0b60d309a2c8f988": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -i for the ID database."
+    },
+    "00992833a96d446b0f7a793270e40495675d5e1a66f134053c06821f51e46a76": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -t for tree output."
+    },
+    "d6cfd36700b2803a556df2d0ab17ad5b53ae3e7e23fd49736c9f3c65a3bb4360": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -v for verbose output."
+    },
+    "f595b244d77b831caf01eae3ec78b02d9638b79298d201520c12d836284e2cf8": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage adds checksum verification modes -c and -s and corrects the MD5 length."
+    },
+    "5189061f4613fd7461e91827337b8231fab1392922bf62b7101e08838b0c0794": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The shared checksum prose still documents the same MD5 width and flags."
+    },
+    "70ffcdf958c563cfe6ecd66d370810e1d609e0371226c3f4b6e6e1aadaf06cda": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -u to report a name without creating it."
+    },
+    "6fea80a437fbf514de7e1140dc9d683cbeaceb068c003d0fa81fd9caae2c1a3b": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help introduces -t and documents different template and directory defaults."
+    },
+    "1161a1d2fe47365b1989b190dc71ef185cf847400fba3dd82594ef8971e0c33a": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The synopsis adds the -t option already described in the older help."
+    },
+    "0ba909448c0b77d0b3833678505ce5ac13995c7dfd33b6cbf146fee64cb38635": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds a .ko file operand alongside module names."
+    },
+    "f8ffac3586589c860484b2fadae71f61f5ce5ba20c7a607408a2236678b49896": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The help makes plural file operands explicit without changing usage."
+    },
+    "034283279cb3bd288267fc89de786d31124b1ad2aeb1d22daa27eb76c81d5f25": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The description changes the spelling of screenful."
+    },
+    "ded8293095efd09a2941b35275e0f20c96ff56bfee13d88f48bc94b7b8024b73": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The new mount usage adds listing with no operands and additional mount forms."
+    },
+    "da44353c8aa60fea3b395cdd2ae887a1797dcd98a075b06cae8bcd26102b676c": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The two invocations have the same option sets and operand roles."
+    },
+    "38c64d7033f65154c24f41c2f1cd928b9a8fe6efc2edfb9207be1622009a3d7e": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The same command and arguments use different placeholder spelling."
+    },
+    "ba8ffa6428573448aa33a92c0ccf29155db4517d71c8b978cc4eda1e61b6f6e5": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The shorter variadic synopsis describes the same command and arguments."
+    },
+    "9b0006a5e211fbd9219bc30a3463d0fe8f33a9b84f6a96ed81cda66cdf303022": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -v for the initial line number."
+    },
+    "dc28f45691f813ff2a18173ae8cd154c51fd427c6d2f46229d78af95c8c193cc": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -w # for output width."
+    },
+    "98edbdfa0b0a3b16daf8af2cf618114fe8c55ce74e68370bdc2acf96ebca9dda": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The displayed pgrep syntax and its documented switches change."
+    },
+    "c3bb0855732733f384682c609837f6c983589ca0b8c08d2e9789225d564f6421": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds process matching selectors and filters."
+    },
+    "6e7990244cef55edce8aa4a068585620b72f5d875e770691146dd6bdcc2b0a95": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -a."
+    },
+    "2124296786dfc484322f149a815119d6152dc649115fcacdebb43e533cce038f": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The -s description loses its terminal period."
+    },
+    "3da630fd4cf1cdc272e7b42a77191621c8a4fc3616ce7df39953300d39efb48e": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The same -s and -o descriptions change capitalization."
+    },
+    "c9ef127abb4a77fe0f24f4c618d9cd885ce8f2f908d1b8e48910eb43993643f3": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The synopsis restyles the repeated name operand and drops duplicated prose."
+    },
+    "f7052ce8eab409b460dc327c45c202ba205f0c4e550657192e72a8f8dc6369b4": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The same option descriptions lose terminal punctuation."
+    },
+    "9b554f28de12c8219bbf2e5029356a493856676a868dbb56e0a563229fda0327": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The memory-map description and flags retain their meaning."
+    },
+    "19647b9b07b820afb7d3e8f404716cbe733d271d15256271eb01c77d90fe60b2": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help changes the synopsis and introduces a full-path display option alongside revised header controls."
+    },
+    "2091d9b8b87fbbc7d80469015e48db18b13d86315343d8475014faf9f0c64287": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The help corrects the full-path option from the duplicated -q to -p already present in the previous synopsis."
+    },
+    "99d249bd3ef10ac159534a994c260a391ec3a90f53490b19a65efee500d34e83": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -r for a repeat count."
+    },
+    "57be9fcb832d9d69b8fb010a38c61b9c7e0c0f36bcb3e87e82083288eecc8dea": {
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "evidence": "The displayed help drops the -r repeat option."
+    },
+    "6d90cc3114fb82fc1488f5a4bebea941dc8b261de6a500e8dae85833bdead85e": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -A for architecture-specific information."
+    },
+    "2a9b10fab2dab9f56162e6234d047c01e24c2ec6c20df6b63a34fa1a1c1394a6": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The spelling of canonical is corrected."
+    },
+    "5f6da282a3470c0022b3cf0a681dbc1d952000216c076de908863da619ed7e12": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage changes FILE to a repeatable operand."
+    },
+    "4878b3dca7d3e05ce2a6db9df4748e6e9e9674e9acb300cd158e250462c6e2be": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The synopsis lists flags already described in the older help."
+    },
+    "7d1469ec09918a00c2981415fa03cba662c2727190c60e1e0a1a1a897e3df220": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The same editing flags and descriptions are reworded without a change in syntax."
+    },
+    "21cb396a8a36aae0c3bdb20a081164e24f424bb07fb07804b9b5570c62dc67ec": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -z for NUL record separators."
+    },
+    "8cd8e13ac03ae2dfee421f32b114532d93ffcfa154b553f1848fda37c31bfa5c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newly documented address forms allow inversion and a relative second address."
+    },
+    "440c2306046b86b968ef26ad2dc40417d68146b71101472515e7b8de775937cd": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -s to treat input files separately."
+    },
+    "7a75de1f428db1890b539da64812746876dd4cf9840374e2ff5ccd145c117d7c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -w for uniform width."
+    },
+    "8500b84820e89b66c0fb73814fcd9dbb1fa4d4379735bfecbbb750241c8dc44f": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The -w description loses its terminal period."
+    },
+    "493f65fa176bb7275b566353a4c82ec039b8eb2656284e5a9ac916d406e00a8e": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The synopsis replaces -t with -c, -d and -w."
+    },
+    "63eca8f3aa885c432f98ea71228730a190f9f969677cf0b4a8a54c5a56d08b2c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The shared usage adds verification flags and corrects the SHA-1 width."
+    },
+    "acbe7fd1d96efce7e9a15a4a06a3f3eaac8c210cf29dac247f41d75f21314110": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The shared prose still documents the same SHA-1 width and flags."
+    },
+    "082c6d1e21e5528fba11dedb694aa2b6482f7fa1a9b396f6f6dd7b315aede460": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage adds -s for quiet verification."
+    },
+    "9bc91b03a985736e6840b66ec40c3d2b0c69bb14f956a00307cad7c272c417c6": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The shared prose retains the same SHA-224 width and flags."
+    },
+    "14243806579d9f4ea5ccbcd5d771bce70ad2c7152bb42af4dd4312694343cec5": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The shared prose retains the same SHA-256 width and flags."
+    },
+    "9c27adbc9cc24c27c8854e5fec70bdb266558e9f58c47c824b90e4541c8a9f3b": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage adds -s for quiet verification."
+    },
+    "743d48d8a2a765fbe792f75723af4b713284804ba36b0a6526d473cd56be27ff": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The shared prose retains the same SHA-384 width and flags."
+    },
+    "e9ab2fbff81042cedea0beee8fa89a7e02a5102ab1c6f2226d4d5625de5b41f8": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The shared prose retains the same SHA-512 width and flags."
+    },
+    "f7f816a29312dad4ae1dec7f3c8e7349d9a916caceece7377f10528db384934e": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The month-sort description loses its final period."
+    },
+    "7ddb5192304987b244741e9b729765f001161dc0f40e75d9969654e7954d7067": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -n PARTS for splitting into a fixed number of parts."
+    },
+    "ff61258774cf19ccf17d83eaec8e7dd39e2d4b9e147db8420a26d789c7fdc982": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help adds output and memory settings and changes the newline option description."
+    },
+    "9a544eb8d202f55e45e304a0cf2b8b140f371f326e3e37a44b4177dbb833a256": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help drops -scratch and adds -quote mode."
+    },
+    "920b587c73756bba10568399a963582ab56afc8eb1ab349fb6e8993bbedd6d3f": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds append, memory tracing and read-only options."
+    },
+    "3ffd94c137d31afe7ae5a5c31b7e7d01ed98779f87950be3fd96912ca506ee67": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds -nofollow for symbolic links."
+    },
+    "2f7a78ec7d7d6580a6127ab62e10488779a9c20da9a38436c25841217f1e29e2": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help adds output modes and database input options and revises the option list."
+    },
+    "46205a0bfe441a891f55e4e9922fcdb76da908b324f8b72bdc64b30301f55f49": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds the %T filesystem type-name format."
+    },
+    "08d3f064a8106721a6dca6ccd3011ca178472b9351ff5049c296608f0c58a407": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -t and -L."
+    },
+    "d3a5f5dfc4ec3cbd0dc8b68e89ce3f200ced363f04542c30ed44a9f442f6cea4": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -t for offset radix."
+    },
+    "ce0e5bf84db2adbcb2081c1da51c8da6acafa7244837a1a45a14600cb1833fb0": {
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "evidence": "The displayed interface removes the -A alias while retaining -a."
+    },
+    "35bdde54ea2082cf6169865de575bc3908326cded83a726884570bfc0d5cbf51": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "A period is removed from the unchanged -n description."
+    },
+    "d059096484e431a3e03f3c0e3aa8dfb3dc03409a85ab21d9e57533a6b0b32c8d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds -j for bzip2 compression."
+    },
+    "80bbdb379374fa1011cb7f55a55913ff257dd49e4ada21a7e12b68b253dafa75": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds -I PROG for an external filter."
+    },
+    "525f1edf5d0268eecf2f838811609c4e7c8113791d2ce440264d2775a3e4a9bc": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds --selinux for security context handling."
+    },
+    "be967b51204b144419a64ce8765b036fae5ffe9adb6c7f913e6d01f7a0b29a66": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds sorting and NUL-separated file-list options."
+    },
+    "169f025677b5a3452eb335ac30e5510dce2eb3c3bfb1e50d06e0a25c5678b24c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds the Z compression option for zstd."
+    },
+    "3a4e2d5e0aa5c5eb162cd38861e75ee960b1f7cbd482315185e93bb08253f9b2": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The same affinity options lose terminal punctuation."
+    },
+    "318f13247a0b419c8cfd468b67ae10cc5a545d75c46b3a6006d591065b039611": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "A spelling error in existing is corrected."
+    },
+    "165262cfb9fb81b41d9b9be4e9aa8f394af6163ba7eec3f814a0c1b9bd60b3a9": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -c for listing CPU indices."
+    },
+    "f071c7bad06fd08cbb1fe039f897f910b430f85783197ba4f7eaec7492952751": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The -a and -i descriptions lose terminal punctuation."
+    },
+    "3b0426c110e65a159a1d5ddfc1c6f308d2e5c25d32b0eaca681977862d89783f": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The descriptions of -a and -i change capitalization."
+    },
+    "108397e846ce1c17a0f60b1cfb04e147597286efe68acad14f01e4ab0c086ce4": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The same file operand changes capitalization."
+    },
+    "004cd413c474b78b6d0272ba1558559f974166b76681bc2507e0acd2a49770fb": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help adds verbose mode and changes the documented status of -p."
+    },
+    "407812f1658b2b5d4daa3261e37c7d67e612b9b25d8793ee434077f37cdaa6cd": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The help restyles the same POSIX and verbose modes."
+    },
+    "306164a18fd96ff515d4a17946d8202630b902a418865bda14329e42a7f38068": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "COMMAND... abbreviates the same command and arguments."
+    },
+    "f93a3f997879ece4191858cdff5230b4eaca1247be92431dc7be1344b953d550": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The same -k description loses its final period."
+    },
+    "ebf28227349f5e8189c008190e8fa94a8d519629b404fdb182e37d3a417dea7b": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The duration placeholder and its description are restyled without changing units."
+    },
+    "ab7a44b99efd1e4810886da5fe2c2c49b09261c86b9b0eb0e0115d9344dcf002": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -i for idle timeout."
+    },
+    "9c9df5d04f12736d92fbe57545c54b2f8b5becb3666e4be806533fb9cd8b8a63": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -v for verbose timeout reporting."
+    },
+    "1e6fa5b8eaec052ea2e9400148d8521d130ec98a3ae35135a380b6312eb09963": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The same Toolbox usage loses an invalid-help-argument diagnostic."
+    },
+    "05c39b7b1cda341a39e74d44a34db25a71509759658ac4bfd8643dd7f343fd2e": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The same Toolbox usage gains an invalid-help-argument diagnostic."
+    },
+    "adef26443b920fa480e6a860efe05ac6812002a12b30db054150103b78819c89": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The thread display switch changes from -t to -H."
+    },
+    "f837b42eccaf0bb1d5a1a9a2e837242cdb09da581c3253073114d47b7f52abc7": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The same Toolbox usage gains an invalid-help-argument diagnostic."
+    },
+    "1a2c10e47dc1853b5546d2459d7139359a4f286e6f5797b2b155e91550926400": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help changes from the Toolbox top switches to the Toybox layout interface."
+    },
+    "b1ce749035fd25ae04c2ec43741531013c2b68244f2b85fb3c0532952e44bb68": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds batch, interval, iteration and selection options."
+    },
+    "3210037b226c0e464532ee2a8ac79408101ed1c4c0be62afd9302e8eadb64260": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -m for the number of displayed lines."
+    },
+    "80d16a5bbae787c134c88aaf3f5bd85325b38e3d2a40f475ea1c19e252f7639c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -h for the new display option."
+    },
+    "fac4f300539604fec876cf19a4bb485cc93cfdc2d146ee21f88f7364192c43d5": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -t for truncating SET1."
+    },
+    "ccb3ba9e1483e5a94c63ffb60bbc7f2825f01d5cb4b59cafdd874c5bf3efe6f8": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds the -x resource-limit selector."
+    },
+    "73796fae8c8d79d1af7ebae1eb88a56ffd96b0b6e117da5089f8562bd7160231": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help changes from Toolbox iteration and delay flags to the Toybox vmstat interface."
+    },
+    "9771ff26b565802030d45c54ec7ea4cd2983efca02ba7926e70edf90db90ac90": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Android 7.1 requires a positive -w value and Android 10 explicitly accepts zero to disable wrapping. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-7.1.1_r1/toys/other/base64.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-10.0.0_r1/toys/other/base64.c"
+    },
+    "d059b39811fe155c5b3c637137c8526863aeceee2159cb24818acffec43d00fd": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Android 8 writes the trailer unconditionally and Android 8.1 introduces --trailer to select it. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-8.0.0_r1/toys/posix/cpio.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-8.1.0_r1/toys/posix/cpio.c"
+    },
+    "16b5c17247a7d3f950b1bec8546aaa7cf1b5e82b71ccd746a97220cfb8427694": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Android 10 recognizes d and u as ignored flags and exposes --trailer. The Android 12 parser implements d and u and writes a trailer without that switch. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-10.0.0_r1/toys/posix/cpio.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-12.0.0_r1/toys/posix/cpio.c"
+    },
+    "a8757311d4e91bdb21f789890ec3ee70733c974619d406d7308bc5a78e8550c2": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The descriptions change capitalization and spacing while the options retain the same meanings."
+    },
+    "ac1007129941202cf58489a5e6eec92fe5594fef9870188e81fb38d37d142bb4": {
+      "label": "SAME-REORDERING",
+      "evidence": "The flag list is reordered and includes -b already described in the previous help."
+    },
+    "cc27148e0df1103c1a6db38a192cee59008f6587e39829d4d37c8e02d1f7d119": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds -0 for NUL-delimited output. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-8.0.0_r1/toys/posix/env.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-8.1.0_r1/toys/posix/env.c"
+    },
+    "780e56bf0b034b5b340682b1bc40e075fc12d68a1affc63000e556ca6288ec79": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The displayed syntax makes the -l allocation size required and specifies a default offset of zero."
+    },
+    "26aaa762e10afeeb81e977efef8d2e773b4d81da6aa0c26573558460babced2d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds the -context predicate."
+    },
+    "c22c450c6d6199f90f5dbde16cf838da0421a8be8d84c2330d97d120a0e2d642": {
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "evidence": "The Android 12.1 flag table contains t and the Android 13 table drops it. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-12.1.0_r1/toys/other/free.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-13.0.0_r1/toys/other/free.c"
+    },
+    "0446cdd208fcc4067bce493139acdf1c3b3c1df643ba8be676a33483ea81daf1": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds the netns and l2tp objects and an address-flush loop limit."
+    },
+    "70eced5437f6086d73f454c6c628b5c48281a3ca20a8d75b1f31d5b7bb5edbbb": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The synopsis changes both the supported object list and its global options."
+    },
+    "7dff3feb32428d37062a06808d91da737e50ff4425a7ffaa1c56e193596c56b4": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds macsec, ila, vrf and sr objects."
+    },
+    "e7c5dff7ecebc8a30fd9854a4360de98489b7fc9980d1be1387a375ef4e4ae8f": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help documents -D to print domain numbers."
+    },
+    "49368cf5909c2e6c2a2fbae7943c464fb4c6b606b808e8b2381dff14a17a0b9d": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The descriptions of the same line and numbering modes change capitalization."
+    },
+    "696885160e582f9ec3329aeda24224549963903b3aa7b9d8ca6047dc3eef2e91": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The same sequential mode and tab-delimited default are explained more clearly."
+    },
+    "ffa1a97a2681b6e610397c452cb73cb2c983d8b2d1048f6d7ae94aad7e06fd84": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The synopsis changes L to l while the descriptions already list -l and the separate -L SIGNAL form."
+    },
+    "4d8b2f125ae290757d4ad22ca0f31700c1e83bf61c9a666a394471ba556b3581": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds -x for matching shell scripts."
+    },
+    "05b9aeaee1163a374ee4a94b72e6ba382fbaca671e6c1af43e621b5f031fa2b2": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The Toybox help exposes canonicalization and output options where the old usage gives only a generic OPTION operand."
+    },
+    "cf5f11ba681f75dfc766f45b6fadb95f3c5f09f99236350a3f5d7e5508dd2beb": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Android 14 adds z to the parser. Both versions write the resolved path under q, which controls diagnostics. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-13.0.0_r1/toys/other/readlink.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-14.0.0_r1/toys/other/readlink.c"
+    },
+    "e376b975e56fd495b1d09ae045b5d472ccc38ca41b7c59c13a0d16dbe152af8d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis makes the duration operand repeatable. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-13.0.0_r1/toys/posix/sleep.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-14.0.0_r1/toys/posix/sleep.c"
+    },
+    "22392a01fe44b8315b0bb5d5901c29d69d910becbc2d71672129d6bc193eefa0": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds -V for version ordering."
+    },
+    "a54e098963116bfaa615ed36efe8fe91f1c1a8ea7cde2130784eac66abdef791": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help splits the check modes between -C and -c and distinguishes their output."
+    },
+    "55377a3931553a6dc72ad4b315c5d053d7cc076c2cd80ac89e4b9303442ed80c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help lists mmap and newline fields in addition to the earlier CLI arguments."
+    },
+    "6bf2059f1e2a28f54ae97b2e54af38f522998a6d383bd86ebbef56f32e1bd17b": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds %C for the security context to the file format table."
+    },
+    "dd703cc60d80507ed59755480fb0f27efbb8162d40f296fa20754f4fde828092": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The same tail option descriptions change capitalization."
+    },
+    "fa6029e24a5ee9739d198299e6693b0c6d75c14deae8cebe2cece63a54c12215": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The documented interface changes to a rewritten archive command with additional modes and options."
+    },
+    "722bb807fd3481c8266eb066ec8fd39e16c319b149fd596d69991cc295ea9437": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 11 parser introduces -h and uses it to disable highlighting. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-10.0.0_r1/toys/posix/cal.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-11.0.0_r1/toys/posix/cal.c"
+    },
+    "c09353a74c652aa3acfaf714c2d902ea108811f3a3e6323e5ecb93283db47106": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Android 10 omits the printed length under -N. Android 7 always prints the length. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-7.0.0_r1/toys/posix/cksum.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-10.0.0_r1/toys/posix/cksum.c"
+    },
+    "fd0dd249bdba65bd64c41533ad74a1faf8b2257700dece930877a587a4695bf8": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help extends -D to cover field-mode lines without the delimiter."
+    },
+    "281699e88a0d0a4e877f9dd3840e2db9714bddb8cc0d2e97914912dc2d6c0ef1": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help documents that -n rounds byte positions to UTF-8 boundaries."
+    },
+    "c97678f270552a7af34d8c0dde3bd20c5f942b1af21332acdec11ed32f40f8fa": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help and parser add oflag=append alongside the existing copy operands. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-13.0.0_r1/toys/pending/dd.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-14.0.0_r1/toys/pending/dd.c"
+    },
+    "b11d338daf3e875b36f76e60ae5961ae480a6eb3f765449762372d57575e888a": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Android 14 and 15 both initialize count to an unlimited value. The new description states that default. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-14.0.0_r1/toys/pending/dd.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-15.0.0_r1/toys/posix/dd.c"
+    },
+    "830cbd4a99c0936fb4ad28cb9c5432c0ff3064ea5722cf915bf1a87b83c3348d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Android 12 adds -b to the parser for apparent file size. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-10.0.0_r1/toys/posix/du.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-12.0.0_r1/toys/posix/du.c"
+    },
+    "e2c332278383169af141f6f4cbf41542d69ffc4a4ee3c769bab4aa90a9831336": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds the -true, -false and -newerXY predicates. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-10.0.0_r1/toys/posix/find.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-11.0.0_r1/toys/posix/find.c"
+    },
+    "a5a08611832f6ff2fa4d5541f5063b84c915d8fde1389570e150a315c04b9281": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Android 7 introduces -h in the parser for human-readable output. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-6.0.0_r1/toys/other/free.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-7.0.0_r1/toys/other/free.c"
+    },
+    "53dfe505ef425cc94cf15092770ed778890130857b75093ae7d28bc13a216e75": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The Android 9 and 10 implementations use the same unit conversion. The new description states the base. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-9.0.0_r1/toys/other/free.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-10.0.0_r1/toys/other/free.c"
+    },
+    "b348222421166f677656256189c3b62b87444f19fe8227241b96993526d7456b": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help changes escaped output for the sed l operation to include newline escapes."
+    },
+    "7b744c31a309db60c4d539fab8c3f562b4067a1254f1a0e8926fc45c2af6280e": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Both versions process -e and -f through the same argument-order loop. The Android 15 help corrects the earlier sequencing description. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-14.0.0_r1/toys/posix/sed.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-15.0.0_r1/toys/posix/sed.c"
+    },
+    "09081ee61cd8da602f11911f084926060076bcaccc8c24b85911cf6d98107a4f": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Android 15 counts occurrences of -c and uses a repeated -c to request a forced controlling terminal. AOSP https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-14.0.0_r1/toys/other/setsid.c https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-15.0.0_r1/toys/other/setsid.c"
+    },
+    "dd389c28b2fd1972967eac76b1c68c49eac36a803fb7ca69eda2983349841c5b": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The flag letters and documented keywords retain their meanings while their order and formatting change."
+    },
+    "6d6551df672ebabc53467b62799a7f89cca31c0eea296c786de9a5cf7907367e": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The description is unchanged and the shorter spelling omits the redundant optional FILE placeholder."
+    },
+    "43b024c8dc96d3889a8584c92a7637843cf90f59789e35744d9e99873e31a911": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The older help already identifies POSIX format as the default under the same -p flag."
+    },
+    "b608b264f871df3a646dc4b372dea5e3bcccdac75dfa1a12e48d140c7f1b056d": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Android 6 prints the SELinux context with getcon and Android 7 obtains the same context through the LSM wrapper. The wording and spacing of -Z change, but the Android invocation still prints the same context field."
+    },
+    "52c5fac48247bea16974aba1cc548830cad408dad34eb926f46f9569e19e057d": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "Capitalization in the description of -s changes. The switch and its exit-only behavior are unchanged."
+    },
+    "4d139a1e75a1f72bb073f62b56fede3225d578f514df533e077304286acf8693": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The revised wording describes the same stdin terminal, error message and unsuccessful exit."
+    },
+    "e8a90a5bd87308e26f6c4fd7339c5225871b6b3e0a769b9f33162512fd9d4fec": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The synopsis now includes -o, which the preceding help already describes with the same wording."
+    },
+    "ea062aa821c0f8176ee5cbaca17e907497395860522346eaffa8623bd3b68904": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "Capitalization changes at the start of the option descriptions. All switches and descriptions retain their meaning."
+    },
+    "b000023ed19329ff690bd907b76ef15e7d5f042de4af59458bd34522ee440c03": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Operand placeholders are restyled. The option spellings and argument positions are unchanged."
+    },
+    "04871dec4f979fcfe14e51ba35638dabd346b65dfbea98b96c94006bf9ce831a": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "Capitalization changes in the four count descriptions. The options and units are unchanged."
+    },
+    "9037a6c0b0e344a171f26cdf8be8e58cb0da832f9421b490942c1ba321896662": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage and option list add -L for the maximum line length."
+    },
+    "e381f44cd99d5233585e560db5cf2f2f07cc5bed0512bf175eb094c254dcba40": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The documented invocation changes from the old synopsis with -x and -L to the switch set in the new synopsis. Prompting, tracing and empty-input behavior are now described in the active option list."
+    },
+    "465424f7199cff80472f3acf455d06c82c2fa28913536d7256af3d15853396ae": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The documentation adds -o to give the child a terminal on stdin. The -r description clarifies the default when input is empty."
+    },
+    "4dbb8ffeb7c8f60d9f5193570c50b7f4dfe208814c019f0424056eb14effe704": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The option list adds -P for parallel processes with a default of one process."
+    },
+    "9358b716e5a66f9d0c5f66c3c678614c5c9ddfe6f69549977ccfa25d5261e096": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The synopsis includes the already documented -P option. The duplicate prompt line change is whitespace."
+    },
+    "2f7e21f3e02000abd77f7970de8d5f8c7a513b56f5deeb812c965927ce5d8496": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage adds -a for an argument source file and the options describe --process-slot-var for child environments."
+    },
+    "8946281e8892fed179aca88ef1a97e52222e3496029a7f8498692581479bf944": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage adds -s to skip to an input offset."
+    },
+    "d8770ea5e41067bb33699747a95e09457167229e2522b7997a3ecf087ff33d3e": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "Periods are removed from the same option descriptions. The options and syntax remain equivalent."
+    },
+    "9cba4db36938dd7a4e75d2547c093bb45467e24515923b9cafa3e9ecd499e724": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage adds -i to write the include-file representation."
+    },
+    "5244d510477113186abdc6f9078fa94dd3216ad423dd76bcfb99d72a8b5f9a19": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage adds -o to change the displayed offset."
+    },
+    "8c8f2156669f5c17d9f95de89bfc3bb0eb95646ccd1b39e242c36724d3d44dcc": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The new usage and options document -e for little-endian output and document the no-wrap plain output invocation."
+    },
+    "8aaf9039a7a376ad660653b52e5ecb784a766978c1e39a8015f568fb496007e5": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The documented synopsis now accepts optional -f in the zcat invocation."
+    },
+    "83f7685aa41147fb575d218f8355dfd898b611f15bf5d9609921da3fae469356": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The added X description documents an existing output marker. TableEntry::getVintfInfo returns X for no matching list in both Android 10 and 11."
+    },
+    "ee8ef1b93c73c1793873f43adb7bd1de90c9f3e9d3ff02e2261f490e1fc3ce2d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds -A/--all for columns and a/all for section selection. The default selects the same b, c and l sections, and the HIDL wording clarifies the scope."
+    },
+    "0772f7b4a5797513347ccef30fd48c2b9046131134c19dc450358a9d90e6408a": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The full option list changes the default columns, adds release and hash columns, changes the init-vintf syntax, and adds the partition and machine-readable output options."
+    },
+    "090f97c8dced426dc57855f766c0deedf443d119d22a3c6f553ad970f914155a": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The default columns and release markers change, and VINTF, service status and section filter options are added."
+    },
+    "5fddaa85ed5ecdf91851dfcad9fe97c7efd7af204a145206badeb30d1cdf1f0a": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help now documents a combined dump and a verbosity flag in place of the separate storage and contacts selectors."
+    },
+    "d1359d4942f193a6b578abaa7ff4825172ef9f06bc8e89654d9c0109bb70c92b": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage adds a users dump action for listing users served by backup."
+    },
+    "1aba241144cf1e2cd030d11cd3d7f04510a66baca84704faf73529d4c7f6d51c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage adds the transportclients and transportstats dump actions."
+    },
+    "25871b7387139a666e3dcbd6a736dd011880f3923c16a15a00487aa176181e51": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The documented help switch changes from -h to --help, and a --user selector is added."
+    },
+    "a84c2c6140b4198c07879e0fc51681b40ff7a35725b3839044e3bb51d5de779d": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Brackets clarify the list of set properties. The accepted values shown and the required value operand are unchanged."
+    },
+    "b229d4f47be513847fe0b46a5b10a3bd5c94c52d0dd5bd9ea407e17b9971ae46": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The usage adds the unplug action alongside set and reset."
+    },
+    "6f53e47d675e078e80d7b63bb27af8d221bfce70e582af040520c17b6741e4ce": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The service help names a help action alongside the existing set, unplug and reset actions. The other additions describe those existing actions."
+    },
+    "14b7d2ae0f3d6cdbd6cdcd6fe501b75601e2def9534091a8d568f456eb9de166": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The set, unplug and reset actions gain optional -f. Set also gains temp and present as property values."
+    },
+    "3efebb186c32efbdff3f090b793005e34f50f76ebafb156f58f6702e9e0f48de": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds disable_charge to suspend charging."
+    },
+    "2d87229aed765c424e780c79b62df0fd06c13e5e39cf838bf20457c0d3830b9d": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help adds get and counter and renames the documented charging suspension action from disable_charge to suspend_input."
+    },
+    "2fab88a80e34d6575b1178e581acc6ac0b94377f91d17aa2f2478ee269801a52": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The get and set property lists add dock."
+    },
+    "4ad42a895eda8ca797fbdff9afe6d8606987fffe6868f70d3ac00e6fc60f4485": {
+      "label": "DIFFERENT-MISCELLANEOUS",
+      "evidence": "The API 34 userdebug image shows suspend_input, and the API 35 user image omits it. Android 15 still has the action and guards it by Build.IS_DEBUGGABLE. This is an image-specific difference."
+    },
+    "4bd43e29a9acf4a8689bd1675c369816596992ddfe2f3250bc5afa27e10ddca9": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The get and set syntaxes add current_now and current_average to the property list."
+    },
+    "78281bdd4f96ef4ddfce0fbbf7a0071ac8448b31c96886a0a6e31be2c299d08b": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds enable, disable and no-sampling options."
+    },
+    "e435f4edd51386b033b7459aaeb8d6d44586202207e4a01caec8a6b312930483": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The dumpsys help replaces the listed tracking controls with the verbose and work-source dump filters."
+    },
+    "96b8de8edc1837baa3780b2c1b8698ce7f641e5afb61e20238844118009a139d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Android 9 introduces a dump-descriptors dispatch branch, matching the new examples. The Android 8.1 service has no branch for it."
+    },
+    "ac7c59f49f80a13631ff2f67ba2b6b5fdb34feda06ef4abab517acbb63c7123a": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Android 10 introduces the set-contaminant-status dispatch branch shown in the new examples. The Android 9 handler does not include it."
+    },
+    "af2e9c97c0e2bf20385be30ec332e2b61e30fda2aa152ff776caede8e2533033": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The command documents optional USB port capabilities and new compliance and DisplayPort simulation actions."
+    },
+    "72f83865496c8fd56b75c0764df86d159a6658049be17ff46d3f19d80bd6a421": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help lists five additional compliance reason values and documents enable-usb-data for simulated and real ports."
+    },
+    "e888570c09db51a97095872cf90f02abb3bc41c97e520337094d0d4dffb29093": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds the power profile port capability, power profile simulation commands and the limit-power-transfer invocation."
+    },
+    "5c8fe7ed777937f57821e39c933a5325545ad90a1840cc5b0a8c10aef74f48cc": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Show and flush gain proxy and VRF selectors, and the neighbor-state usage expands to list additional values."
+    },
+    "00a51118faf6b37b358b066b300c4b0a8ca6ee2b47523d9f4d031b5c60577d7b": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Debug gains optional -E for excluding subclass HAL output."
+    },
+    "9d0de97072afe60644e50c59ccbcae505a712cc620ec2f82b1d26d1f5d4258f3": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The help corrects the spelling of the interface placeholder in its description."
+    },
+    "ce94b42b802bf51ecb9affb55871bf2e86660126b1c77d6511c56e0dd4359a0a": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The -E description specifies that the already documented HAL is HIDL. Its syntax and described exclusion behavior are unchanged."
+    },
+    "670a59f04ac553f41b6e5f3b868c29d0c7a344641e7c6f5994308456a967e34c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis and option list add -e and --threads for showing thread usage."
+    },
+    "89be98bccabb72c74a7882c8bcac386f5848f509caf54a8292369210555286df": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Both versions use stdout for backup, stdin for restore, and already support widget and compression flags. The newer handler emits usage before checking per-user backup availability, and unknown backup options now also report to stderr. The older filename syntax is a documentation correction. Sources: https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-16.0.0_r1/cmds/bu/src/com/android/commands/bu/Backup.java#58 https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-17.0.0_r1/cmds/bu/src/com/android/commands/bu/Backup.java#100"
+    },
+    "ab0e5eee2df9a6a17b7717c1a3bc3e92bc47dff89fa7da299dfdc90f4ff8a257": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Android 16 adds a --accumulated parser branch for the battery usage query. Android 15 has no matching branch. Sources: https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-15.0.0_r1/services/core/java/com/android/server/am/BatteryStatsService.java https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-16.0.0_r1/services/core/java/com/android/server/am/BatteryStatsService.java#3346"
+    },
+    "22cb7a54bd5b674ea8df3c9b1160193a9d33dca4f0012c2fa8261bc1681862b3": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Android 16 QPR2 adds a top-level --sync parser branch for waiting on delayed processing. --accumulated was already a --usage argument in the Android 16 parser, and the indentation edit documents that relationship. Sources: https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-16.0.0_r1/services/core/java/com/android/server/am/BatteryStatsService.java#3346 https://android.googlesource.com/platform/frameworks/base/+/refs/heads/android16-qpr2-release/services/core/java/com/android/server/am/BatteryStatsService.java#3272"
+    },
+    "b467b1d45ef190ba03347562ec0d9212deea65ceb3864908274dca33d4222b72": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 10 dispatch table lacks getuuid, info, status, resume and suspend. Android 13 registers all five handlers, matching the new help entries. Sources: https://android.googlesource.com/platform/system/core/+/refs/tags/android-10.0.0_r1/fs_mgr/tools/dmctl.cpp#338 https://android.googlesource.com/platform/system/core/+/refs/tags/android-13.0.0_r1/fs_mgr/tools/dmctl.cpp#524"
+    },
+    "4839ecc64eb684063ac778052a9c4ac7283ed5d2b050aedc23ea2f7ef5783723": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Android 15 registers message and ima, both absent from Android 13. Android 13 already registers replace, so its appearance in the API 35 help is documentation of an existing capability. Sources: https://android.googlesource.com/platform/system/core/+/refs/tags/android-13.0.0_r1/fs_mgr/tools/dmctl.cpp#524 https://android.googlesource.com/platform/system/core/+/refs/tags/android-15.0.0_r1/fs_mgr/tools/dmctl.cpp#633"
+    },
+    "bd04e0b0ce6c018267f1143d867b3406bb8765a5cd744f5ed737ce67b3503509": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 13 direct linker invocation recognizes --list followed by a program and selects ldd-style output. The Android 10 direct invocation parses no such flag. Sources: https://android.googlesource.com/platform/bionic/+/refs/tags/android-10.0.0_r1/linker/linker_main.cpp#661 https://android.googlesource.com/platform/bionic/+/refs/tags/android-13.0.0_r1/linker/linker_main.cpp#777"
+    },
+    "0a886b073ec6bfbeae79b7fbd5918ae10fd8a3fbcd9785a2f0d5406d785b39d3": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Both releases have the same option specification and call posix_fallocate with the same length and offset fields. The changed synopsis and option descriptions clarify the existing implementation. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-11.0.0_r1/toys/other/fallocate.c#7 https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-15.0.0_r1/toys/other/fallocate.c#7"
+    },
+    "3f9487c57b879894110210bfed2b8790b22d634828a67d0e8f7219f7b27b07d9": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Android 11 tries /dev/rtc and falls back to device discovery. Android 15 opens /dev/rtc0 directly unless a path is given. It also supplies a null time argument to the timezone-setting syscall. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-11.0.0_r1/toys/other/hwclock.c#82 https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-15.0.0_r1/toys/other/hwclock.c#44"
+    },
+    "c979c234738d08ee00cb3e3ea574bd4152d8caf2796aa74e9deb17e6a84a9e6d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 8.1 pidof option parser accepts s and o only. Android 11 adds x to the parser and passes its value to the process-name matcher for script matching. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-8.1.0_r1/toys/lsb/pidof.c#8 https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-11.0.0_r1/toys/lsb/pidof.c#8"
+    },
+    "a8b06c93fec7bd9dfd32b179de7cdb418134dbb9f678d6adaa870af2647df922": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Android 11 treats -c as a boolean and calls tcsetpgrp. Android 15 counts occurrences and passes a force argument to TIOCSCTTY when -c is repeated. Sources: https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-11.0.0_r1/toys/other/setsid.c#41 https://android.googlesource.com/platform/external/toybox/+/refs/tags/android-15.0.0_r1/toys/other/setsid.c#46"
+    },
+    "a1874cb594312f2fae2a3e162c062360fd4d1f65045265d7802796d8d767599d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 11 parser takes its simpleperf command directly after the package name. Android 12 recognizes --user and a standalone --show-app-type operation, matching the two options added in the captured API 31 help."
+    },
+    "862b02557a15ce534ee9af6b4caf6030b78461c753cdc3f0f01843ec0c888bca": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Only the diagnostic for the rejected --help argument disappears. The usage and option list are identical."
+    },
+    "1385f9a1f2cd997580aebe00dc5dac52f85094bdaec245341cb4ebc8d905002f": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer help adds -s, -a, -m, -c, -C, and -k. The newer AOSP parser handles each option."
+    },
+    "a8ecea86447990379735360ce575bc80327875110c8d207e428b35938795ec21": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer parser accepts -f to choose raw, JSON, or CSV output. Raw remains the default."
+    },
+    "001343bf4c941f1cb325aee5dea78fc9018943d78822045717f48121ad514155": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer AOSP parser accepts -o to sort and display processes by OOM score."
+    },
+    "e6f2509e1a882f31e59173fe5947b65c73c5a3aaa2218d323b0b8f690f4235a8": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Android 10 adds -r and -s. The Android 9 CLI sends a default destination value of -1, which incidentd maps to AUTOMATIC when filtering the report. The newly documented privacy default preserves the older behavior."
+    },
+    "766a012f5aad3390f14ee4dfcec9f7fe05d5b9b2624601c7fa6d461ab49dfd50": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The newer help drops the jar invocation and the concurrent GC argument while documenting the cp alias and additional ART runtime options."
+    },
+    "b0d7cf08ca7ea720b89efaed71ba73fc061da5ded65d197e4fd08a24361e9934": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The diff adds many new options (e.g., --compiler-filter, --large-method-max), removes --host-prefix, and changes the accepted compiler backends (QuickGBC replaced by Optimizing) and the default boot image path."
+    },
+    "da2da81d17be001f36b274306ed19ca37b21099f70700526ed78879f4bfd26f1": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Adds new options --compile-pic, --swap-file, and --swap-fd with no removals or changes to existing options."
+    },
+    "4b235688a63a2675efb601972e8ac64e5f8f0888989941ea8ce468833eb1a8b1": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Adds options like -j, --dex-location, and --inline-depth-limit, but removes --bitcode, --host, and the Portable compiler backend, and changes accepted values for --instruction-set and --compiler-filter."
+    },
+    "ae041895f777222fd105552e94e18d1044b2d577f7668c292dd4a7280fad1dec": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Adds options like --image-format, --debuggable, --profile-file-fd, and --force-determinism; removes --print-pass-names and related options; changes default compiler backend from Quick to Optimizing, defaults for inline limits, and compiler filter values."
+    },
+    "d1e9fc0635731113886096f492d3e04087e9d32c44241afcf2392d54b59e6959": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Adds three new swap-related threshold options with no removals or changes to existing options."
+    },
+    "d783c27cb3f27812cfcf50ff21244a4ad9e1634a9e901f7825dab60a48f98cb3": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Removes --inline-depth-limit and --include-patch-information; adds --generate-build-id, --no-generate-build-id, and --classpath-dir; and replaces the compiler-filter accepted values entirely."
+    },
+    "2e15caa95e431eca53e6fb2d09b675396ae38879af244da393a3eb0cd8af0051": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "When dex input exceeds the threshold and the filter needs downgrading, Android 8.0 uses extract while Android 8.1 uses verify. The diff also adds documented switches such as dump-cfg and class-loader-context."
+    },
+    "9f539a4eaaa6d3bbf51e3f1fb96df8e922db9aa0bc80cc8222d049a4ac6a4cf9": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Renames --dump-timing to --dump-timings and adds new options --input-vdex-fd, --output-vdex-fd, --stored-class-loader-context, --compact-dex-level, --deduplicate-code, --copy-dex-files, and --compilation-reason."
+    },
+    "1cdb7efab709fba0318599570b0c1d0255c897a04586d2c6bdef77d71ed2cb49": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help replaces the raw mapping table option with raw GC map, extends supported instruction sets, and adds symbol and inspection options."
+    },
+    "de8e4c509eae1bba14472f39fefbbbf0eeff408750a6a283782c254cd9796b1b": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Extends -Xint to accept ':jit' and adds many new -Xjit* options, only adding capabilities."
+    },
+    "3b6ee64edb1b47fc30bd27ca1b5a6cc09b5dc0aef6c40ab9fea33dd9b8b1d452": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Removes the -Xjnigreflimit option while adding -Xjitcodecachesize, a mixed interface change."
+    },
+    "1f5c783170aaaec0507821233cc6a7452b8c34472719132497cebbe7b4232b3e": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Removed the --host-prefix option while adding --instruction-set and new --dump/--no-dump/--no-disassemble flags, a mixed set of additions and removals."
+    },
+    "25c36fc294ce1d79108c208c5de7ab7f644ed175975d1ad27664639459befb68": {
+      "label": "DIFFERENT-MISCELLANEOUS",
+      "evidence": "The default printed by oatdump comes from the runtime instruction set. These emulator binaries report different architectures, so retain each observed default in its reference page."
+    },
+    "19ddb1174fea5df5410809026827b77d48cade93f8f03bde229fc469678f8758": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Added --app-image/--app-oat/--header-only, removed --dump:raw_mapping_table and --dump:raw_gc_map, and changed the --instruction-set default."
+    },
+    "38ea2353bdec72d71f56030c911a48b300d1ad312d76306131ce5f812c6dd4ee": {
+      "label": "DIFFERENT-MISCELLANEOUS",
+      "evidence": "The default printed by oatdump comes from the runtime instruction set. These emulator binaries report different architectures, so retain each observed default in its reference page."
+    },
+    "c0d4f08dbf9e43972b2701bec7b60eb2901a65befaf3a089ffcb0f02b7afeb91": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Added the new --dump-imt and --dump-imt-stats options."
+    },
+    "e630e4c83ecde1427d2b55946487f03c011d1c747c34c0837d0fcda2476dbad6": {
+      "label": "DIFFERENT-MISCELLANEOUS",
+      "evidence": "The newer wording names the flags for the same input requirements. The reported instruction-set default reflects the runtime architecture and remains specific to the captured binary."
+    },
+    "7e369028584028b1b8677c46220c983e33a9c2850fe3bade2be875cb7f9c1b96": {
+      "label": "DIFFERENT-MISCELLANEOUS",
+      "evidence": "The default printed by oatdump comes from the runtime instruction set. These emulator binaries report different architectures, so retain each observed default in its reference page."
+    },
+    "d660ebc483dda19042dd3284facd45ad2a06989d44cc4c4b76a9617eba2d1210": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Added the new --runtime-arg option for passing arguments to the runtime."
+    },
+    "24f7b33e56ff7eded329f6e2d0f5fc0986450c9a5a520be40c5ac091a12777b3": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Moves -Xjitthreshold and -Xjitcodecachesize from ignored to supported and adds new ART options, so the interface gains capabilities."
+    },
+    "d3c40807d727a85a07b20fc1942e99dbb905c70a4b3c76920bd4ab94a379fc3e": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Removes -Xjitcodecachesize from supported Dalvik options by relisting it as ignored while adding new JIT and -Xverify values, a mixed interface update."
+    },
+    "547c45b8f291fcc034c23a9678875c5bba8400fe922c172eebe665c62b548362": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Removes the -Xprofile* profiling options and adds -Xps-* replacements plus new agent and timeout options, updating the documented interface."
+    },
+    "b0cfeae91378f5454b2a231f686449eff3f0fcefb957e303b14e71174ab15e5f": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Renames -Xps-startup-method-samples to -Xps-hot-startup-method-samples and adds new -XX options, which is a mixed feature update."
+    },
+    "bcd09c0880b5f97b74415efaa0a24ef49e47e59072a2a66492cd43c8a5b5334e": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Deletes -Xstacktracefile and -Xpatchoat while adding generational GC and finalizer timeout options, mixing removals and additions."
+    },
+    "ffa0ac8eb8ff6869318b74f36b84b0cf68297a9717c0f3e9c524553e2619ca24": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Drops -agentlib:jdwp and -Xrunjdwp while adding -XX:StopForNativeAllocs and -Xopaque-jni-ids, so the documented interface changes in both directions."
+    },
+    "73c0c3307c756d90590ff8dcc6e845bd71f2cc7b25af95c3454631f16a3410c9": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Rewrites standard option syntax and removes options such as -X[no]dex2oat and -Xno-dex-file-fallback while adding many new ART flags, a substantive interface update."
+    },
+    "1d2968f2bdecf40550dc0a60ce568ec27d3a3869a950733cdba3bf04f7508ea6": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds 'jit' to the -verbose accepted tags and promotes -Xjitcodecachesize and -Xjitthreshold from the ignored Dalvik list to documented ART options."
+    },
+    "a84ad200327db66dfb601581205327e94cda068b41611bb00b6e7e882503225a": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help adds -XX:DumpNativeStackOnSigQuit and the -Xverify softfail value while moving -Xjitcodecachesize from the supported Dalvik options into the ignored list."
+    },
+    "da4c1b6aa4946165c600d9ba19e4286b8562daaff7e3bee1af7c0b20a7d50538": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help adds -agentpath, the -Xps-* options, and -Xplugin while removing -Xenable-profiler and the -Xprofile-* option group."
+    },
+    "37aa9a04ed7957693e995af1e88b00d96fae7a8915e4c7b9deec97bfa8849cba": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help renames -Xps-startup-method-samples to -Xps-hot-startup-method-samples and adds -XX:MadviseRandomAccess and -XX:SlowDebug."
+    },
+    "0d657a4b4f7a9f0a1d25add87d20edaada48dffd8971a8489b18afcb9a6959ee": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help removes -Xstacktracefile and -Xpatchoat while adding -Xgc:[no]generational_cc and -XX:FinalizerTimeoutMs."
+    },
+    "8a44e4890b58173a235e896c41a794abc56a1884e27537b37b59738b1490b190": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds a 'jit' value to -verbose:tag and newly documents supported -Xjitthreshold/-Xjitcodecachesize along with other ART options, while relocating existing -XX:+DisableExplicitGC rather than removing it."
+    },
+    "092db4d3ebd8b5507a0415b540ce13bfe20a3c0d61325c6e44860e5058a54f8d": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help moves -Xjitcodecachesize from the supported Dalvik options to the ignored list and adds new ART/JIT flags, while extending -Xverify with softfail, so capabilities are both added and removed."
+    },
+    "da05189bf74e336b985e3af720d3b405c85e7a1d44da14943d991e2ea448e2c4": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help removes the old -Xprofile/-Xenable-profiler options and replaces them with new -Xps profiling options while adding agent/plugin flags, a mixed interface update."
+    },
+    "40a01b204a181f955b0a219c6443718bf14e43bc3d070bb710425fa38267b645": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help replaces -Xps-startup-method-samples with -Xps-hot-startup-method-samples and adds two ART options, a mixed interface update."
+    },
+    "a7add40b6d06fe7e12a9d03d5625bc2941eb1aa9cc03fe180efa338799cd30f3": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help removes -Xstacktracefile and -Xpatchoat while adding generational GC and finalizer timeout options, so the documented interface both loses and gains capabilities."
+    },
+    "793423c1b5a402af27be9fd876f1764458ef6b018cac26b2cb71e5e3e8e56bad": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The earlier bugreportz option parser accepts only v and h. The progress change adds p to the parser and handles it by enabling progress output."
+    },
+    "78ee6f9a4e4d3d2213ecc3d4063d90e02156bbedfb816ed1547645d675352a64": {
+      "label": "DIFFERENT-MISCELLANEOUS",
+      "evidence": "The default printed by oatdump comes from the runtime instruction set. These emulator binaries report different architectures, so retain each observed default in its reference page."
+    },
+    "a524480ab601eb27ce54c41afe523c8eed98b1260e6e9f826d454000caabd23a": {
+      "label": "DIFFERENT-MISCELLANEOUS",
+      "evidence": "The default printed by oatdump comes from the runtime instruction set. These emulator binaries report different architectures, so retain each observed default in its reference page."
+    },
+    "6bb96d720f0fb67d120042e558fa8f466b5b7477930b1aa4b024d5e2ea239471": {
+      "label": "DIFFERENT-MISCELLANEOUS",
+      "evidence": "The newer wording names the flags for the same input requirements. The reported instruction-set default reflects the runtime architecture and remains specific to the captured binary."
+    },
+    "80037836e2b7cdc951eb98f174f85cb22e746889ecec2741ce65f26a584cdedf": {
+      "label": "DIFFERENT-MISCELLANEOUS",
+      "evidence": "The default printed by oatdump comes from the runtime instruction set. These emulator binaries report different architectures, so retain each observed default in its reference page."
+    },
+    "c48dcd48af89ee88c8644bfef2b1d3d085f9b56ae2ed65cb4f5a1596e90b8594": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The wipe invocation now requires a transport name before the package and uses that transport instead of the active transport."
+    },
+    "31e503ec0c1e321e18b6caf2ce2e0576eea76c2921e924a7a5f5da63449bc773": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis and description add fullbackup for one or more packages using the active transport."
+    },
+    "e342af3efa8fa3ee28e2451bb5b1ae5341ffea72ab70019eb7bf6c150c531a6c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds backupnow with an explicit package list or all eligible packages."
+    },
+    "bc99602e92107a80f0b44e6724759c01b0e851e56282e3bf927e7cc432a2ab1d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The original transport forms are retained alongside the optional component-name forms and the new cancel backups operation."
+    },
+    "9c1d78f9368f5145af9ae7e0c7bdc30d6ad122cc56081e747cdf91383fb4bbe8": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The existing token restore forms gain optional monitor flags, and Android 14 adds the scheduling command."
+    },
+    "18eb927c3d0eb6ffbce822b28e74b98e61aefe63b797de4fb4fc6da9073d94df": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 12L service already supports the shared user option, sp, remove-cache, and set-resume-on-reboot-provider-package. The Android 13 dispatcher adds require-strong-auth while keeping those forms."
+    },
+    "7c147f05c59280960545e2f1bc1d9899c2faafddbef5ce9af1a40d5dc3c3188c": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The Android 14 and 15 implementations both parse --old and dispatch get-disabled and set-disabled before credential checks. The two handlers have the same behavior. The revised text describes the existing behavior."
+    },
+    "daf7629959648a123a9b40caa581b79b34a348545aff79911a1c66ac912cbf1d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "Android 9 retains the previous true and false arguments as aliases for on and default, adds a distinct off mode, and adds idle-maint."
+    },
+    "c8d69a7d7368b590f6e835daa56acff21a46dd2f3cc6833667b01c50a5e73b4b": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The Android 9 implementation can restore a package directly. The Android 10 implementation reports that this syntax is unsupported and directs users to a restore token."
+    },
+    "bc881ae0bb9b9d90702b354ea48c2560bc133e1bbd92beca6163d0e0e53cd013": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 11 implementation adds the autorestore command to the dispatcher."
+    },
+    "13a8a04add8f274655c0b53ca2e785b67d4eb45b5c84accd61300fc042e3c2e1": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 10 implementation adds stub as a list-volumes filter and dispatches set-isolated-storage."
+    },
+    "b7414fb75e9127611de5e0d47e4cbe73197e79a9a2855fe9233c8b5c20537a57": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 11 implementation adds start-checkpoint and supports-checkpoint to the dispatcher."
+    },
+    "d0259122d620be6619c1b11b9cb84ece5d79b7ba58762d348f6d01bcff772a08": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help replaces the zz_ZZ pseudolocalization invocation and preferred configuration option with --pseudo-localize and --preferred-density. It also documents additional packaging options."
+    },
+    "ec3ed3a090f6350b336abbb08c34cad917902a806119f157e45953aa62c42318": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The new synopsis accepts category names. The -f and -s options take operands and have new meanings, and async tracing and streaming are documented."
+    },
+    "5306c6fe863e46da6016bbfe600b861c38072177b680910d34f84d7697e78912": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The -a process list now documents a wildcard and --prefer_sdk adds an optional tracing backend preference."
+    },
+    "a6495710519e254973e61654be96d0b29c5a03cefb7f1ffe72b2ca0af70c1c95": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The synopsis adds -p to report progress and -s to stream output to stdout. The help and version switches are retained."
+    },
+    "6aca49ae4f729ac1952e79ed99d9f5c90ec5167c0e8de54c643bb447c9e25b74": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds optional metadata size output with -d and all-slot output with -a outside JSON mode."
+    },
+    "8d83bab76feb1726e199af5ce31e547206fac35f5c7386fe002851828b961be4": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The documented list defaults change from -ipc to -Vliepc. The help changes the meaning of -i, drops the --init-vintf file operand, and adds partition selection, more columns, and wait."
+    },
+    "086e0e7588b3d216d0d43f37b9fef10cb989b07360a0ce438c249d3af4e05555": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The documentation drops --host-prefix and introduces app image and oat inputs, instruction set selection, and additional dump and filtering options."
+    },
+    "d865a84c33f894587a16586447f8a3b984ee5a82f0ac8d1aefa455a37ba737cf": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds --runtime-arg, --dump-imt, and --dump-imt-stats. The displayed instruction set comes from the build's runtime ISA. The app-image text names the switches for its already documented companion inputs."
+    },
+    "875d18318baae5a2b501bf0c5dd55a07de07e2589064d3314bc3bb18f02f786b": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "All five documented subcommands remain available in the synopsis. The updated help adds optional logging and version flags, plus report, monitoring, and other commands."
+    },
+    "b4ad15a2af14e2b2c74949c1f7724f8bea11de701d9b3a4d301cd1ba04390ff0": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The top-level help adds boot-record with all previous operations and flags retained."
+    },
+    "d14bee7596000ddd2c8e49365568af8ee3e19134967f5860c6afb0c351f8a9e4": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The activity dump adds association, memory killer, LRU, binder proxy, settings, protobuf, and autofill reports."
+    },
+    "7c519640adfe97b718aab7f03654f3c25446677d2f718257a6133a17b53d9cb8": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The activity dump adds historical process exit information with an optional package filter."
+    },
+    "d0242181a9d924e280c26745f11f462eee5613a582019f0bccc3fb33ef43ebad": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help replaces the autofill-specific selector with a dumpable selector and a separate operation to list available dumpables."
+    },
+    "823b05b4fc4a88d28c4f605940a57aff329684daed36f95269c63be74b1ca020": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The activity dump adds process start history, ANR timers, user state, and a display filter."
+    },
+    "f5c9b9980c14223401be9770482a8a591b15e8769bda9f416dbb7b80ea930c2d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The appops dump documents op, mode, and package filters plus restriction to watcher sections."
+    },
+    "3868b71fcb9172e9007c133a1cb7466dd9c67466fda39d43c3600a1315b01a29": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The appops dump adds the attribution-tag filter."
+    },
+    "8f481d50ae06d16d9672b1720a7ec5d27ed399d3e39e7742967c72c2b139b38c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The appops dump adds historical output and an optional limit on discrete operations."
+    },
+    "eb0d5993cf9e8d4f9c13adb23f20e61964c5b60bdfb9d15fa7600a5286e10ef5": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The appops dump adds the UID state change log selector."
+    },
+    "06d92a2f59744570ef9f8ba67e48b93d502e33c118ece8cc44889d740d9583c5": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The batterystats dump adds a full reset, power-profile output, and battery usage statistics with protobuf and model options."
+    },
+    "cc75e31be8201547d1a5402028f227a08f3a346dd8b0f69bac5be305edc85de6": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The batterystats dump adds CPU wakeup reports and debugging samples."
+    },
+    "f91008965897abb83c502945816afb130aa72bb79804fde33fad065e9791d761": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The dedicated -h and --help forms are new. The Android 10 handler retains the print and file options and checks dates and tags when matching a filter. Source: https://github.com/aosp-mirror/platform_frameworks_base/blob/android-10.0.0_r1/services/core/java/com/android/server/DropBoxManagerService.java#L552-L595"
+    },
+    "37e583cec03f979a25574a0c08059d97cd7d1972d6837b29666bb0d4ae8504b3": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer dropbox help adds the protobuf output form."
+    },
+    "ca0e386b1faec04aee22ed00f006069ad9f13da843ce7e3393802d6085aec6f5": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The package dump adds the compiler-statistics selector."
+    },
+    "44a2382bf39e6fae6a74a18f0e8052ea6cc6c502f9ea003c65159fc5c238b753": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The package dump adds all component names, APEX information, and permissions required by services."
+    },
+    "980f2700aec1adf0592b5b238d0f0aab9b9f16a150e09e757bd6286dea4f7daf": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The package dump adds the app queryability calculations selector."
+    },
+    "5314a0166a58ca69f861811746935491c7edec64f7d11a687035d26ccf0e9f1f": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The package dump adds read timeout, snapshot, protected broadcast, and known package reports."
+    },
+    "802cde920c926c89a7e35da6592f9f5a0c28d819eeb06de195e1e4994ada1b2c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 13 parser already dispatches --proto, shared-users noperm, snapshot --full/--brief, changes, frozen and volumes. The Android 15 parser keeps those same branches and adds --include-apex, which explicitly sets an option on the package dump. Sources: https://github.com/aosp-mirror/platform_frameworks_base/blob/android-13.0.0_r1/services/core/java/com/android/server/pm/DumpHelper.java#L217-L263 https://github.com/aosp-mirror/platform_frameworks_base/blob/android-15.0.0_r1/services/core/java/com/android/server/pm/DumpHelper.java#L102-L122"
+    },
+    "6cb52ad5de47c648c41292b7365fb4cdd2b725e0e4ab6021c109e6c1455ab22d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The window dump adds the package-config selector for installed packages with per-app configurations."
+    },
+    "a6ffb01031ac1d386984dad4d1fe000caf025411e7bb9c377e6a2ba6eaa399f0": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The window dump adds the a11y and accessibility spellings for the accessibility-state selector."
+    },
+    "41a3ad28407be0eeb6264e17e8745fbe70616c2a2ed2b418c3685f04f69a36cc": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The activity dump adds selectors for package associations, process exit history, memory-killer statistics, LRU order, binder proxies, and settings. It also documents protobuf and autofill output."
+    },
+    "8df86b2681c2b4b116e259dbcf66b0a5039fe5e81297e55cd81144c1ac6c7207": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The activity dump replaces the documented autofill selector with dumpable inspection and adds display filtering, process start history, ANR timers, and user state."
+    },
+    "710dff91ddd05a7af768e6f11c24337c3a2ebc267e19c9117926283e850073d4": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The activity dump adds the cao selector for cached app optimizer state."
+    },
+    "90d627dd285267d2a1cb1747da0e738b14d9f5860d9395c67e8fc136b6a865c4": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The appops dump replaces an empty option list with filters for op, mode, package, and attribution tag, plus watcher-only output."
+    },
+    "507e74d8b3010ddc0e810b7e5202672c51255fae4ff2768b6c549661d32bd401": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The appops dump adds discrete-op limits, historical output, and UID-state change logs."
+    },
+    "c214ac83fa764760faf8ae88e463145c635aaa19a35370ee8a3880215607a727": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The appops dump introduces selectable nonhistorical sections, changes the documented watcher selector from watcher-only output to a toggle, and constrains discrete-operation limits to historical mode."
+    },
+    "04aa8c8c3f149e7c065588034f0e5c1a2dddfbc0486d795d596025d688b82653": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The batterystats dump adds protobuf, synthetic history, settings and CPU dumps, and the pretend-screen-off control."
+    },
+    "17b573c3cff19ac0746a103cf3466b0fdc90ae2cd634ff4671227840f23d401c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The batterystats dump adds reset-all, wakeups, power-profile output, battery usage statistics with model and protobuf options, and sampling."
+    },
+    "474ffa34997a434f190eda84ceb471ce9ef8129bd57e4d2870b39e6c6fc9a44c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The batterystats dump adds accumulated usage statistics and a synchronization option for delayed processing."
+    },
+    "87a16e4a7dcba36abe64519116dfbd9bc62de97161d04e9ee312578bfdd3c515": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The dropbox dump gains dedicated help flags and protobuf output. Android 11 still checks the tag and date when matching a filter. Source: https://android.googlesource.com/platform/frameworks/base/+/refs/heads/android11-mainline-release/services/core/java/com/android/server/DropBoxManagerService.java#706"
+    },
+    "8b6065c2cb345b0b9b5011b9064cb45c010a1ef3171ecc15cee949b48baa2c08": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "AOSP already handles --proto in the dump implementation whose help matches the older synopsis. The newer help documents that existing option. Source: https://android.googlesource.com/platform/frameworks/base/+/9e6c6ca843de25a488a57f62a1d945b2179576dc/apex/jobscheduler/service/java/com/android/server/job/JobSchedulerService.java"
+    },
+    "de3c17934e745ffe62088c7c060e894d933cbdbb8e33a3fbef3d11562383c7cd": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer meminfo help adds the protobuf output form."
+    },
+    "aae90c7c3983ddbb73cf881f94f44e7ab764856f9924d64a153d9e596b31d29d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The newer meminfo help adds -p for private dirty memory usage."
+    },
+    "655999f12d1a59e2a0fdf5b0e0179b1e1c4fecfa5ce457ef220f9a6bca2c7264": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Android 15 already parses both --logstats and --unreachable. The later help documents those existing options and lists --logstats twice. Source: https://android.googlesource.com/platform/frameworks/base/+/refs/heads/android15-release/services/core/java/com/android/server/am/ActivityManagerService.java#12525"
+    },
+    "7fb560ad16a5c21c7bce9e59d772bb529c1753abe0805b508f4f86048eb001b5": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The package dump adds all component names, active APEX information, queryability calculations, compiler statistics, and service permissions."
+    },
+    "814fbbcffee9f40c58e2add3223f2f52e68843fa4736cdaf6d91d186d174fd92": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The package dump keeps the shared-user query and adds an optional noperm operand, protobuf and APEX flags, and new report selectors including snapshots and volumes."
+    },
+    "1e79e173fd39ecb21b7a7e5e1a9371dd3f68d54a4fcc2541b8f16bd4fc53e32c": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The procstats dump adds section selection and three simulated screen-state controls, retaining the existing testing and package forms."
+    },
+    "c9bfb5e90e8668272a24e46b7b2bc2cc3b476f149c962b837cc59ecb01a3ae9d": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The window dump documents a trace status and write operation and protobuf output."
+    },
+    "57a0a839bcf05b73f6d689bb6814142f7f5f14a46a0bf2f361ba281ea4b7656f": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The window dump adds selectors for accessibility state and app-specific package configurations."
+    },
+    "4dcb6e52fca82c710ef72d05b0049c99c2952d345e95a473efd77ee15583435b": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The one-line monitor synopsis spells out XFRM in the placeholder while keeping the same optional selection between all events and an object list."
+    },
+    "2a5ec4c4450043adad5cc4b73ea99acd49cd89c82fb9f478a401496a49637f12": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The monitor synopsis adds the optional all-nsid switch and help, and explicitly lists the event names accepted by the object-list operand."
+    },
+    "32b147d66474d0bc196f4ba335554ba13d60d93d1c9399700f4397e98e2764e7": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The policy help documents optional source and destination selectors, makes either a selector or an index part of the delete/get synopsis, and adds context, GRE-key selectors, and the icmp flag."
+    },
+    "fd83fe5470f055b1e72c8c81b733b6bbd7879ea7f1429154e48604fbea22c160": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds the set operation with IPv4 and IPv6 thresholds, fixes the count synopsis to the spelling already documented in the matching older manual, and reorders an unchanged mode list."
+    },
+    "dabd47a82bc84492309825724440a2efd023e2d219fcb02f1c670af71847fb6a": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The deleteall/list synopsis adds the optional nosock operand and retains the documented selector and direction forms."
+    },
+    "723863bed82a54464b801bdd7a7f16cf62476276e407878235a4eab6a44f6b23": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The state help replaces the algorithm grammar with explicit AEAD and auth-trunc operands, documents mark separately on multiple operations, and expands the selector and mode forms."
+    },
+    "980133c95f68c4c9e85c57e70850eaaa8b4bafa29a81f1ed8d5a9876161e06ff": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The help adds replay sequence high fields, ESN and an extra flag, and changes the documented comp form to take an algorithm name without key material."
+    },
+    "e34372987b54d42aff66f673d81bb6e2edc55bce72fdea52546e89dbe82bd896": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The add/update synopsis gains optional offload and output-mark arguments, and defines the direction operand for offload."
+    },
+    "7732cb3558b4a37924d2f6fa74d56bcd292629b265b457f2c404034271b30713": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The WMShell help adds desktopmode and letterbox operations. The other edits change the indentation of existing commands."
+    },
+    "7c406c0f614209edc08809a95e82ff031a90af9dfb3d3a26d1111ac91bd513dd": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The WMShell help adds apptoweb and bubbles operations plus desktopmode remembered-bounds and peek operations. The split-screen exit instruction retains the same syntax."
+    },
+    "f8464106e8fe5f662de303c375be529626143555e5be6c781dd5c14bffef2c14": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "WMShell advertises two new bubble operations, getDeskIds and unpeek, and an optional activation argument alongside the existing createDesk display-only form."
+    },
+    "32a2657336cd93231bca2556c47d0b72cfc7dba39ffdb7e6796f6200b12a007c": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The Android 10 id -G path prints the groups returned by getgroups or getgrouplist. Android 11 explicitly prints the selected primary group first, then the group list with the effective group skipped in that loop."
+    },
+    "f8271108d98b3fab67e6a015900eaa0892e3c71901fbb6b3e0ce71f850356769": {
+      "label": "SAME-REORDERING",
+      "evidence": "The -Z option and its unchanged description move to the end. The remaining differences are the Toybox version banner and a blank line."
+    },
+    "9c2476b35fb9191ec8b1759874eba872ef729df6ea17fb26873d41a3330b2dda": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The same options are reordered while KEY capitalization, quotation marks, and the Toybox banner change. The key grammar, examples, and option behavior remain equivalent."
+    },
+    "89f01df45849a27a952bbb5d682003299640f13c8a63ca9d04ee437633346896": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The Android 13 and Android 15 Toybox cut implementations both accept -n and use it to align byte positions to UTF-8 characters. The newer help documents that existing behavior alongside equivalent delimiter wording and the banner change."
+    },
+    "9faf85bdee11c89a40df2d9d74db39d30ce2e78f0085ac9b4005208d61deaa6a": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The older help marks -f as a TODO. AOSP Android 6 accepts its flag but lacks the follow loop, while Android 7 implements and documents following appended data."
+    },
+    "48d6ff537747a953a89838629b01762dd66b8d9160c56eeb9e7b637be10e6b1f": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The existing -f follows an open file descriptor. The later help clarifies that behavior and adds -F to follow by name and -s to set the retry delay. The Toybox 0.8.6 release notes confirm the two additions."
+    },
+    "4fa9bf1084e17409172ab0d1823354b9a490fe9c7b42e27d3a42c0fa4db232b2": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The Android 6 and Android 7 tunnel parsers both use rtnl_dsfield_a2n for the prior numeric TOS form. The new help adds vti mode and the parser adds a slash form for TOS inheritance."
+    },
+    "c190aff5b91e6e2002edfc46356e0731905afc4d8ab5d854758308f6722d9f3d": {
+      "label": "SAME-TYPO_FIX",
+      "evidence": "The cat diff capitalizes the FILE placeholder, removes a period, and rephrases the -v description. The options, operand form, and escape representations are equivalent."
+    },
+    "03308abc2e8437c195fd91cfd5ee04712515c8f0ec98d711c578fff1b6ddda96": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The older df help already describes -a and the 512-byte block size for -P. The newer help adds -a to the synopsis and restates the size next to -P while reordering and reformatting existing options."
+    },
+    "166492c5de7bccc4699100d859c90c283cc0393021c18ea75f9585610b780682": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Same-build captures match the shared SHA help on API 32 and the shared MD5 and SHA help on API 34. The invoked sha1sum retains the operands, options, and 40-digit output."
+    },
+    "c70bfb6ec713f9120471d35a962436f75170f89c21b8d2ebdd5cd13bc4750f06": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Same-build captures match the shared SHA help on API 32 and the shared MD5 and SHA help on API 34. The invoked sha224sum retains the operands, options, and 56-digit output."
+    },
+    "0b6c86936fe38306130bb2536673fecf92528846e58ed21ae53824e155d2b673": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Same-build captures match the shared SHA help on API 32 and the shared MD5 and SHA help on API 34. The invoked sha256sum retains the operands, options, and 64-digit output."
+    },
+    "16ae15954de437205bd84b6c8101ba844255bc1a747a85cf7b82e48943c09945": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Same-build captures match the shared SHA help on API 32 and the shared MD5 and SHA help on API 34. The invoked sha384sum retains the operands, options, and 96-digit output."
+    },
+    "3f41b2610c69465a07589f1730b0f030f94d0911548cd16a7818c93b83b38f0f": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Same-build captures match the shared SHA help on API 32 and the shared MD5 and SHA help on API 34. Both matching Toybox releases select the algorithm by the invoked name. The operands, options, and 128-digit output stay the same for sha512sum."
+    },
+    "99e24dae340b1189dc14554f766732038e4703612f40219802f5f55ddabb96c7": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The API 34 help shares the heading and prose with the SHA commands. The invoked md5sum retains the operands, options, and 32-digit output."
+    },
+    "0d49657e228fe6c08a824d637d65aa3fb39a0f61fbb95e9e50b1a587e4e29c8c": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The API 30 egrep help matches the same-build grep help. In addition to the shared heading, the help gains -M and -S filters and drops the documented -P form. AOSP records the switch from NetBSD grep to Toybox grep."
+    },
+    "70daab2daec741c3c1aa30df4eed266563c5d190dae4511d3a6719e1e0daed34": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The API 30 fgrep help matches the same-build grep help. In addition to the shared heading, the help gains -M and -S filters and drops the documented -P form. AOSP records the switch from NetBSD grep to Toybox grep."
+    },
+    "0ee7700a86179133381bc2f335d347bcbd1dd4a140254cd07e2bcc0b443b4222": {
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "evidence": "The help adds optional group and display selectors to sleep and wakeup. The wakeup paragraph repeats a sentence from sleep verbatim, and the surrounding text consistently describes waking the device. The repeated sentence leaves the exact default group scope unverified."
+    },
+    "579a787c772258276fa2f3a8ccf6f10d0fe8aa7409ca47e197863f74ed84bb30": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "The changed options are in the shared Intent help appendix. The Android 9 power command dispatches set-mode with an integer and appends Intent help without accepting an Intent operand."
+    },
+    "65a703a30ad4becd4f0d1c7ae31ceb223d9b8b239df835dc6acb43f24920883e": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "For the same package-based invocation of get, Android 7 queries package modes alone. Android 15 first queries UID modes and reports them alongside the package modes; it also prints a default-mode line for a selected operation with no records. Both parsers still default to the current user. Start and stop are also present in the newer parser. Sources: https://github.com/aosp-mirror/platform_frameworks_base/blob/android-7.0.0_r1/services/core/java/com/android/server/AppOpsService.java#L1845-L1854 https://github.com/aosp-mirror/platform_frameworks_base/blob/android-15.0.0_r1/services/core/java/com/android/server/appop/AppOpsService.java#L5509-L5540"
+    },
+    "af63f1622a90fb7c462254813926247ccf2a602ad583067c8d894a8567e810b0": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "The API 32 to 33 keycombination help adds an optional duration and notes the effect of key order. AOSP shows that the omitted duration changes from a fixed tap timeout to zero and modifier keys now affect later key-down events."
+    },
+    "d8431d53c4881acba0f3cb006e160c9b970fd590f46ddce842621e9ca6ffb619": {
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "evidence": "Android 9 treats -d as a built-in display index and defaults to the main index. Android 10 accepts a physical display identifier and queries the internal display ID for its default. Both emulator help documents happen to display zero."
+    },
+    "b6236a87d1d1b41cc301b4ae4c27c05638055c281b412384094aa37ac66f4c34": {
+      "label": "SAME-MISCELLANEOUS",
+      "evidence": "Android 13 and 14 both compare output bytes divided by 1024 to the rotation argument, use the same three timestamp parsers, and document named timezones. The API 34 main help reorganizes and clarifies these existing capabilities."
+    }
+  },
+  "diffExplanations": {
+    "f91008965897abb83c502945816afb130aa72bb79804fde33fad065e9791d761": "Both release parsers compare each filter argument against the formatted date or the exact entry tag. API 29 adds standalone -h/--help before reading entries. Sources: https://github.com/aosp-mirror/platform_frameworks_base/blob/android-7.1.2_r1/services/core/java/com/android/server/DropBoxManagerService.java#L390-L402 https://github.com/aosp-mirror/platform_frameworks_base/blob/android-10.0.0_r1/services/core/java/com/android/server/DropBoxManagerService.java#L552-L595",
+    "aae90c7c3983ddbb73cf881f94f44e7ab764856f9924d64a153d9e596b31d29d": "In the complete Android 13 meminfo option loop, -p falls through to the unknown-argument branch. Android 15 tests -p and sets mDumpPrivateDirty. Sources: https://github.com/aosp-mirror/platform_frameworks_base/blob/android-13.0.0_r1/services/core/java/com/android/server/am/ActivityManagerService.java#L11059-L11109 https://github.com/aosp-mirror/platform_frameworks_base/blob/android-15.0.0_r1/services/core/java/com/android/server/am/ActivityManagerService.java#L12516-L12520",
+    "0d60bb6803bc8e96a94052f840e19c05773ddad3153235a46841a68e6d152c04": "The API 30 Java help list omits data and wifi. The Android 11 svc shell wrapper retains both enable/disable interfaces and provides dedicated usage output for each. Their removal from the Java list changes discoverability while the svc command forms remain supported. Source: https://android.googlesource.com/platform/frameworks/base/%2B/refs/tags/android-security-11.0.0_r63/cmds/svc/svc",
+    "879998c77018cf9279d59eee5bef63597f48d8763050e9e261e74b3f954ee1ee": "The Java svc help list loses bluetooth after it moves to the shell wrapper. The wrapper keeps the svc bluetooth enable/disable command form and prints the corresponding usage. Source: https://android.googlesource.com/platform/frameworks/base/%2B/d7013fb94eae27b5e28354d47dad5bfc48b474d6%5E2..d7013fb94eae27b5e28354d47dad5bfc48b474d6/",
+    "579a787c772258276fa2f3a8ccf6f10d0fe8aa7409ca47e197863f74ed84bb30": "All changed lines are in the appended framework Intent reference. The Android 9 power service handler dispatches only set-mode, which parses one integer. It never parses Intent arguments, so neither changed flag is an option of this service. Source: https://android.googlesource.com/platform/frameworks/base/%2B/refs/heads/pie-release/services/core/java/com/android/server/power/PowerManagerShellCommand.java",
+    "b6236a87d1d1b41cc301b4ae4c27c05638055c281b412384094aa37ac66f4c34": "Android 13 already documents named timezones in its separate format help, and Android 14 includes that description in the main help. Both implementations use the same three timestamp forms and rotate using bytes divided by 1024. Sources: https://android.googlesource.com/platform/system/logging/+/android-13.0.0_r1/logcat/logcat.cpp and https://android.googlesource.com/platform/system/logging/+/android-14.0.0_r1/logcat/logcat.cpp",
+    "193e67f054c3bdf5d53ceb50376289718bf5b37c1ef4823418d57ffd585c6502": "The older AOSP wakeup handler already wakes immediately when no delay is supplied. The older synopsis used required-operand notation even though the parser accepted omission. Source: https://android.googlesource.com/platform/frameworks/base/%2B/118f2bb9ad0c86467a26040746681945cdf090a9/services/core/java/com/android/server/power/PowerManagerShellCommand.java#239",
+    "af63f1622a90fb7c462254813926247ccf2a602ad583067c8d894a8567e810b0": "AOSP Android 12L uses a fixed tap timeout and zero modifier state for keycombination key-down events. Android 13 defaults to a zero-duration hold and accumulates modifier state in the supplied key order. The new help therefore documents a behavior change alongside the optional duration flag.",
+    "2f8c8b2110c478036ba74762f985b5e25b34ce0ec550e71bf234750345157fd6": "The AOSP implementation with the older wording already limits -l output to running services. The newer wording clarifies that behavior, and -w adds a separate wait-for-service path.",
+    "38195334f637ec973497bb57eb435d07691b01a0d3172609df96e738698daaf1": "On the captured API 35 build, pm and cmd package have identical help hashes. This accounts for the shared Package manager heading while the diff still documents changes from the older pm help.",
+    "3f41b2610c69465a07589f1730b0f030f94d0911548cd16a7818c93b83b38f0f": "The API 32 help matches the same-build sha1sum help. The API 34 help matches the same-build md5sum help. Both matching Toybox releases select SHA-512 by the invoked command name.",
+    "60cbb0b452efdf94015e442750beec82fe46b95d7dda16dad520c68b5b00b3d1": "The API 35 capture presents Activity Manager service help. Public AOSP dispatch code supports both short and hyphenated spellings of the start, startservice, and stopservice operations. The spelling used in help does not by itself establish removal of an invocation."
+  }
+}

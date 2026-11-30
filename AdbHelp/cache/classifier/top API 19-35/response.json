@@ -1,0 +1,28 @@
+{
+  "requestId": "e36fe711357d6a982326127a0841e3e0abbbaf58b11727731121d2f75a4cf1cc",
+  "classifications": [
+    {
+      "diffId": "c775d3b397aa896176b845194479c1b8133ebb9ccff8f339280ed3bb38f591a3",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented thread-selection option changes from -t to -H.",
+      "evidenceLines": [
+        "-    -t      Show threads instead of processes.",
+        "+    -H      Show threads instead of processes."
+      ]
+    },
+    {
+      "diffId": "7cbc613dbb491684b1786fbe2111dc946bc14c696e8ddb4d3a2cb2c3d2946572",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The new help changes the option interface and meanings, including -h now selecting usage graphs and -H selecting threads.",
+      "evidenceLines": [
+        "-Usage: top [ -m max_procs ] [ -n iterations ] [ -d delay ] [ -s sort_column ] [ -t ] [ -h ]",
+        "+usage: top [-Hhbq] [-k FIELD,] [-o FIELD,] [-s SORT] [-n NUMBER] [-m LINES] [-d SECONDS] [-p PID,] [-u USER,]",
+        "+-h\tUsage graphs instead of text",
+        "+-H\tShow threads"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

@@ -1,0 +1,28 @@
+{
+  "requestId": "eca79f5dd2d639f23e608dd3411f360e4895f01594033127f6fda5cfd03ddf83",
+  "classifications": [
+    {
+      "diffId": "e6c20f59e6e089de2e0f669b0de1bef65faaeb4a101d45c135971c3f576e7056",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Dumpsys adds priority filtering, a millisecond timeout option, and proto output filtering.",
+      "evidenceLines": [
+        "-       dumpsys [-t TIMEOUT] [--help | -l | --skip SERVICES | SERVICE [ARGS]]",
+        "+       dumpsys [-t TIMEOUT] [--priority LEVEL] [--help | -l | --skip SERVICES | SERVICE [ARGS]]",
+        "-         -t TIMEOUT: TIMEOUT to use in seconds instead of default 10 seconds",
+        "+         -t TIMEOUT_SEC: TIMEOUT to use in seconds instead of default 10 seconds"
+      ]
+    },
+    {
+      "diffId": "0ebc40fd20b4b5c2806f7b5de122219f0f917bee9d3d2bdf4dac7b616d1db7fb",
+      "label": "SAME-BLANK_SPACE",
+      "needsReview": false,
+      "evidence": "The --proto description is only rewrapped across lines without changing its wording or behavior.",
+      "evidenceLines": [
+        "-         --proto: filter services that support dumping data in proto format. Dumps               will be in proto format.",
+        "+         --proto: filter services that support dumping data in proto format. Dumps",
+        "+               will be in proto format."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "requestId": "5d9d21a167462072e7a36e1b8065a42287ff06e70c5592a9b8866bdfb314d248",
+  "classifications": [
+    {
+      "diffId": "63ea9087745d0e1b31a544a59397341cc2da51d6393560d36ea6b1cebbbcd72d",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds set-device-owner [ --user <USER_ID> | current *EXPERIMENTAL* ] [ --name <NAME> ] [ --device-owner-only ]<COMPONENT>.",
+      "evidenceLines": [
+        "+  set-device-owner [ --user <USER_ID> | current *EXPERIMENTAL* ] [ --name <NAME> ] [ --device-owner-only ]<COMPONENT>"
+      ]
+    },
+    {
+      "diffId": "cbddfb783fe692b16af288243eb7ef5fb90c1ed12c5c50cb3c4805afaa3724ac",
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "needsReview": false,
+      "evidence": "The documented interface removes set-device-owner [ --user <USER_ID> | current *EXPERIMENTAL* ] [ --name <NAME> ] [ --device-owner-only ]<COMPONENT>; set-profile-owner [ --user <USER_ID> | current ] [ --name <NAME> ] <COMPONENT>.",
+      "evidenceLines": [
+        "-  set-device-owner [ --user <USER_ID> | current *EXPERIMENTAL* ] [ --name <NAME> ] [ --device-owner-only ]<COMPONENT>",
+        "-  set-profile-owner [ --user <USER_ID> | current ] [ --name <NAME> ] <COMPONENT>"
+      ]
+    },
+    {
+      "diffId": "191d709f5b6a5c93dd79095131936d17d019519543b0811c451f54b00f1f3937",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds set-active-admin [ --user <USER_ID> | current ] [ --provisioning-context <PROVISIONING_CONTEXT>] <COMPONENT>; set-device-owner [ --user <USER_ID> | current *EXPERIMENTAL* ] [ --device-owner-only ] [ --provisioning-context <PROVISI.",
+      "evidenceLines": [
+        "+  set-active-admin [ --user <USER_ID> | current ] [ --provisioning-context <PROVISIONING_CONTEXT>] <COMPONENT>",
+        "+  set-device-owner [ --user <USER_ID> | current *EXPERIMENTAL* ] [ --device-owner-only ] [ --provisioning-context <PROVISIONING_CONTEXT>] <COMPONENT>"
+      ]
+    }
+  ]
+}

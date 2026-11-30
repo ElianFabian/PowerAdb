@@ -1,0 +1,26 @@
+{
+  "requestId": "00e9bae2bba1d65f43d67ee8d4db6b8e880ac4068864dd511d1bdd5c3e7ae1f9",
+  "classifications": [
+    {
+      "diffId": "e2e697a9c66a2948284431703d32a75011648d3ce886240f2b645f30bc19d1ee",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "dumpsys gains an optional --pid mode that dumps the process ID instead of the usual service dump.",
+      "evidenceLines": [
+        "-       dumpsys [-t TIMEOUT] [--priority LEVEL] [--help | -l | --skip SERVICES | SERVICE [ARGS]]",
+        "+       dumpsys [-t TIMEOUT] [--priority LEVEL] [--pid] [--help | -l | --skip SERVICES | SERVICE [ARGS]]"
+      ]
+    },
+    {
+      "diffId": "fb3aa385bcc7980f4cecc434e06ff06d670c25574c887fbc13fc4a2323f77e4b",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "dumpsys gains an optional --thread mode for dumping thread usage.",
+      "evidenceLines": [
+        "-       dumpsys [-t TIMEOUT] [--priority LEVEL] [--pid] [--help | -l | --skip SERVICES | SERVICE [ARGS]]",
+        "+       dumpsys [-t TIMEOUT] [--priority LEVEL] [--pid] [--thread] [--help | -l | --skip SERVICES | SERVICE [ARGS]]",
+        "+         --thread: dump thread usage instead of usual dump"
+      ]
+    }
+  ]
+}

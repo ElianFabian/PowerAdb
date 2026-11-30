@@ -1,0 +1,18 @@
+{
+  "requestId": "e47f7ba258831a9355b137f64cde23ab32e40bf2fd5801f68c1600421271a552",
+  "classifications": [
+    {
+      "diffId": "2efeef0a06071f595de9c66deed880e3d83b3c0f5236f756e7ea126c06e5cf70",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Help adds flags and sort controls while changing -k and -s meanings and renaming the operand placeholder.",
+      "evidenceLines": [
+        "--k\tblock sizes in kilobytes\t\t-p  put a '/' after dir names",
+        "+-k  reset --block-size to default  -l  long (show full details)",
+        "+-R  recursively list in subdirs    -s  storage used (in --block-size)",
+        "+--block-size N\tblock size (default 1024, -k resets to 1024)"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

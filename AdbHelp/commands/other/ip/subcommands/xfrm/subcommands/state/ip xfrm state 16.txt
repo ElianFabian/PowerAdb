@@ -1,0 +1,27 @@
+Usage: ip xfrm state { add | update } ID [ XFRM_OPT ] [ mode MODE ]
+        [ reqid REQID ] [ seq SEQ ] [ replay-window SIZE ] [ flag FLAG-LIST ]
+        [ encap ENCAP ] [ sel SELECTOR ] [ replay-seq SEQ ]
+        [ replay-oseq SEQ ] [ LIMIT-LIST ]
+Usage: ip xfrm state allocspi ID [ mode MODE ] [ reqid REQID ] [ seq SEQ ]
+        [ min SPI max SPI ]
+Usage: ip xfrm state { delete | get } ID
+Usage: ip xfrm state { deleteall | list } [ ID ] [ mode MODE ] [ reqid REQID ]
+        [ flag FLAG-LIST ]
+Usage: ip xfrm state flush [ proto XFRM_PROTO ]
+Usage: ip xfrm state count
+ID := [ src ADDR ] [ dst ADDR ] [ proto XFRM_PROTO ] [ spi SPI ] [mark MARK [mask MASK]]
+XFRM_PROTO := [ esp | ah | comp | route2 | hao ]
+MODE := [ transport | tunnel | ro | beet ](default=transport)
+FLAG-LIST := [ FLAG-LIST ] FLAG
+FLAG := [ noecn | decap-dscp | nopmtudisc | wildrecv | icmp | af-unspec ]
+ENCAP := ENCAP-TYPE SPORT DPORT OADDR
+ENCAP-TYPE := espinudp | espinudp-nonike
+ALGO-LIST := [ ALGO-LIST ] | [ ALGO ]
+ALGO := ALGO_TYPE ALGO_NAME ALGO_KEY [ ALGO_ICV_LEN ]
+ALGO_TYPE := [ aead | enc | auth | comp ]
+SELECTOR := src ADDR[/PLEN] dst ADDR[/PLEN] [ UPSPEC ] [ dev DEV ]
+UPSPEC := proto PROTO [ [ sport PORT ] [ dport PORT ] |
+                        [ type NUMBER ] [ code NUMBER ] ]
+LIMIT-LIST := [ LIMIT-LIST ] | [ limit LIMIT ]
+LIMIT := [ [time-soft|time-hard|time-use-soft|time-use-hard] SECONDS ] |
+         [ [byte-soft|byte-hard] SIZE ] | [ [packet-soft|packet-hard] COUNT ]

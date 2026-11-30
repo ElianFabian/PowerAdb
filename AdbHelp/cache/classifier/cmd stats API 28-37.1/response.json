@@ -1,0 +1,63 @@
+{
+  "requestId": "3e887e29b710e9e2578abe67d19700f58aa280144b91c12d03a14c3f8dd665a0",
+  "classifications": [
+    {
+      "diffId": "17bb0726a582705cebca4ccd2080b7070386894d8874180b193837c55b556bc3",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Adds log-binary-push and send-active-configs while extending dump-report with retention options.",
+      "evidenceLines": [
+        "+usage: adb shell cmd stats log-binary-push NAME VERSION STAGING ROLLBACK_ENABLED LOW_LATENCY STATE EXPERIMENT_IDS",
+        "+usage: adb shell cmd stats dump-report [UID] NAME [--keep_data] [--include_current_bucket] [--proto]"
+      ]
+    },
+    {
+      "diffId": "4d077c613de5916dd0ffcc4118c70a140ebc3659fe5081d8c5e0d7820ec0e998",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "pull-source now takes an atom tag and optional package instead of an integer source.",
+      "evidenceLines": [
+        "-usage: adb shell cmd stats pull-source [int]",
+        "+usage: adb shell cmd stats pull-source ATOM_TAG [PACKAGE]"
+      ]
+    },
+    {
+      "diffId": "4c82a91f71548dd0a037a7d9cc3d646d6c5f54d5e3947851f6303bd3de221f19",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The permission requirement changes from eng-build-only to root, and logging can be disabled with print-logs.",
+      "evidenceLines": [
+        "-      Only works on eng build",
+        "+  Requires root privileges."
+      ]
+    },
+    {
+      "diffId": "a4157da4d22d6b2bd0265b78faf65e8714c64c7d14488c06930731762530cb8f",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "print-uid-map adds an optional certificate-hash output flag.",
+      "evidenceLines": [
+        "+  --with_certificate_hash     Print package certificate hash in hex"
+      ]
+    },
+    {
+      "diffId": "a7d129936ea6f4905691029ed2a965cfa0f9b31968d295e9806e5d79920f096a",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds a logging-control command with a disable form.",
+      "evidenceLines": [
+        "+usage: adb shell cmd stats logging-control"
+      ]
+    },
+    {
+      "diffId": "003badde41d65cec9a3ad222f8a6e6fb319288ae4718b6adf1897935b86d3ab0",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "logging-control now requires the 1 argument and supports waiting for the cache TTL.",
+      "evidenceLines": [
+        "-usage: adb shell cmd stats logging-control",
+        "+usage: adb shell cmd stats logging-control 1 [--wait-for-cache-ttl]"
+      ]
+    }
+  ]
+}

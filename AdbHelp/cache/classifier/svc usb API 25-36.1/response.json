@@ -1,0 +1,69 @@
+{
+  "requestId": "f35732ab4f51e2027403ce163334a36063129bb687bb42233bbfea0a7a44408e",
+  "classifications": [
+    {
+      "diffId": "a948bc0d9115c5ffe8048c73aa7e41e9f0217aa314b7d66bf9794858a6b2a6aa",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "setFunction gains an optional usbDataUnlocked argument, documented with a false default and data-lock behavior.",
+      "evidenceLines": [
+        "+usage: svc usb setFunction [function] [usbDataUnlocked=false]",
+        "+         Set the current usb function and optionally the data lock state."
+      ]
+    },
+    {
+      "diffId": "2fe9bf90230544b32587221099ca0c3ba08fcd21494c618598bad74a6af1f0e8",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Renames setFunction/getFunction to plural forms, adds screen-unlocked function setting, and documents accepted function values and blank-function behavior.",
+      "evidenceLines": [
+        "-usage: svc usb setFunction [function] [usbDataUnlocked=false]",
+        "+usage: svc usb setFunctions [function]",
+        "+       svc usb setScreenUnlockedFunctions [function]",
+        "+possible values of [function] are any of 'mtp', 'ptp', 'rndis', 'midi'"
+      ]
+    },
+    {
+      "diffId": "2e8f9194cdab73af78572cb8c9d6c5c78e2d4e27e5f206f8fb03cd536990451a",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds the resetUsbGadget operation.",
+      "evidenceLines": [
+        "+       svc usb resetUsbGadget",
+        "+          Reset usb gadget"
+      ]
+    },
+    {
+      "diffId": "464fa2c32d4b31fcd56cc5140c58758798c16067da20180afbcda9bf1b09aea6",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds USB speed, gadget HAL version, and USB HAL version queries with documented value sets.",
+      "evidenceLines": [
+        "+       svc usb getUsbSpeed",
+        "+       svc usb getGadgetHalVersion",
+        "+       svc usb getUsbHalVersion"
+      ]
+    },
+    {
+      "diffId": "84696c93052fd755fa94518e00b165140a45c7bec3f2feed7d08ceae5b1659cb",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds resetUsbPort with an optional port number and documents that the default selects the first connected port.",
+      "evidenceLines": [
+        "+       svc usb resetUsbPort [port number]",
+        "+         default: the first connected usb port"
+      ]
+    },
+    {
+      "diffId": "56c18aa8340d12fb0b17ee0be04f1ca7d82a976edf6e2ae972e32f4202eb10e7",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds enableUsbDataSignal with a boolean value to toggle USB data signaling.",
+      "evidenceLines": [
+        "+       svc usb enableUsbDataSignal [enable]",
+        "+         Toggle USB data signaling, possible values are `true` and `false`"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

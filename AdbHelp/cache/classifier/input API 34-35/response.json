@@ -1,0 +1,16 @@
+{
+  "requestId": "1df9697bbeac218d049e4fc608c6002e784c8c5d2301a4a6debcec7a9e027375",
+  "classifications": [
+    {
+      "diffId": "1a03680ce6f7fff917120c8ea2041335b70ebc5697e8788f26d1d9cb01bb1cc5",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The text command default source changes from touchscreen to keyboard, and keyevent gains duration, async, and delay controls while scroll is added.",
+      "evidenceLines": [
+        "-      text <string> (Default: touchscreen)",
+        "+      text <string> (Default: keyboard)",
+        "+      scroll (Default: rotaryencoder). Has the following syntax:"
+      ]
+    }
+  ]
+}

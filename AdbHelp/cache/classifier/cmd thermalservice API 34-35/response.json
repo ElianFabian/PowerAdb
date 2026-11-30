@@ -1,0 +1,15 @@
+{
+  "requestId": "42c1324e0cd57e1abe8405df48d321dace51d3ada5d43aff76d1fb4518ab5839",
+  "classifications": [
+    {
+      "diffId": "2ea0bb30beb12a056eb8ca1fc9797a3cbba32283415476e9deeaa76d4c988848",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "thermalservice adds temperature injection and thermal-headroom forecasting operations.",
+      "evidenceLines": [
+        "+  inject-temperature TYPE STATUS NAME [VALUE]",
+        "+  headroom FORECAST_SECONDS"
+      ]
+    }
+  ]
+}

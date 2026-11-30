@@ -1,0 +1,18 @@
+{
+  "requestId": "8a8a79e4f2f9b3c44a67e21f85648675f5a0b416393a06828deb13229db87e5f",
+  "classifications": [
+    {
+      "diffId": "9539e1df89a5a13531c2f7d7a8652deee2ebc81fdb271febfac7ace8ef967277",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Moves show into an optional show form and adds master, type, and vrf selectors, with a documented set of link types.",
+      "evidenceLines": [
+        "-       ip address {show|save|flush} [ dev IFNAME ] [ scope SCOPE-ID ]",
+        "+       ip address [ show [ dev IFNAME ] [ scope SCOPE-ID ] [ master DEVICE ]",
+        "+                         [ type TYPE ] [ to PREFIX ] [ FLAG-LIST ]",
+        "+TYPE := { vlan | veth | vcan | dummy | ifb | macvlan | macvtap |"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

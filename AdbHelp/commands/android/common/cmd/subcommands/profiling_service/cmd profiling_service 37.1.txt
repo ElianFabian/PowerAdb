@@ -1,0 +1,23 @@
+Profiling service commands:
+  help
+    Print this help text.
+  add-trigger <trigger_type> <package_name> [--user user_id]
+    Add a profiling trigger for the package.
+  trigger <trigger_type> <package_name> [--user user_id]
+    Trigger a profiling session using "shell" as the tag.
+  request-profiling <profiling_type> <package_name> [--user user_id] [--duration duration_ms]
+    Request a profiling session using "shell" as the tag.
+    Supported profiling_type values:
+      1: Java Heap Dump (duration not supported)
+      2: Heap Profile (duration supported)
+      3: Stack Sampling (duration supported)
+      4: System Trace (duration supported)
+    Note: The default duration when triggered via shell is 60 seconds for
+          types supporting duration. You can customize this with --duration.
+          Setting a duration is recommended as there is no ability to stop
+          the session manually when using this flow.
+  clear-queue
+    Clear the queue of completed profiling results.
+  enable-logs <true|false>
+    Enable or disable debug logging.
+Note: Argument order is strict for required arguments, but not for optional arguments.

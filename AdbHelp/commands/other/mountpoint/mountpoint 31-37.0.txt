@@ -1,0 +1,10 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: mountpoint [-qd] DIR
+       mountpoint [-qx] DEVICE
+
+Check whether the directory or device is a mountpoint.
+
+-q	Be quiet, return zero if directory is a mountpoint
+-d	Print major/minor device number of the directory
+-x	Print major/minor device number of the block device

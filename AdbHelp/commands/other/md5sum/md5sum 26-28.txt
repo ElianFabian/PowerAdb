@@ -1,0 +1,7 @@
+usage: md5sum [-b] [-c FILE] [FILE]...
+
+Calculate md5 hash for each input file, reading from stdin if none.
+Output one hash (32 hex digits) for each input file, followed by filename.
+
+-b	brief (hash only, no filename)
+-c	Check each line of FILE is the same hash+filename we'd output

@@ -1,0 +1,5 @@
+usage: fmt [-w WIDTH] [FILE...]
+
+Reformat input to not exceed a maximum line length.
+
+-w WIDTH	maximum characters per line (default 75)

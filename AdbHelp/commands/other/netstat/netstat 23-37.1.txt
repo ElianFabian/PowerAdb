@@ -1,0 +1,17 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: netstat [-pWrxwutneal]
+
+Display networking information. Default is netstat -tuwx
+
+-r	Routing table
+-a	All sockets (not just connected)
+-l	Listening server sockets
+-t	TCP sockets
+-u	UDP sockets
+-w	Raw sockets
+-x	Unix sockets
+-e	Extended info
+-n	Don't resolve names
+-W	Wide display
+-p	Show PID/program name of sockets

@@ -1,0 +1,157 @@
+{
+  "requestId": "2e759eb94adb94fe25618335a6a8a0690e3e560f1008fd587d8519fc015b80d7",
+  "classifications": [
+    {
+      "diffId": "b16ad096e8e3a77f3f6c973726701618972d6ff6521464ea2f654f13847db0d2",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The activity help adds a broader documented command surface including activity launch and foreground-service commands.",
+      "evidenceLines": [
+        "+  start-activity [-D] [-N] [-W] [-P <FILE>] [--start-profiler <FILE>]",
+        "+  start-foreground-service [--user <USER_ID> | current] <INTENT>"
+      ]
+    },
+    {
+      "diffId": "ea3717e37fa568d3fdb9aaf75ddd833449a46400a1a8da6766d6bf9f394594f0",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds agent attachment, forced garbage collection before heap dumps, and UID-state watching.",
+      "evidenceLines": [
+        "+      --attach-agent <agent>: attach the given agent before binding",
+        "+  dumpheap [--user <USER_ID> current] [-n] [-g] <PROCESS> <FILE>",
+        "+  watch-uids [--oom <uid>"
+      ]
+    },
+    {
+      "diffId": "c8653f74778c929dea591b6f892bbcf7cc343f42894f503c4c7181be2519e4e8",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The activity launch selector changes from --stack to windowing and activity-type controls, and kill is narrowed to background processes.",
+      "evidenceLines": [
+        "-      --stack <STACK_ID>: Specify into which stack should the activity be put.",
+        "+      --windowingMode <WINDOWING_MODE>: The windowing mode to launch the activity into.",
+        "-      Kill all processes associated with the given application.",
+        "+      Kill all background processes associated with the given application."
+      ]
+    },
+    {
+      "diffId": "63cc3d53e30ac4b0292ed9fdaf341f1374d0c5078f45e482774883569350b89d",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The combined start-or-stop profiling form is split into distinct start and stop commands with different argument requirements.",
+      "evidenceLines": [
+        "-  profile [start|stop] [--user <USER_ID> current] [--sampling INTERVAL]",
+        "+  profile start [--user <USER_ID> current]",
+        "+  profile stop [--user <USER_ID> current] <PROCESS>"
+      ]
+    },
+    {
+      "diffId": "2c76bc06740387b0435c5ea6d4b08294be03c8877551e5e089480d438097f0c9",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Stack resize operations are removed while new exit-info clearing and app-compat controls are added.",
+      "evidenceLines": [
+        "-       resize <STACK_ID> <LEFT,TOP,RIGHT,BOTTOM>",
+        "+  clear-exit-info [--user <USER_ID> | all | current] [package]",
+        "+  compat [COMMAND] [...]: sub-commands for toggling app-compat changes."
+      ]
+    },
+    {
+      "diffId": "6fe3521e1263dd654ed210f6c333018f1e4dfc8e7b320a0833e9b8a84f8c291c",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Broadcast gains async delivery, standby buckets accept restricted, and several docked-stack operations are removed as new controls are added.",
+      "evidenceLines": [
+        "-  broadcast [--user <USER_ID> | all | current] <INTENT>",
+        "+          [--async] <INTENT>",
+        "-       resize-docked-stack <LEFT,TOP,RIGHT,BOTTOM> [<TASK_LEFT,TASK_TOP,TASK_RIGHT,TASK_BOTTOM>]",
+        "+  fgs-notification-rate-limit {enable | disable}"
+      ]
+    },
+    {
+      "diffId": "35f39ad1a2b779d4c8485561428f1650cd9548de9ab17b28659eec0a5eadc948",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds a setting for stopping the current user and profiles when switching users.",
+      "evidenceLines": [
+        "+  set-stop-user-on-switch [true|false]"
+      ]
+    },
+    {
+      "diffId": "68bea864d3289b803d5503d5b37ecac167ec147c5e3b8dcd3e805c17e36372c8",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "unlock-user drops its authorization-token operand and is documented to work only when the user has no lock-screen credential.",
+      "evidenceLines": [
+        "-  unlock-user <USER_ID> [TOKEN_HEX]",
+        "+  unlock-user <USER_ID>",
+        "+      have an LSKF (PIN/pattern/password)."
+      ]
+    },
+    {
+      "diffId": "2f420c5e91f7a9e79f07509158c32507c988bae6d04471463a2a0223258dfd3f",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "compact changes from a required package UID to process selection with optional user targeting, while new compaction and freeze operations are added.",
+      "evidenceLines": [
+        "-  compact <process_name> <Package UID> [some|full]",
+        "+  compact [some|full] <process_name> [--user <USER_ID>]",
+        "+  compact native [some|full] <pid>"
+      ]
+    },
+    {
+      "diffId": "0607d82c48dc9b87e95401b1af003d8f17c618118c5c6765166cbf310d3c8bef",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "compact and freeze invocation forms change, and profiler output-version and vsync-aligned launch controls are added.",
+      "evidenceLines": [
+        "-  compact [some|full] <process_name> [--user <USER_ID>]",
+        "+  compact {some|full} <PROCESS>",
+        "-  freeze [--sticky] <processname> [--user <USER_ID>]"
+      ]
+    },
+    {
+      "diffId": "c45645e4729913daaa6bdec5ef6a175a042ea5ce2521db0a40d79a6c163bd54b",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The activity manager adds app-zygote preload, media foreground-service, and bad-process management commands.",
+      "evidenceLines": [
+        "+  set-app-zygote-preload-timeout <TIMEOUT_IN_MS>",
+        "+  set-media-foreground-service inactive|active [--user USER_ID] <PACKAGE> <NOTIFICATION_ID>",
+        "+  clear-bad-process [--user USER_ID] <PROCESS_NAME>"
+      ]
+    },
+    {
+      "diffId": "da7150ac6b75809a35c7bb32de3dfce5d78e441c90bd743780f3cd0dc81f8e74",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The splash-screen option is renamed to --splashscreen-show-icon, and frozen-status and low-overhead tracing commands are added.",
+      "evidenceLines": [
+        "-      --splashscreen-icon: Show the splash screen icon on launch.",
+        "+      --splashscreen-show-icon: Show the splash screen icon on launch.",
+        "+  isfrozen <PROCESS>"
+      ]
+    },
+    {
+      "diffId": "87b9c3eec5dd407bc74a97b805c4e34cdbcdec0423d8e49cecc6096548e6ff65",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds profiler flags and a memory-limiter command.",
+      "evidenceLines": [
+        "+      --flags<FLAGS> Specify the bit mask of flags to pass",
+        "+  memory-limiter <SUBCOMMAND>"
+      ]
+    },
+    {
+      "diffId": "6d0cf03c4eb7de9299d6273e8b56658e539db95c8a5042e71c754ce50e2e91fa",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The memory-limiter manual value changes from a percentage to MB, max, or none, and secure-layer notification is added.",
+      "evidenceLines": [
+        "-      manual <PID> <PERCENT|none>: set a manual memory limit for a process.",
+        "+      manual <PID> <MB|max|none>: set a manual memory limit for a process.",
+        "+  secure-layer-notification [--task <TASK_ID>] [--uid <OWNER_UID>]"
+      ]
+    }
+  ]
+}

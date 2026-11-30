@@ -1,0 +1,6 @@
+usage: zcat [FILE...]
+
+Decompress files to stdout. Like `gzip -dc`.
+
+-c	Output to stdout (default)
+-f	Force: allow read from tty

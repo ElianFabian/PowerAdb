@@ -1,0 +1,33 @@
+{
+  "requestId": "2a6c201339fcb629a92d47b1d3ab7da61ad6f342b0ebfb756af9128c5608a270",
+  "classifications": [
+    {
+      "diffId": "9e28b310e4221aa5adc695dd98dd2ed8f124b9f12dd7f0199aae1ff983490454",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only changes the Toybox multicall version banner.",
+      "evidenceLines": [
+        "+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "d55a3b720cf2fe176b58310d94ce565e586a3263a02d3f87b074fdb20608f88d",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only changes the Toybox multicall version banner.",
+      "evidenceLines": [
+        "+Toybox 0.8.6-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "f258258643a1a689a7bc35c5f8223e60b1b9adb6bec82beceb931850b19221ba",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only changes the Toybox multicall version banner.",
+      "evidenceLines": [
+        "+Toybox 0.8.11-android multicall binary (see toybox --help)"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

@@ -1,0 +1,7 @@
+usage: top [-m] [ -d seconds ] [ -n iterations ]
+
+Show process activity in real time.
+
+-k	Fallback sort FIELDS (default -S,-%CPU,-ETIME,-PID)
+-o	Show FIELDS (def PID,USER,PR,NI,VIRT,RES,SHR,S,%CPU,%MEM,TIME+,CMDLINE)
+-s	Sort by field number (1-X, default 9)

@@ -1,0 +1,11 @@
+Anomaly Detector (anomaly_detector) commands:
+  help or -h
+    Print this help text
+  rate-limiter <--enable | --disable>
+    Enable or disable the rate limiter for anomaly detection.
+    The argument is required and must be either --enable or --disable.
+    This setting will be reset to enabled after reboot.
+  full-binder-spam-detection [--stopEnabling]
+    After reboot, enable full ability to detect binder spam anomaly.
+    Re-run this command for successive reboots.
+    Use the optional argument to stop enabling after reboot.

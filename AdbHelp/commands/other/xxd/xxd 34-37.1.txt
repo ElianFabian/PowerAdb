@@ -1,0 +1,16 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: xxd [-eipr] [-cglos N] [file]
+
+Hexdump a file to stdout. If no file is listed, copy from stdin.
+Filename "-" is a synonym for stdin.
+
+-c N	Show N bytes per line (default 16)
+-e	Little-endian
+-g N	Group bytes by adding a ' ' every N bytes (default 2)
+-i	Output include file (CSV hex bytes, plus C header/footer if not stdin)
+-l N	Limit of N bytes before stopping (default is no limit)
+-o N	Add N to display offset
+-p	Plain hexdump (30 bytes/line, no grouping. With -c 0 no wrap/group)
+-r	Reverse operation: turn a hexdump into a binary file
+-s N	Skip to offset N

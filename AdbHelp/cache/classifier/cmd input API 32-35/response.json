@@ -1,0 +1,27 @@
+{
+  "requestId": "25e40bd136d3e9b0e071a27126db784ef8596c92073b0136698562fe7cbf0421",
+  "classifications": [
+    {
+      "diffId": "5b060ce943d48bfbf57f79fc97890b7b8d338a0da64b60237107b72e2a249d31",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Input adds an optional keycombination duration while only reordering the listed sources.",
+      "evidenceLines": [
+        "-      keycombination <key code 1> <key code 2> ... (Default: keyboard)",
+        "+      keycombination [-t duration(ms)] <key code 1> <key code 2> ... (Default: keyboard, the key order is important here.)"
+      ]
+    },
+    {
+      "diffId": "2752ec81f2c660d89453ff1d06ad226415b6363e24aaad7ca8c5d47320332f0a",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Input changes the text default from touchscreen to keyboard and changes keyevent options while adding rotary-encoder scroll behavior.",
+      "evidenceLines": [
+        "-      text <string> (Default: touchscreen)",
+        "+      text <string> (Default: keyboard)",
+        "-      keyevent [--longpress|--doubletap] <key code number or name> ... (Default: keyboard)",
+        "+      keyevent [--longpress|--duration <duration to hold key down in ms>] [--doubletap] [--async] [--delay <duration between keycodes in ms>] <key code number or name> ... (Default: keyboard)"
+      ]
+    }
+  ]
+}

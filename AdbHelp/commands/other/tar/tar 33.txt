@@ -1,0 +1,21 @@
+Toybox 0.8.6-android multicall binary (see toybox --help)
+
+usage: tar [-cxt] [-fvohmjkOS] [-XTCf NAME] [--selinux] [FILE...]
+
+Create, extract, or list files in a .tar (or compressed t?z) file.
+
+Options:
+c  Create                x  Extract               t  Test (list)
+f  tar FILE (default -)  C  Change to DIR first   v  Verbose display
+o  Ignore owner          h  Follow symlinks       m  Ignore mtime
+J  xz compression        j  bzip2 compression     z  gzip compression
+O  Extract to stdout     X  exclude names in FILE T  include names in FILE
+
+--exclude        FILENAME to exclude  --full-time         Show seconds with -tv
+--mode MODE      Adjust permissions   --owner NAME[:UID]  Set file ownership
+--mtime TIME     Override timestamps  --group NAME[:GID]  Set file group
+--sparse         Record sparse files  --selinux           Save/restore labels
+--restrict       All under one dir    --no-recursion      Skip dir contents
+--numeric-owner  Use numeric uid/gid, not user/group names
+--strip-components NUM  Ignore first NUM directory components when extracting
+-I PROG          Filter through PROG to compress or PROG -d to decompress

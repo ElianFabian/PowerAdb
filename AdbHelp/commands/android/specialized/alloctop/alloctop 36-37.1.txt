@@ -1,0 +1,13 @@
+alloctop - A tool for analyzing memory allocations from /proc/allocinfo
+
+Usage: alloctop [OPTIONS]
+
+Options:
+  -m, --min <size>    Only display allocations with size greater than <size>
+  -n, --lines <num>   Only output the first <num> lines
+  -o, --once          Display the output once and then exit.
+  -s, --sort <s|c|t>  Sort the output by size (s), number of calls (c), or tag (t)
+  -t, --tree          Aggregate output data by tag components. Only the "min"
+                      option is implemented for this visualization
+
+  -h, --help          Display this help message and exit

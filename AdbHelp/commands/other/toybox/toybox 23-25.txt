@@ -1,0 +1,10 @@
+usage: toybox [--long | --version | [command] [arguments...]]
+
+With no arguments, shows available commands. First argument is
+name of a command to run, followed by any arguments to that command.
+
+--long	Show path to each command
+--version	Show toybox version
+
+To install command symlinks, try:
+  for i in $(/bin/toybox --long); do ln -s /bin/toybox $i; done

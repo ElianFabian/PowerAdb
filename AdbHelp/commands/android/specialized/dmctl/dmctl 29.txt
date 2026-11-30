@@ -1,0 +1,14 @@
+usage: dmctl <command> [command options]
+       dmctl -f file
+commands:
+  create <dm-name> [-ro] <targets...>
+  delete <dm-name>
+  list <devices | targets> [-v]
+  getpath <dm-name>
+  table <dm-name>
+  help
+
+-f file reads command and all parameters from named file
+
+Target syntax:
+  <target_type> <start_sector> <num_sectors> [target_data]

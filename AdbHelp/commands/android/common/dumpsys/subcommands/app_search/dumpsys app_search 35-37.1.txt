@@ -1,0 +1,2 @@
+Dumps the internal state of AppSearch platform storage and AppSearch Contacts Indexer for the current user.
+-v, verbose mode

@@ -1,0 +1,19 @@
+usage: losetup [-cdrs] [-o OFFSET] [-S SIZE] {-d DEVICE...|-j FILE|-af|{DEVICE FILE}}
+
+Associate a loopback device with a file, or show current file (if any)
+associated with a loop device.
+
+Instead of a device:
+-a	Iterate through all loopback devices
+-f	Find first unused loop device (may create one)
+-j	Iterate through all loopback devices associated with FILE
+
+existing:
+-c	Check capacity (file size changed)
+-d	Detach loopback device
+
+new:
+-s	Show device name (alias --show)
+-o	Start assocation at OFFSET into FILE
+-r	Read only
+-S	Limit SIZE of loopback association (alias --sizelimit)

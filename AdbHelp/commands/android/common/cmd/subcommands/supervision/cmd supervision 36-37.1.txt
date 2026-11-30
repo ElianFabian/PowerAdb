@@ -1,0 +1,7 @@
+Supervision service (supervision) commands:
+  help
+      Prints this help text
+  enable <USER_ID>
+      Enables supervision for the given user.
+  disable <USER_ID>
+      Disables supervision for the given user.

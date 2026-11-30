@@ -1,0 +1,5 @@
+Usage: unwind_reg_info ELF_FILE PC
+  ELF_FILE
+    The path to an elf file.
+  PC
+    The pc for which the register information should be obtained.

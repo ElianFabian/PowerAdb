@@ -1,0 +1,70 @@
+usage: bmgr [backup|restore|list|transport|run]
+       bmgr backup PACKAGE
+       bmgr enable BOOL
+       bmgr enabled
+       bmgr list transports
+       bmgr list sets
+       bmgr transport WHICH
+       bmgr restore TOKEN
+       bmgr restore TOKEN PACKAGE...
+       bmgr restore PACKAGE
+       bmgr run
+       bmgr wipe TRANSPORT PACKAGE
+       bmgr fullbackup PACKAGE...
+       bmgr backupnow --all|PACKAGE...
+
+The 'backup' command schedules a backup pass for the named package.
+Note that the backup pass will effectively be a no-op if the package
+does not actually have changed data to store.
+
+The 'enable' command enables or disables the entire backup mechanism.
+If the argument is 'true' it will be enabled, otherwise it will be
+disabled.  When disabled, neither backup or restore operations will
+be performed.
+
+The 'enabled' command reports the current enabled/disabled state of
+the backup mechanism.
+
+The 'list transports' command reports the names of the backup transports
+currently available on the device.  These names can be passed as arguments
+to the 'transport' and 'wipe' commands.  The currently active transport
+is indicated with a '*' character.
+
+The 'list sets' command reports the token and name of each restore set
+available to the device via the currently active transport.
+
+The 'transport' command designates the named transport as the currently
+active one.  This setting is persistent across reboots.
+
+The 'restore' command when given just a restore token initiates a full-system
+restore operation from the currently active transport.  It will deliver
+the restore set designated by the TOKEN argument to each application
+that had contributed data to that restore set.
+
+The 'restore' command when given a token and one or more package names
+initiates a restore operation of just those given packages from the restore
+set designated by the TOKEN argument.  It is effectively the same as the
+'restore' operation supplying only a token, but applies a filter to the
+set of applications to be restored.
+
+The 'restore' command when given just a package name intiates a restore of
+just that one package according to the restore set selection algorithm
+used by the RestoreSession.restorePackage() method.
+
+The 'run' command causes any scheduled backup operation to be initiated
+immediately, without the usual waiting period for batching together
+data changes.
+
+The 'wipe' command causes all backed-up data for the given package to be
+erased from the given transport's storage.  The next backup operation
+that the given application performs will rewrite its entire data set.
+Transport names to use here are those reported by 'list transports'.
+
+The 'fullbackup' command induces a full-data stream backup for one or more
+packages.  The data is sent via the currently active transport.
+
+The 'backupnow' command runs an immediate backup for one or more packages.
+    --all flag runs backup for all eligible packages.
+For each package it will run key/value or full data backup
+depending on the package's manifest declarations.
+The data is sent via the currently active transport.

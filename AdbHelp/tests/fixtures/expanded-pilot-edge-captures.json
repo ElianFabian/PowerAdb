@@ -1,0 +1,190 @@
+[
+  {
+    "api": "19",
+    "command": "shell df",
+    "capture": {
+      "output": "Filesystem               Size     Used     Free   Blksize\r\r\n--help: No such file or directory\r\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 48,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "df",
+        "--help"
+      ]
+    },
+    "expectedStatus": "UNRESOLVED"
+  },
+  {
+    "api": "19",
+    "command": "shell ps",
+    "capture": {
+      "output": "USER     PID   PPID  VSIZE  RSS     WCHAN    PC         NAME\r\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 44,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "ps",
+        "--help"
+      ]
+    },
+    "expectedStatus": "UNRESOLVED"
+  },
+  {
+    "api": "19",
+    "command": "shell id",
+    "capture": {
+      "output": "uid=0(root) gid=0(root)\r\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 46,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "id",
+        "--help"
+      ]
+    },
+    "expectedStatus": "VALID_NO_HELP"
+  },
+  {
+    "api": "19",
+    "command": "shell showmap",
+    "capture": {
+      "output": "unrecognized argument: -h\r\r\nshowmap [-t] [-v] [-c] <pid>\r\r\n        -t = terse (show only items with private pages)\r\r\n        -v = verbose (don't coalesce maps with the same name)\r\r\n        -a = addresses (show virtual memory map)\r\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 50,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "showmap",
+        "-h"
+      ]
+    },
+    "expectedStatus": "VALID_WITH_DIAGNOSTICS"
+  },
+  {
+    "api": "19",
+    "command": "shell dexdump",
+    "capture": {
+      "output": "dexdump: no file specified\r\r\nCopyright (C) 2007 The Android Open Source Project\r\r\n\r\r\ndexdump: [-c] [-d] [-f] [-h] [-i] [-l layout] [-m] [-t tempfile] dexfile...\r\r\n\r\r\n -c : verify checksum and exit\r\r\n -d : disassemble code sections\r\r\n -f : display summary information from file header\r\r\n -h : display file header details\r\r\n -i : ignore checksum failures\r\r\n -l : output layout, either 'plain' or 'xml'\r\r\n -m : dump register maps (and nothing else)\r\r\n -t : temp file name (defaults to /sdcard/dex-temp-*)\r\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 45,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "dexdump",
+        "-h"
+      ]
+    },
+    "expectedStatus": "VALID_WITH_DIAGNOSTICS"
+  },
+  {
+    "api": "24",
+    "command": "shell dexlist",
+    "capture": {
+      "output": "dexlist: invalid option -- h\r\ndexlist: no file specified\r\nCopyright (C) 2007 The Android Open Source Project\r\n\r\ndexlist: [-m p.c.m] [-o outfile] dexfile...\r\n\r\n",
+      "localError": "",
+      "exitCode": 2,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 70,
+      "serialNumber": "emulator-5554",
+      "arguments": [
+        "shell",
+        "dexlist",
+        "-h"
+      ]
+    },
+    "expectedStatus": "VALID_WITH_DIAGNOSTICS"
+  },
+  {
+    "api": "24",
+    "command": "shell ps",
+    "capture": {
+      "output": "bad pid '--help'\r\n",
+      "localError": "",
+      "exitCode": 1,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 63,
+      "serialNumber": "emulator-5554",
+      "arguments": [
+        "shell",
+        "ps",
+        "--help"
+      ]
+    },
+    "expectedStatus": "UNRESOLVED"
+  },
+  {
+    "api": "35",
+    "command": "shell ime",
+    "capture": {
+      "output": "ime <command>:\r\n  list [-a] [-s]\r\n    prints all enabled input methods.\r\n      -a: see all input methods\r\n      -s: only a single summary line of each\r\n  enable [--user <USER_ID>] <ID>\r\n    allows the given input method ID to be used.\r\n      --user <USER_ID>: Specify which user to enable. Assumes the current user if not specified.\r\n  disable [--user <USER_ID>] <ID>\r\n    disallows the given input method ID to be used.\r\n      --user <USER_ID>: Specify which user to disable. Assumes the current user if not specified.\r\n  set [--user <USER_ID>] <ID>\r\n    switches to the given input method ID.\r\n      --user <USER_ID>: Specify which user to enable. Assumes the current user if not specified.\r\n  reset [--user <USER_ID>]\r\n    reset currently selected/enabled IMEs to the default ones as if the device is initially booted w\r\n    ith the current locale.\r\n      --user <USER_ID>: Specify which user to reset. Assumes the current user if not specified.\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 205,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "ime",
+        "help"
+      ]
+    },
+    "expectedStatus": "VALID"
+  },
+  {
+    "api": "35",
+    "command": "shell showmap",
+    "capture": {
+      "output": "Invalid arguments: Must provide <pid> at the end\r\nshowmap [-aqtv] [-f FILE] PID\r\n-a\taddresses (show virtual memory map)\r\n-q\tquiet (don't show error if map could not be read)\r\n-t\tterse (show only items with private pages)\r\n-v\tverbose (don't coalesce maps with the same name)\r\n-f\tFILE (read from input from FILE instead of PID)\r\n-o\t[raw][json][csv] Print output in the specified format.\r\n  \tDefault output format is raw text. All memory in KB.)\r\n",
+      "localError": "",
+      "exitCode": 1,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 52,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "showmap"
+      ]
+    },
+    "expectedStatus": "VALID_WITH_DIAGNOSTICS"
+  },
+  {
+    "api": "35",
+    "command": "shell dexdump",
+    "capture": {
+      "output": "11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:131 No file specified\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:41 Copyright (C) 2007 The Android Open Source Project\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:41 \r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:42 dexdump: [-a] [-c] [-d] [-e] [-f] [-h] [-i] [-j] [-l layout] [-n]  [-s] [-o outfile] dexfile...\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:42 \r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:45  -a : display annotations\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:46  -c : verify checksum and exit\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:47  -d : disassemble code sections\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:48  -e : display exported items only\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:49  -f : display dex file header\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:50  -g : display CFG for dex\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:51  -h : display all sections header\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:52  -i : ignore checksum failures\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:53  -j : disable dex file verification\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:54  -l : output layout, either 'plain' or 'xml'\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:55  -n : don't display debug information\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:56  -o : output file name (defaults to stdout)\r\n11-12 13:46:17.220  3404  3404 E dexdump : dexdump_main.cc:57  -s : display all strings from string_ids header section\r\n",
+      "localError": "",
+      "exitCode": 2,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 53,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "dexdump"
+      ]
+    },
+    "expectedStatus": "VALID_WITH_DIAGNOSTICS"
+  }
+]

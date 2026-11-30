@@ -1,0 +1,25 @@
+{
+  "requestId": "f48395833168246910de8ec7fa5d06cf7e954c6e04fc845d4f7db4d8baf640c0",
+  "classifications": [
+    {
+      "diffId": "8b92d7bcf248e0450b3a6d3b589f569ac06ec8f70b33d84713872e682ffca3b9",
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "needsReview": false,
+      "evidence": "The documented interface removes cmd shortcut reset-package-throttling [--user USER_ID] PACKAGE; Reset throttling for a package.",
+      "evidenceLines": [
+        "-cmd shortcut reset-package-throttling [--user USER_ID] PACKAGE",
+        "-    Reset throttling for a package"
+      ]
+    },
+    {
+      "diffId": "3334c3b8459f447d784052862417face2ae542bda450867074ab5d5bdee04f33",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes cmd shortcut clear-default-launcher [--user USER_ID]; [Deprecated] cmd shortcut get-default-launcher [--user USER_ID].",
+      "evidenceLines": [
+        "-cmd shortcut clear-default-launcher [--user USER_ID]",
+        "+[Deprecated] cmd shortcut get-default-launcher [--user USER_ID]"
+      ]
+    }
+  ]
+}

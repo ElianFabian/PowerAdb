@@ -1,0 +1,56 @@
+{
+  "requestId": "b2bbbb9b772114a7acfa46beeb888a6bef341a4b8a0dd3e1b9fe4669b0f3a6ac",
+  "classifications": [
+    {
+      "diffId": "04871dec4f979fcfe14e51ba35638dabd346b65dfbea98b96c94006bf9ce831a",
+      "label": "SAME-TYPO_FIX",
+      "needsReview": false,
+      "evidence": "Only the initial capitalization of the option descriptions changes.",
+      "evidenceLines": [
+        "--l\tshow lines",
+        "+-l\tShow lines"
+      ]
+    },
+    {
+      "diffId": "3ba5f068c859e39e7d14a1d93c78400fd7ff832be2d4248ba4a700133abef78e",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only a Toybox version banner and blank line are added.",
+      "evidenceLines": [
+        "+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "b9fb0eafbe3ce8cd64a00182b8dc227fa5d7f73374c44dad11d943c18c773641",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox version banner changes.",
+      "evidenceLines": [
+        "-Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)",
+        "+Toybox 0.8.6-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "dc4ea941898842c7a3d3b1220e0b7f7f98e00d5074ad4cd864adfb00fb68fe1d",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox version banner changes.",
+      "evidenceLines": [
+        "-Toybox 0.8.6-android multicall binary (see toybox --help)",
+        "+Toybox 0.8.9-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "9037a6c0b0e344a171f26cdf8be8e58cb0da832f9421b490942c1ba321896662",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The synopsis and option list add -L to report maximum line length.",
+      "evidenceLines": [
+        "-usage: wc -lwcm [FILE...]",
+        "+usage: wc [-Llwcm] [FILE...]",
+        "+-L\tShow max line length"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

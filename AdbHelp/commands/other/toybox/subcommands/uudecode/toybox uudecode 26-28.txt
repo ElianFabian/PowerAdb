@@ -1,0 +1,5 @@
+usage: uudecode [-o OUTFILE] [INFILE]
+
+Decode file from stdin (or INFILE).
+
+-o	write to OUTFILE instead of filename in header

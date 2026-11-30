@@ -1,0 +1,115 @@
+{
+  "requestId": "d1789ca0ef0cbd21595305b4d7274c1853b21a63b599a80a10512329b3d0aeb3",
+  "classifications": [
+    {
+      "diffId": "9aa8b5fbd64d4d7a9116622b4b509dbabfc0681ce46db909826481d37d380e2c",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds a check for Quick Settings API support.",
+      "evidenceLines": [
+        "+  check-support"
+      ]
+    },
+    {
+      "diffId": "2806f9746052bcad516237a24550c9d1a521560ed0dc602a27be4a492cb460fd",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds an output command for status icon ordering.",
+      "evidenceLines": [
+        "+  get-status-icons"
+      ]
+    },
+    {
+      "diffId": "73e90c7ea32c76d4cee0ff6a40c7452b7982bff287883128aa247cc7f3d25faf",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds setup disabling and configurable status bar disable flags.",
+      "evidenceLines": [
+        "+  disable-for-setup DISABLE",
+        "+  send-disable-flag FLAG..."
+      ]
+    },
+    {
+      "diffId": "84d5c0ab1cb9848047af8106ed3a5cb1095261f1b2ec56f36d8239376bd1c6cd",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds disable flags for system icons, clock, and notification icons, plus SystemUI tracing.",
+      "evidenceLines": [
+        "+        system-icons        - disable system icons appearing in status bar",
+        "+  tracing (start | stop)"
+      ]
+    },
+    {
+      "diffId": "3529a481a53e95feb1f58d1ee45409bb7de3a7bea8ce37bd3950a779d6e80556",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Documents pass-through to IStatusBar and lists SystemUI implemented commands.",
+      "evidenceLines": [
+        "+  NOTE: any command not listed here will be passed through to IStatusBar"
+      ]
+    },
+    {
+      "diffId": "6950900e7d6266172f225b0bf99c49e5512b20616c911946288fdb280f97fad0",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds several SystemUI commands including flag, notification filtering, and tile service addition.",
+      "evidenceLines": [
+        "+     flag",
+        "+     tile-service-add"
+      ]
+    },
+    {
+      "diffId": "d1be0d339e3dec8e842eb9cc263289f4714e3bc8f001b3a8fb9cc16b348748bc",
+      "label": "SAME-REORDERING",
+      "needsReview": false,
+      "evidence": "notif-filter moves after tile-service-add with no command added or removed.",
+      "evidenceLines": [
+        "-     notif-filter",
+        "+     notif-filter"
+      ]
+    },
+    {
+      "diffId": "5b707402031d6ba1b99cc023f95589720f813c0353f09fb3ba14d20088252b81",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Adds set-tiles and updates the SystemUI command set by removing flag and notif-filter while adding entries.",
+      "evidenceLines": [
+        "+  set-tiles LIST-OF-TILES",
+        "-     flag",
+        "+     status-bar-insets"
+      ]
+    },
+    {
+      "diffId": "337b03074b49c8218c55015a048dfa48602fc5abf831abf4d94ceaa9b32c8da8",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds the quick-settings disable flag and more SystemUI commands.",
+      "evidenceLines": [
+        "+        quick-settings      - disable Quick Settings",
+        "+     wmshell-passthrough"
+      ]
+    },
+    {
+      "diffId": "1cec0277132b07d70c2539b515c4bd20b911fdadc7f55b501b86f278c154eaf6",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds SystemUI commands for posture, log buffers, low light, tile sizing, shade display, and onboarding.",
+      "evidenceLines": [
+        "+     device-postured",
+        "+     clear-log-buffers",
+        "+     restore_onboarding"
+      ]
+    },
+    {
+      "diffId": "91d688d1d405091392956cf65d1bf547f81b835df6fed064a769e7b241f19db4",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds instant shade actions and contextual setup commands to the SystemUI command set.",
+      "evidenceLines": [
+        "+     collapse-instant",
+        "+     expand-settings-instant",
+        "+     restore-qs-shade-components"
+      ]
+    }
+  ]
+}

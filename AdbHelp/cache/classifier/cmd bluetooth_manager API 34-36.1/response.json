@@ -1,0 +1,25 @@
+{
+  "requestId": "67e0ab184ddf0e7859aaa5e64ca51280eabcefcbf98abb7419a6f87670f3d0ed",
+  "classifications": [
+    {
+      "diffId": "182363f4e3804a5bf02d04e1c79d79136bf96a34f38d9ed129bf28cb54374904",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds enableBle; Call enableBle to activate ble only mode on this device..",
+      "evidenceLines": [
+        "+  enableBle",
+        "+    Call enableBle to activate ble only mode on this device."
+      ]
+    },
+    {
+      "diffId": "404c25a91f591f2367324cde60018529fea55408e35b2640d8e1ace858a0fcd8",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds enableBle; Call enableBle to activate ble only mode on this device..",
+      "evidenceLines": [
+        "+  enableBle",
+        "+    Call enableBle to activate ble only mode on this device."
+      ]
+    }
+  ]
+}

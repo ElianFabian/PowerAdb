@@ -1,0 +1,70 @@
+{
+  "requestId": "b5197ff5cbc37511ad34d74cc232217f1d160c4dfa223f2fe937311018a24842",
+  "classifications": [
+    {
+      "diffId": "c4ac6dfdd841548c2874294219dc9de679adb41aab703513440174d6896c8aa4",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The frequency operand changes from relative to absolute hertz, and background execution is added.",
+      "evidenceLines": [
+        "-    frequency is a relative value around resonant frequency 0;",
+        "+    frequency is an absolute value in hertz;",
+        "+  -B"
+      ]
+    },
+    {
+      "diffId": "2fc89d03a499b891fdf5f76f316e94d7e6de42bb01cb23629edb3280a2237800",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The vibrator manager adds XML-defined combined effects and explicit haptic feedback commands.",
+      "evidenceLines": [
+        "+  xml [options] <xml>",
+        "+  feedback [-f] [-d <description>] <constant>"
+      ]
+    },
+    {
+      "diffId": "4128fc3e3397808b82454ed5ab60ebed3974a50f73835516a6569d84161949ee",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The help adds envelope patterns and primitive timing/scaling options, and changes how feedback options and DND scaling are documented.",
+      "evidenceLines": [
+        "-  feedback [-f] [-d <description>] <constant>",
+        "+  feedback [options] <constant>",
+        "+  envelope [-a] [-i initial sharpness] [-r index]  [<duration1> <intensity1> <sharpness1>]..."
+      ]
+    },
+    {
+      "diffId": "f610ac2458687962acbc0b2348dd735c04abb07006e888e8bfab63b8c90bf8b0",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The sequential command is removed while vendor-session and usage selectors are added.",
+      "evidenceLines": [
+        "-  sequential [options] (-v <vibrator-id> <effect>...)...",
+        "+  -S",
+        "+  -u <usage>"
+      ]
+    },
+    {
+      "diffId": "75c867172a3ec1d97573515c4ca374a98bcac27d6334ddafc07cba3d64b2b0b3",
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "needsReview": false,
+      "evidence": "The oneshot, waveform, and prebaked commands lose their wait-delay option, and waveform loses frequency and continuous-mode controls.",
+      "evidenceLines": [
+        "-  oneshot [-w delay] [-a] <duration> [<amplitude>]",
+        "+  oneshot [-a] <duration> [<amplitude>]",
+        "-  waveform [-w delay] [-r index] [-a] [-f] [-c] (<duration> [<amplitude>] [<frequency>])..."
+      ]
+    },
+    {
+      "diffId": "9ee6ad5dd64f198cb190a1004580ddb2cafe2fef768b33aaea8ee88216a19a9a",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The help adds synchronized timelines and presets while changing the primitive-scale operand form.",
+      "evidenceLines": [
+        "+  synced_timeline [options] <startTime1> <effect1>, <startTime2> <effect2>, ...",
+        "+  preset [-s scale] <preset-id>",
+        "-  primitives ([-w delay] [-o time] [-s scale]<primitive-id> [<scale>])..."
+      ]
+    }
+  ]
+}

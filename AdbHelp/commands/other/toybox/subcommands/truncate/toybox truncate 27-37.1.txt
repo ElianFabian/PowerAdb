@@ -1,0 +1,12 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: truncate [-c] -s SIZE file...
+
+Set length of file(s), extending sparsely if necessary.
+
+-c	Don't create file if it doesn't exist
+-s	New size (with optional prefix and suffix)
+
+SIZE prefix: + add, - subtract, < shrink to, > expand to,
+             / multiple rounding down, % multiple rounding up
+SIZE suffix: k=1024, m=1024^2, g=1024^3, t=1024^4, p=1024^5, e=1024^6

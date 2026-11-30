@@ -1,0 +1,27 @@
+{
+  "requestId": "434ed6a48c9ed9bd8ea3d5efd0df3257eb09f1453971944b0909910ae818b8d0",
+  "classifications": [
+    {
+      "diffId": "a85f076bd11e98145e6a3b3d2a6289594606510b0e74d7d9c0bf8c5d25f33218",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The help adds new activity-manager features and removes TOKEN_HEX from unlock-user, replacing token-based unlocking with a documented no-LSKF condition.",
+      "evidenceLines": [
+        "-  unlock-user <USER_ID> [TOKEN_HEX]",
+        "+  unlock-user <USER_ID>",
+        "+      have an LSKF (PIN/pattern/password)."
+      ]
+    },
+    {
+      "diffId": "004810257ee3430f6851bae1bfd58bf4895379087b5a6ded3c2912538f145ac4",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The compact invocation changes from a required package UID operand to a process selector with optional user targeting, alongside additional compaction and freeze operations.",
+      "evidenceLines": [
+        "-  compact <process_name> <Package UID> [some|full]",
+        "+  compact [some|full] <process_name> [--user <USER_ID>]",
+        "+  compact native [some|full] <pid>"
+      ]
+    }
+  ]
+}

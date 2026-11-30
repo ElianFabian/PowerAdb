@@ -1,0 +1,15 @@
+{
+  "requestId": "ebb65f35bfcfcd46f611afb158ae416140b17babc419e31bbb7ced4573323990",
+  "classifications": [
+    {
+      "diffId": "10849c658d92dfb6b9876299f96afe17e6a6c44b47989c4610d54e5b009d94fc",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented default recording bit rate changes from 4Mbps to 20Mbps.",
+      "evidenceLines": [
+        "-    bits or megabits, e.g. '4000000' is equivalent to '4M'.  Default 4Mbps.",
+        "+    bits or megabits, e.g. '4000000' is equivalent to '4M'.  Default 20Mbps."
+      ]
+    }
+  ]
+}

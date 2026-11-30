@@ -1,0 +1,2 @@
+Requires at least one argument.
+Usage: memory_replay32 MEMORY_LOG_FILE [MAX_THREADS]

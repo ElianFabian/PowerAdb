@@ -1,0 +1,35 @@
+{
+  "requestId": "66c75ca3bf1c76fe79ee1630fc3fafca114638e4a97a81bbfed52f78d92a6ea5",
+  "classifications": [
+    {
+      "diffId": "39f3a91e08884a8047a6f88efc8cb9c9a83d4a6ce84b2a8acb5927670b847352",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds send-raw-packet-downstream <interface> <packet-in-hex>; Send raw packet for testing purpose..",
+      "evidenceLines": [
+        "+  send-raw-packet-downstream <interface> <packet-in-hex>",
+        "+    Send raw packet for testing purpose."
+      ]
+    },
+    {
+      "diffId": "516420f4d4d4d0c91d7f9f277bc1d0bfb53bfaadcfb513fcfe11d5432c6f61ae",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds dump-counters; dump APF packet counters..",
+      "evidenceLines": [
+        "+      dump-counters",
+        "+        dump APF packet counters."
+      ]
+    },
+    {
+      "diffId": "567969370c9062544e55fd59355c0633516aadd3245ff6299f4fdbd5f3cdba0c",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds support-non-hal-api; return \"true\" if the APF non-HAL API is supported, \"false\" otherwise..",
+      "evidenceLines": [
+        "+      support-non-hal-api",
+        "+        return \"true\" if the APF non-HAL API is supported, \"false\" otherwise."
+      ]
+    }
+  ]
+}

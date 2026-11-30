@@ -1,0 +1,7 @@
+Usage: ip neigh { add | del | change | replace }
+                { ADDR [ lladdr LLADDR ] [ nud STATE ] | proxy ADDR } [ dev DEV ]
+       ip neigh { show | flush } [ proxy ] [ to PREFIX ] [ dev DEV ] [ nud STATE ]
+                                 [ vrf NAME ]
+
+STATE := { permanent | noarp | stale | reachable | none |
+           incomplete | delay | probe | failed }

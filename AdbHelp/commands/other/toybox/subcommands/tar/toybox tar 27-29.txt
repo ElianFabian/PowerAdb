@@ -1,0 +1,19 @@
+usage: tar -[cxtjzhmvO] [-X FILE] [-T FILE] [-f TARFILE] [-C DIR]
+
+Create, extract, or list files from a tar file
+
+Operation:
+c Create
+f Name of TARFILE ('-' for stdin/out)
+h Follow symlinks
+j (De)compress using bzip2
+m Don't restore mtime
+t List
+v Verbose
+x Extract
+z (De)compress using gzip
+C Change to DIR before operation
+O Extract to stdout
+exclude=FILE File to exclude
+X File with names to exclude
+T File with names to include

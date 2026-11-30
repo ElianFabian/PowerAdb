@@ -1,0 +1,4 @@
+binder_calls_stats commands:
+  --reset: Reset stats
+  --enable-detailed-tracking: Enables detailed tracking
+  --disable-detailed-tracking: Disables detailed tracking

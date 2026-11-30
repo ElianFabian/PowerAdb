@@ -1,0 +1,30 @@
+    Expected usage: pintool <mode> <required> [option]
+    where:
+    ./pintool <MODE>
+    <MODE>
+        file <filename> [option]
+            [option]
+                --gen-probe
+                    Generate a probe from current resident memory based on provided "file"
+                --use-probe <path_to_input_pinlist.meta>
+                    Use a previously generated pinlist.meta style file as the probe to match against.
+                --dump
+                    Dump output contents to console.
+                --zip
+                    Treat the file as a zip/apk file required for doing per-file coverage analysis and generation.
+                --pinconfig <path_to_pinconfig.txt>
+                    Filter output coverage ranges using a provided pinconfig.txt style file. See README.md for samples
+                    on the format of that file.
+                -v
+                    Enable verbose output.
+
+        pinlist <pinlist_file> [option]
+            <pinlist_file>
+                this is the file that will be used for reading and it should follow the pinlist.meta format.
+            [option]
+                --dump
+                    Dump <pinlist_file> contents to console output.
+                -v
+                    Enable verbose output.
+                --summary
+                    Summary results for the pinlist.meta file

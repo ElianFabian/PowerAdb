@@ -1,0 +1,9 @@
+Usage: linker_asan64 program [arguments...]
+       linker_asan64 path.zip!/program [arguments...]
+
+A helper program for linking dynamic executables. Typically, the kernel loads
+this program because it's the PT_INTERP of a dynamic executable.
+
+This program can also be run directly to load and run a dynamic executable. The
+executable can be inside a zip file if it's stored uncompressed and at a
+page-aligned offset.

@@ -1,0 +1,24 @@
+{
+  "requestId": "b23960c9422e13022cda46b0aa8bf37f63123ceda02a297527e5b2bfe180161d",
+  "classifications": [
+    {
+      "diffId": "b6236a87d1d1b41cc301b4ae4c27c05638055c281b412384094aa37ac66f4c34",
+      "label": null,
+      "needsReview": true,
+      "evidence": "The output-file rotation unit changes from “kbytes” to “KiB”; the supplied help does not establish whether these denote the same byte quantity, so evidence defining the prior unit is needed to distinguish wording from an interface change.",
+      "evidenceLines": [
+        "-  -r, --rotate-kbytes=<n>     Rotate log every <n> kbytes. Requires -f option.",
+        "+  -r, --rotate-kbytes=N       Rotate log every N KiB. Requires -f."
+      ]
+    },
+    {
+      "diffId": "70c50993c4a3da508cfd0ddca469e92fadb684fcc55a63ca264c165ebd3c23bf",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "logcat adds --proto as an option to output logs in protocol-buffer format.",
+      "evidenceLines": [
+        "+      --proto                 Output the log in protobuffer."
+      ]
+    }
+  ]
+}

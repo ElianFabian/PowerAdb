@@ -1,0 +1,3 @@
+Invalid args: [-h]
+-a, dump the internal state of AppSearch platform storage for the current user.
+-c, dump the internal state of AppSearch Contacts Indexer for the current user.

@@ -1,0 +1,4 @@
+Control the Bluetooth manager
+
+usage: svc bluetooth [enable|disable]
+         Turn Bluetooth on or off.

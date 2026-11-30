@@ -1,0 +1,17 @@
+{
+  "requestId": "ef7f8f9039bd1c58b8b00786f9aac017f74657954aacceb5b11c6bd70bc4296f",
+  "classifications": [
+    {
+      "diffId": "660019d04ca57336d46784ed962af54f4f2378bd339b7ba60ebb78523f0040e9",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The help adds -L/-t and new format conversions while changing filesystem format meanings, including %s and %t/%T.",
+      "evidenceLines": [
+        "+usage: stat [-tfL] [-c FORMAT] FILE...",
+        "+%i  Inode               |%m  Mount point        |%n  Filename",
+        "-%l  Max filename length |%n  File name          |%s  Fragment size"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

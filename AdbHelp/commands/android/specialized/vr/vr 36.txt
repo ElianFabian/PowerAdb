@@ -1,0 +1,4 @@
+usage: vr [subcommand]
+usage: vr set-persistent-vr-mode-enabled [true|false]
+usage: vr set-display-props [width] [height] [dpi]
+usage: vr enable-virtual-display [true|false]

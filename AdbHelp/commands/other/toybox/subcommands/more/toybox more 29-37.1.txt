@@ -1,0 +1,5 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: more [FILE...]
+
+View FILE(s) (or stdin) one screenfull at a time.

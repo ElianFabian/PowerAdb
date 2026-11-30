@@ -1,0 +1,359 @@
+# ADB Helper Documentation Automation Specification
+
+The current generation specification is [GENERATION_SPEC.md](GENERATION_SPEC.md). It supersedes conflicting generation rules in this earlier design, including the universal probe order and the assumption that empty output proves a functioning command without help. Processing remains a separate phase.
+
+# TODO: Add a JSON file for the most relevant commands for android development to be grouped in the same folder
+
+This document defines the architecture, export rules, persistent caching strategies (for both export and processing phases), and processing logic for automating the generation and processing of Android Debug Bridge (`adb`) help documentation within this PowerShell module project.
+
+---
+
+## 1. Project Architecture & Goals
+
+* **Purpose:** A PowerShell module serving as an `adb` wrapper. The goal is to fully automate exporting raw help docs across various Android API levels and processing them into a clean, grouped, version-controlled documentation structure.
+* **Scripts to Build (From Scratch):**
+* `Export-RawAdbData.ps1` (Handles emulator lifecycle, raw discovery, and help text extraction leveraging the per-API metadata cache).
+* `Process-AdbHelpData.ps1` (Handles diffing, categorization, API range merging, and leverages the processing cache to avoid redundant AI calls).
+* `AdbHelp.Helpers.psm1` (Shared helper functions like heuristics, logging, recursion guards, and sanitization).
+
+
+
+---
+
+## 2. Helper Module (`AdbHelp.Helpers.psm1`)
+
+This module must export the shared utility functions required by both scripts:
+
+* **`Write-Log`**: Supports levels `"SUCCESS"`, `"VERBOSE"`, and `"ERROR"`.
+* **`Test-IsHelpDoc`**: Heuristics engine to validate valid help output vs. noise (dmesg, process lists, etc.).
+* **`Test-HasCliError`**: Checks output headers/tails for CLI errors (e.g., segment faults, invalid options).
+* **`Stop-Emulator`**: Safely terminates active emulator processes.
+* **`Get-SafeSubcommands`**: Prevents recursion issues by filtering out empty names, self-referencing commands (e.g., `toybox` listing itself), and already-visited path loops with a maximum depth restriction of 1.
+
+---
+
+## 3. Persistent Metadata Caching Architecture
+
+Metadata is organized inside a dedicated, **Git-tracked** folder (`AdbHelp/metadata/`) to serve as an intelligent, offline-capable cache for both export and processing phases:
+
+```text
+AdbHelp/
+|-- metadata/
+|   |-- api-16.json
+|   |-- api-17.json
+|   |-- ...
+|   |-- api-37.1.json
+|   |-- processing-cache.json   (Stores historical diff tags, API ranges, and similarity decisions)
+|-- .raw-adb-help/          (Gitignored raw scratchpad)
+|-- commands/               (Processed final documentation)
+
+```
+
+### A. Per-API Export Metadata Example (`AdbHelp/metadata/api-30.json`)
+
+```json
+{
+  "apiLevel": "30",
+  "commands": {
+    "shell cmd": {
+      "workingSwitch": "--help",
+      "hasSubcommands": true,
+      "extractionType": "switch",
+      "listSwitch": "-l",
+      "subcommands": [
+        { "name": "activity", "workingSwitch": "--help" },
+        { "name": "package", "workingSwitch": "--help" }
+      ]
+    }
+  }
+}
+
+```
+
+### B. Processing Phase Cache Schema (`AdbHelp/metadata/processing-cache.json`)
+
+```json
+{
+  "commands": {
+    "input": {
+      "lastProcessedRawHash": "<hash_or_checksum_of_raw_files>",
+      "ranges": [
+        { "apiRange": "16", "tag": "VALID", "sourceFile": "16/shell/input.txt" },
+        { "apiRange": "17-25", "tag": "SIMILAR-SAME-TYPO_FIX", "sourceFile": "25/shell/input.txt" }
+      ]
+    }
+  }
+}
+
+```
+
+---
+
+## 4. Export Phase (`Export-RawAdbData.ps1`)
+
+### A. Emulator Discovery & Range Validation
+
+1. **API Range:** Default minimum API is `16`, maximum is `37.1`. Supports fractional API levels starting from API 36 (`36.0`, `36.1`, `37.0`, `37.1`, etc.).
+2. **AVD Listing:** Execute `emulator -list-avds`. Assume API levels are embedded within the emulator names.
+3. **Ollama Processing:** Send raw `emulator -list-avds` output to Ollama (set temperature to `0` for deterministic output) to parse and return a strict JSON array.
+* **Ollama Output JSON Schema:**
+```json
+[
+  { "avdName": "pixel_36_0", "apiLevel": "36.0" }
+]
+
+```
+
+
+
+
+4. **Validation Rules:**
+* Warn the user if any API level within the specified range is missing, prompting them to continue or abort.
+* Warn the user if emulators exist but their API levels cannot be reliably extracted from their names.
+* Abort immediately and display available emulators if no valid emulators match the requested range.
+
+
+
+### B. Emulator Execution Loop
+
+1. **Serial Enforcement:** Always pass the specific emulator serial (`-s <serial>`) to every adb command to eliminate ambiguity.
+2. **API Verification:** Before exporting, verify the actual runtime API level using:
+* `adb shell getprop ro.build.version.sdk` (for APIs prior to 36.0)
+* `adb shell getprop ro.build.version.sdk_full` (for API 36.0 and higher)
+* *If the runtime API does not match the expected name-derived API, abort and notify the user.*
+
+
+3. **Lifecycle Management:**
+* Start one emulator at a time with no visible console window (`-no-window`).
+* Use a `try-finally` block to guarantee the emulator is terminated (`Stop-Emulator`) when the script finishes or is cancelled.
+
+
+4. **Boot Completion Check:** Poll the emulator until fully booted using a timeout loop (e.g., 300 seconds timeout, checking `sys.boot_completed == 1` and `get-state == device`). Skip and stop the emulator if it times out. Include verbose logging via `Write-Log`.
+
+### C. Basic Command Discovery
+
+1. Retrieve basic shell commands from the emulator directories:
+* `adb shell /system/bin`
+* `adb shell /system/xbin`
+
+
+2. Filter out unwanted lines using this exact logic:
+* `$bin` must not match `^\s*ls:`
+* `$bin` must not match `Permission denied`
+* `$bin` must not match `No such file`
+* `$bin` must not match the character '['
+
+
+3. Save the raw outputs of those directory listings as `shell-system-bin.txt` and `shell-system-xbin.txt` inside the target API directory.
+
+### D. Raw Folder Structure
+
+Save all raw generated files inside the gitignored `.raw-adb-help` directory located under `AdbHelp/`:
+
+```text
+AdbHelp/.raw-adb-help/
+|-- 16/
+|   |-- shell/
+|   |   |-- shell-system-bin.txt
+|   |   |-- shell-system-xbin.txt
+|   |   |-- <commandName>.txt  (Preserve exact command spacing; never replace spaces with underscores)
+|   |-- device-data/
+|-- 17/
+...
+
+```
+
+### E. Device Data Queries
+
+Read specialized queries from `AdbDeviceDataQueries.json`.
+
+* **Properties:** `command`, `minApi`, `maxApi` (can use string `"latest"`).
+* **Schema Example:**
+```json
+{
+  "queries": [
+    { "command": "shell getprop", "minApi": 16, "maxApi": "latest" },
+    { "command": "shell settings list system", "minApi": 23, "maxApi": "latest" },
+    { "command": "shell dumpsys", "minApi": 16, "maxApi": "latest" }
+  ]
+}
+
+```
+
+
+* **Storage Path:** `.raw-adb-help/<API>/device-data/` structured hierarchically (e.g., `.raw-adb-help/16/device-data/shell/dumpsys/dumpsys.txt`).
+
+---
+
+## 5. Help Extraction & Sanitization Logic
+
+### A. Extracting Help Text
+
+1. **Cache Lookup:** Check `AdbHelp/metadata/api-<level>.json` before running live discovery. Skip execution steps for commands found in the cache.
+2. **Stderr Capture:** Always merge standard error into standard output: `adb shell <command> <switch> 2>&1`.
+3. **Switch Fallback Order:** Test switches in this exact order: `"--help"`, `"-h"`, `"help"`, `""` (no switch).
+4. **Heuristics Engine (`Test-IsHelpDoc`):**
+* *Negative Checks:* Reject output if it matches kernel ring buffers (`dmesg`), `getprop` dumps, `logcat` lines, process tables (`ps`/`top`), service dumps, filesystems (`df`), or uptime/date outputs.
+* *Positive Checks:* Accept if it matches patterns like `usage:`, `syntax:`, `available commands:`, `options:`, `flags:`, or standard flag indentation listings.
+
+
+5. **Caching & Metadata Update:**
+* If output is empty, create an empty file (indicates command works but has no help doc).
+* If positive, save the file and update the corresponding `AdbHelp/metadata/api-<level>.json` file.
+* If no switches work, alert the user with diagnostic details.
+
+
+6. **CLI Error Checking (`Test-HasCliError`):** Check header/tail for errors (e.g., invalid option, unknown command, segmentation fault). If minor errors exist, send the text to Ollama for sanitization. If it's a pure error message, save it for processing phase review.
+
+### B. Sanitization Rules
+
+* **Trimming & Newlines:** Trim leading/trailing whitespace from every doc file. Ensure files terminate with exactly one newline character.
+* **API 19 Linker Warnings:** Remove the following warning line if present at the start:
+> `WARNING: linker: libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.`
+
+
+* **API 16–23 Normalization:** Collapse double/consecutive blank lines into single blank lines to remove excessive vertical spacing.
+
+### C. Subcommand Handling & Recursion Prevention
+
+1. **Identification:** Check if help text contains indicators like `subcommands:`, `sub-commands:`, `available commands`, or `SUBCMDs:` (case-insensitive).
+2. **Safe Subcommand Filtering (`Get-SafeSubcommands`):**
+* Guard against self-reference (e.g., `toybox` pointing to `toybox`).
+* Guard against cyclic loops using visited path checks.
+* Limit recursion depth to a maximum of 1 level deep.
+
+
+3. **Extraction Categories & Ollama Contracts:**
+* **Switch-based** (e.g., `adb shell cmd -l`, `toybox`): Parse via custom logic or Ollama to extract the list switch and subcommand list.
+* **Help-doc-based** (e.g., `adb shell svc`): Extract subcommands directly from the parsed help documentation text using Ollama.
+
+
+4. **Subcommand Storage:**
+* Iterate through valid subcommands, fetch their help docs, and save them as `<command> <subcommand>.txt`.
+* For switch-based command lists (like `cmd` or `toybox`), save the master list file using the `!` prefix: `!<command> <API level range>.txt`.
+
+
+
+---
+
+## 6. Processing Phase (`Process-AdbHelpData.ps1`)
+
+### A. Validation & Grouping
+
+1. Verify that the `.raw-adb-help` directory contains a continuous API level range. Warn the user if gaps exist.
+2. Re-group raw files by command (instead of by API level) to prepare for differential analysis across versions.
+
+### B. Processing Cache Check (`processing-cache.json`)
+
+1. Before performing `git diff` or sending diff collections to Ollama, compute a checksum/hash of the raw files for each command.
+2. If the hash matches the entry in `AdbHelp/metadata/processing-cache.json`, skip diff generation and AI calls entirely, directly building the final files using the cached API ranges and tags.
+
+### C. Resulting Documentation Structure
+
+```text
+AdbHelp/commands/
+|-- shell/
+|   |-- input/
+|   |   |-- input 16.txt
+|   |   |-- input 17-25.txt
+|   |-- ip/
+|       |-- ip 16-17.txt
+|       |-- ip 18~.txt
+|-- device-data/
+    |-- shell/
+        |-- dumpsys/
+            |-- dumpsys 16.txt
+            |-- dumpsys 17.txt
+
+```
+
+### D. Categorization Symbols & Conventions
+
+* **VALID (No symbol):** Binary works and has built-in help text.
+* **VALID_NO_HELP (`!` suffix or status tag):** Binary exists, but lacks built-in help or throws syntax errors on help flags. Prepend header: `# Command works, but lacks a built-in help switch or usage documentation.`
+* **MISSING_IMPLEMENTATION (`~`):** Binary not found or returns `"No shell command implementation."`.
+* **DISCONTINUED (`$`):** Command was available in earlier Android versions but removed in later ones.
+* **Subcommands (`!` prefix):** Master subcommand lists use `!` as a prefix (e.g., `!<command> <API level range>.txt`).
+
+### E. API Range Merging via Git Diff & Ollama (When Cache Misses)
+
+1. Run `git --no-pager diff` between sequential API version files for each command.
+2. Send the collection of diffs to Ollama to group identical/similar docs into unified API ranges.
+3. **Ollama Diffing Response JSON Schema:**
+```json
+{
+  "ranges": [
+    { "apiRange": "16-21", "tag": "SIMILAR-SAME-TYPO_FIX" },
+    { "apiRange": "22-37.1", "tag": "DIFFERENT-FEATURE_UPDATED" }
+  ]
+}
+
+```
+
+
+* **Allowed Tags:**
+* `DIFFERENT-*`: `DIFFERENT-FEATURE_ADDED`, `DIFFERENT-FEATURE_REMOVED`, `DIFFERENT-FEATURE_UPDATED`, `DIFFERENT-MISCELLANEOUS`.
+* `SIMILAR-*`: `SAME-TYPO_FIX`, `SAME-REORDERING`, `SAME-BLANK_SPACE`, `SAME-MISCELLANEOUS`.
+
+
+
+
+4. When files are marked as `SIMILAR`, use the latest API version's text as the definitive content for that consolidated API range file.
+5. Save the resulting ranges, tags, and raw file hashes into `AdbHelp/metadata/processing-cache.json` for future runs.
+
+---
+
+## 7. Reference Implementation: Ollama AI Integration
+
+> **WARNING:** This code block is provided strictly as a reference implementation pattern. It does not necessarily imply the exact, final implementation required for production.
+
+```powershell
+[Parameter(Mandatory = $false)]
+[string]$OllamaModel = "qwen2.5:14b",
+
+[Parameter(Mandatory = $false)]
+[string]$OllamaUri = "http://localhost:11434/api/generate",
+
+function Get-SubcommandsWithAI {
+    param(
+        [string]$Text,
+        [string]$CommandName,
+        [string]$Model = "qwen2.5:14b",
+        [string]$Uri = "http://localhost:11434/api/generate"
+    )
+    if ([string]::IsNullOrWhiteSpace($Text)) { return @() }
+
+    $snippet = $Text.Substring(0, [Math]::Min(2500,$Text.Length))
+
+    $prompt = "You are an expert CLI documentation parser.`n" +
+"Analyze the following help text for the Android command '$CommandName'.`n" +
+"Identify ONLY subcommands that have their own help documentation (e.g. explicitly accept '--help', '-h', or 'help', or have their own dedicated sub-help page).`n" +
+"Do NOT include command options or flags (starting with -), parameter values, descriptive text, or positional arguments.`n`n" +
+"HELP TEXT:`n$snippet`n`n" +
+"INSTRUCTION: Return a JSON array of objects, where each object has:`n" +
+"- `"name`": the subcommand name in lowercase (e.g. `"post`")`n" +
+"- `"hasHelp`": boolean true if it explicitly accepts --help or has separate help docs, false otherwise.`n`n" +
+"If no subcommands accept help or no subcommands exist, return []. Respond ONLY with the JSON array, no explanation."
+
+    $body = @{
+        model   = $Model
+        prompt  = $prompt
+        stream  = $false
+        options = @{ temperature = 0.0 }
+    } | ConvertTo-Json
+
+    try {
+        $response = Invoke-RestMethod -Uri $Uri -Method Post -Body$body -ContentType "application/json" -TimeoutSec 15
+        $reply =$response.response.Trim()
+        if ($reply -match '\[[\s\S]*\]') {
+            $jsonStr =$matches[0]
+            $items =$jsonStr | ConvertFrom-Json
+            return @($items)
+        }
+        return @()
+    } catch {
+        return @()
+    }
+}
+
+```

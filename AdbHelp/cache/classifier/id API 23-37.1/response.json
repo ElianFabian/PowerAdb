@@ -1,0 +1,83 @@
+{
+  "requestId": "3ba257a68b886068ba1b387d6af035d193550aa1c472a0493d87fb0f826f1540",
+  "classifications": [
+    {
+      "diffId": "b608b264f871df3a646dc4b372dea5e3bcccdac75dfa1a12e48d140c7f1b056d",
+      "label": "SAME-TYPO_FIX",
+      "needsReview": false,
+      "evidence": "The -Z wording changes from SELinux context to security context, with no documented option change.",
+      "evidenceLines": [
+        "--Z Show only SELinux context",
+        "+-Z\tShow only security context"
+      ]
+    },
+    {
+      "diffId": "3ef5b9139598ac444fcc0afcca02896e36145580947575a7a881e929dbe52686",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds optional USER operands so id can report identities for specified users.",
+      "evidenceLines": [
+        "-usage: id [-GZgnru]",
+        "+usage: id [-GZgnru] [USER...]"
+      ]
+    },
+    {
+      "diffId": "32a2657336cd93231bca2556c47d0b72cfc7dba39ffdb7e6796f6200b12a007c",
+      "label": null,
+      "needsReview": true,
+      "evidence": "The -G description changes from only the group IDs to all group IDs; the supplied text does not establish whether this is wording clarification or a change in which groups are reported.",
+      "evidenceLines": [
+        "--G\tShow only the group IDs",
+        "+-G\tShow all group IDs"
+      ]
+    },
+    {
+      "diffId": "b59ae50c3678dda7a22c6507f93487e5a97a9b07d204873661d2a8113f0056a0",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "A Toybox banner is added.",
+      "evidenceLines": [
+        "+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "bc47e439fe2db2388084829659486707fdfe8e1c8e0fd1725b867bf1860cf002",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox banner changes.",
+      "evidenceLines": [
+        "+Toybox 0.8.6-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "5f5437402b5dd1295fb653a100d19a7cab80ba45aee196a553fb9fbde3165c57",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox banner changes.",
+      "evidenceLines": [
+        "+Toybox 0.8.9-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "3625abb0cfbc49e5122a074443b074d537982dacd747e2db4b3413c70c0da36d",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox banner changes.",
+      "evidenceLines": [
+        "+Toybox 0.8.11-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "f8271108d98b3fab67e6a015900eaa0892e3c71901fbb6b3e0ce71f850356769",
+      "label": "SAME-REORDERING",
+      "needsReview": false,
+      "evidence": "The flags are reordered in the synopsis and the -Z entry moves to the end; options and behavior are otherwise unchanged.",
+      "evidenceLines": [
+        "-usage: id [-GZgnru] [USER...]",
+        "+usage: id [-GgnruZ] [USER...]",
+        "+-Z\tShow only security context"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

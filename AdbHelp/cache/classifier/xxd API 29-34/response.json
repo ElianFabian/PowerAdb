@@ -1,0 +1,18 @@
+{
+  "requestId": "2462b6ccaeb98b7e2d413a8e59c0738573e3f752ec97ff3d8b344772c7a0587e",
+  "classifications": [
+    {
+      "diffId": "be39760a8aeac5fac968e507576a55634e26a94d4473cfb082694144eccae4ac",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Adds -e little-endian output and revises -i and -p output descriptions, including the -c 0 no-wrap/group behavior.",
+      "evidenceLines": [
+        "+usage: xxd [-eipr] [-cglos N] [file]",
+        "+-e\tLittle-endian",
+        "+-i\tOutput include file (CSV hex bytes, plus C header/footer if not stdin)",
+        "+-p\tPlain hexdump (30 bytes/line, no grouping. With -c 0 no wrap/group)"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

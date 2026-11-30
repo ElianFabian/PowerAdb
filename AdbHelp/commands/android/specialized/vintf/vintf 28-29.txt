@@ -1,0 +1,3 @@
+vintf: dump VINTF metadata via libvintf.
+        -h, --help: Print help message.
+        -v, --verbose: Dump detailed and raw content, including kernel configurations

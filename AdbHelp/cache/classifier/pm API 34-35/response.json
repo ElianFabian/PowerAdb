@@ -1,0 +1,16 @@
+{
+  "requestId": "cd410553390518b38cb292cb88a807800db2dadf7b11c9484accfb32f6e0c048",
+  "classifications": [
+    {
+      "diffId": "9a00cffad4d83849aba3de6281dea4620be63fed0313857d2e2b4e817ad7dd1d",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Package manager adds dump-package and accepts optional rollback mode values while retaining the no-value rollback form.",
+      "evidenceLines": [
+        "+  dump-package PACKAGE",
+        "-       [--enable-rollback]",
+        "+       [--enable-rollback [0/1/2]]"
+      ]
+    }
+  ]
+}

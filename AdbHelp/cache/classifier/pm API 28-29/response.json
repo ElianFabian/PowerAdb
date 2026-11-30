@@ -1,0 +1,17 @@
+{
+  "requestId": "5b07255f7e4e22d130b740407238ec04b2544f5d363cf05df32eb31b1521c532",
+  "classifications": [
+    {
+      "diffId": "f420cec9f2c42cf45f369cb3c7faa70ebcc6592536d4777dd0587ebc056d094b",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Package listing and installation adds flags and capabilities while removing/replacing --force-sdk install guidance.",
+      "evidenceLines": [
+        "+      [--show-versioncode] [--apex-only] [--uid UID] [--user USER_ID] [FILTER]",
+        "+       [--enable-rollback]",
+        "-      --force-sdk: allow install even when existing app targets platform",
+        "+      --apex: install an .apex file, not an .apk"
+      ]
+    }
+  ]
+}

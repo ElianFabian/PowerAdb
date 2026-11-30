@@ -1,0 +1,26 @@
+{
+  "requestId": "17f6548106e5001d95c5c03013286d237e4b15fd130e1e29f7aeff49402baac7",
+  "classifications": [
+    {
+      "diffId": "18f21cbdf90c21f6b786ca74fd5bc36409e7c343e9c958fa086b056784a5a78d",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Advanced protection adds commands to set and inspect USB data protection state.",
+      "evidenceLines": [
+        "+  set-usb-data-protection-enabled [true|false]",
+        "+  is-usb-data-protection-enabled"
+      ]
+    },
+    {
+      "diffId": "cf7508732a6f6eecca0066811b1778914c8baf1f693a3133c4c898a398b4673d",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Advanced protection adds commands to provision, deprovision, or remove feature provisioning.",
+      "evidenceLines": [
+        "+  set-feature-provisioned [featureId]",
+        "+  set-feature-deprovisioned [featureId]",
+        "+  remove-feature-provisioning [featureId]"
+      ]
+    }
+  ]
+}

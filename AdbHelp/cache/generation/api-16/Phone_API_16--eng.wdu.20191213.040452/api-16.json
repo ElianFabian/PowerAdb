@@ -1,0 +1,4746 @@
+{
+  "schemaVersion": 2,
+  "apiLevel": "16",
+  "commands": {
+    "adb": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "d27b93e22f5a6ffc7429b1bf919e4e0343f37dcec8177893e213b10e0964f031",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T10:43:29.8159665Z",
+      "captures": [
+        {
+          "path": "captures/adb/2026-11-27T10-43-29.8159665Z/attempt-0.json",
+          "hash": "83547fcd3dd81923afcabc44a55a700adef4bcc4b56ea301a81883da335ef13d"
+        }
+      ],
+      "document": "shell/adb/adb.txt",
+      "documentHash": "7d9d3c7ae64c90d4fe250f250068f9122aec9beb81c406a141f672a127932d1a",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.5481934Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/adb/adb.c#1347"
+        }
+      ]
+    },
+    "add-property-tag": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "7bdcb75d8daca71f022d6df197374d1e990ac70b654f6f6b5c780b0e4700b47f",
+      "generatorHash": "91a57bb64dc5e65ec5bcdd80dbad82a0e464bbde4c8292c70d45165b8be17e7a",
+      "generatedAt": "2026-11-27T15:46:17.5581412Z",
+      "captures": [
+        {
+          "path": "captures/add-property-tag/2026-11-27T15-46-17.5581412Z/attempt-0.json",
+          "hash": "e5e7772e42d7841dadb844f03748774f41f7fc507cb19c61759f50d56fa57097"
+        }
+      ],
+      "document": "shell/add-property-tag/add-property-tag.txt",
+      "documentHash": "f3a56b6edae35b01ad10bdc70b499a38e7be26613a3d7248c696c348f1102f41",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": []
+    },
+    "am": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "76baf3c67776d2e46927bb55800f87bb86fb403642046ae174470dcd7977abfc",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:31.9918461Z",
+      "captures": [
+        {
+          "path": "captures/am/2026-11-24T12-33-31.9918461Z/attempt-0.json",
+          "hash": "0103a922d77d99d869af130e9aa1cca10009d755e4d1bcaedd735b8b9075d0e9"
+        }
+      ],
+      "document": "shell/am/am.txt",
+      "documentHash": "1bd1ddaf3e6beeb161c7ddcb530e3283f44e82685abe7b6c4a01f1c3c592a086",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.5838757Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/am/src/com/android/commands/am/Am.java#91"
+        },
+        {
+          "role": "ENTRY_POINT",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/am/am#6"
+        }
+      ]
+    },
+    "appops": {
+      "status": "NOT_FOUND",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "91872fc981afd19737b773b92492b43b45398972221fa76a37883289491bf1cf",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:33.1006768Z",
+      "captures": [
+        {
+          "path": "captures/appops/2026-11-24T12-33-33.1006768Z/attempt-0.json",
+          "hash": "b566cf2a4f4dd6d1d2cd4e284e7eabb3f1773521685cd4cca828853022e7825f"
+        }
+      ],
+      "document": "shell/appops/appops.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.6207912Z"
+      }
+    },
+    "atrace": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "--help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5594",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "9528c26ae9b12cd9e7294c23285f3317d4d9b34d7a5ea87a3316ea04c1ce2d61",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-26T13:51:14.5602008Z",
+      "captures": [
+        {
+          "path": "captures/atrace/2026-11-26T13-51-14.5602008Z/attempt-0.json",
+          "hash": "273a66684472810172d26d05ad636b1a0c5c33e2c86ffda0dd4c1760610fb8e0"
+        }
+      ],
+      "document": "shell/atrace/atrace.txt",
+      "documentHash": "8b8d1881ddb710531bd04279d5cd3e304d25f921e0efd00eb073454871485ee1",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.6300885Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/extras/+/refs/tags/android-4.1.2_r1/atrace/atrace.c#406"
+        },
+        {
+          "role": "ENTRY_POINT",
+          "url": "https://android.googlesource.com/platform/system/extras/+/refs/tags/android-4.1.2_r1/atrace/Android.mk#11"
+        }
+      ]
+    },
+    "bmgr": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "7c62fa910639b682b6c961005c3899630a25c862b2fa4e00d2f24c7969250a20",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T10:33:35.0519525Z",
+      "captures": [
+        {
+          "path": "captures/bmgr/2026-11-27T10-33-35.0519525Z/attempt-0.json",
+          "hash": "b502be106a7bbe63b828051d4d42eed94c1fbb1ccbe773342bfbab06bcb9f444"
+        }
+      ],
+      "document": "shell/bmgr/bmgr.txt",
+      "documentHash": "579c166809ccaa0d3b18fbc498c929059deeea6b5b6454d93ffce0f40c9d640b",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.6467005Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/bmgr/src/com/android/commands/bmgr/Bmgr.java#40"
+        }
+      ]
+    },
+    "cat": {
+      "status": "VALID_WITH_DIAGNOSTICS",
+      "hasHelp": true,
+      "helpSwitch": "--help",
+      "switchAccepted": false,
+      "selectedAttempt": 1,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "23550067ecbd29182faa7ba6dea307b11dc6ae05dfef701961a8fd884cd804ea",
+      "generatorHash": "ce87a5fd4fe714cb0f75b10fe5ee8f5fc546af98ec63bb11831ce85226d6c779",
+      "generatedAt": "2026-11-23T19:41:23.2094325Z",
+      "captures": [
+        {
+          "path": "captures/cat/2026-11-23T19-41-23.2094325Z/attempt-0.json",
+          "hash": "23975d49f523c5504ba0963ec3639846120706267339b263e67a1e5e4faf97e2"
+        },
+        {
+          "path": "captures/cat/2026-11-23T19-41-23.2094325Z/attempt-1.json",
+          "hash": "38da9a1471ad66d60031ea0eefb3e6871f81a3f8da90d83f3aa9f7b35735d785"
+        }
+      ],
+      "document": "shell/cat/cat.txt",
+      "documentHash": "448f225e35f6fdb96a7137f0e37a20da72ceedf6ed98ebbb3d81ad8c5f7397e4",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": []
+    },
+    "check_prereq": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "74af978eb6d016d30f560cd537dc55bc05c63b92031468fd0914938c5f2fb9e9",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T14:41:43.7412734Z",
+      "captures": [
+        {
+          "path": "captures/check_prereq/2026-11-27T14-41-43.7412734Z/attempt-0.json",
+          "hash": "15365fdcd55e4f1db1eb449efd30b8386b268f4a68112acb167a4c681d9aa10c"
+        }
+      ],
+      "document": "shell/check_prereq/check_prereq.txt",
+      "documentHash": "f5675f005d04b418b1790bf6cb1814537974860a6a6c3ff6ba9b40fbcf63887c",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.6766674Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/build/+/refs/tags/android-4.1.2_r1/tools/check_prereq/check_prereq.c#26"
+        }
+      ]
+    },
+    "cmp": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "23550067ecbd29182faa7ba6dea307b11dc6ae05dfef701961a8fd884cd804ea",
+      "generatorHash": "ce87a5fd4fe714cb0f75b10fe5ee8f5fc546af98ec63bb11831ce85226d6c779",
+      "generatedAt": "2026-11-23T19:41:30.1578669Z",
+      "captures": [
+        {
+          "path": "captures/cmp/2026-11-23T19-41-30.1578669Z/attempt-0.json",
+          "hash": "f270f7b406897b2563be7900438ad8127bc4297a18af8f03d94a428f330bc124"
+        }
+      ],
+      "document": "shell/cmp/cmp.txt",
+      "documentHash": "ab098098f4fdc0e9ffbf480c0d221ca306dddee6c2ba68ec726a9f698de61547",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": []
+    },
+    "codec": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "-h",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "d51eed58199b60840271288d69bdb3ebe2c03a64cacfd4210c0f937731fa7ed4",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T14:41:43.8937661Z",
+      "captures": [
+        {
+          "path": "captures/codec/2026-11-27T14-41-43.8937661Z/attempt-0.json",
+          "hash": "0e5bca25dec18c6c0b2cb2b492811395669b271f5fc7fdbe9bae748acdf0f44f"
+        }
+      ],
+      "document": "shell/codec/codec.txt",
+      "documentHash": "38cc8a8d1ad28b9ce0ab09e345697e72ba2da8b0cf883fdbcbe98dbb85e62c2e",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T14:05:23.5707732Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/frameworks/av/+/refs/tags/android-4.1.2_r1/cmds/stagefright/codec.cpp#309"
+        }
+      ]
+    },
+    "content": {
+      "status": "VALID_WITH_DIAGNOSTICS",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "1505f9a37ee0d3ab039c66c9496e651e763bbb7ac6fa8cd2d46c63863445eadd",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:30.598037Z",
+      "captures": [
+        {
+          "path": "captures/content/2026-11-24T12-33-30.598037Z/attempt-0.json",
+          "hash": "ef0d4a832273f6955f274e3cd51ec3341232f88891c919b4aaa59711dafdb352"
+        }
+      ],
+      "document": "shell/content/content.txt",
+      "documentHash": "131f47185e472d0acd5b670fab724a8daea6a7e644d92bd280b44fb67b74836d",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.7213602Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/content/src/com/android/commands/content/Content.java#440"
+        }
+      ]
+    },
+    "cpustats": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "-h",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "df038fa16e86cc7ada73cd0b9d68586a061f2a614b8ecf1e8f31898d97832d4e",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T14:41:44.0156408Z",
+      "captures": [
+        {
+          "path": "captures/cpustats/2026-11-27T14-41-44.0156408Z/attempt-0.json",
+          "hash": "c1410ef603a80d742ba55c130466fff0a067ba8c7c26eded7749b8cc2a92e821"
+        }
+      ],
+      "document": "shell/cpustats/cpustats.txt",
+      "documentHash": "f401bbb75032815be8c24574c8a2719a9dbb6fa486ce5bb6a9b9342fa600b24e",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:49:25.0173488Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/extras/+/refs/tags/android-4.1.2_r1/cpustats/cpustats.c#69"
+        }
+      ]
+    },
+    "dalvikvm": {
+      "status": "VALID_WITH_DIAGNOSTICS",
+      "hasHelp": true,
+      "helpSwitch": "--help",
+      "switchAccepted": false,
+      "selectedAttempt": 1,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "e4e8f4c8a67c59c7646f4067e9245c5368e1eee6a7239e4297b97d5fd4bb60f5",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T11:08:21.3469793Z",
+      "captures": [
+        {
+          "path": "captures/dalvikvm/2026-11-27T11-08-21.3469793Z/attempt-0.json",
+          "hash": "96f49f9838476a3ee276b10204a815ea1e9e409162e86f9a0864474e478e8351"
+        },
+        {
+          "path": "captures/dalvikvm/2026-11-27T11-08-21.3469793Z/attempt-1.json",
+          "hash": "20fb6615b1a78899a87c91a2239c71f21fc0e79d3169c5c691e3071e768f0f10"
+        }
+      ],
+      "document": "shell/dalvikvm/dalvikvm.txt",
+      "documentHash": "dd9430af8a4efacdec1326de873646212365bcc7ad0c85d04d875a635dffa44c",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T14:04:29.8290157Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/dalvik/+/refs/tags/android-4.1.2_r1/dalvikvm/Main.cpp#141"
+        }
+      ]
+    },
+    "date": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "4f7435d8a56a5075d5da96a288c47f89a909acbd349c164b5a0e4ca3f990adf0",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-23T19:41:23.4980257Z",
+      "captures": [
+        {
+          "path": "captures/date/2026-11-23T19-41-23.4980257Z/attempt-0.json",
+          "hash": "b8d1c2216eefaef9154aedf3f45b1ce9458c4b60dfc812c2705513b647fe32d6"
+        },
+        {
+          "path": "captures/date/2026-11-23T19-41-23.4980257Z/attempt-1.json",
+          "hash": "6d0ffd73b82759496600b52803cab14505258d9dbe38d091eece1866951fac80"
+        }
+      ],
+      "document": "shell/date/date.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T14:33:13.1299229Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/toolbox/date.c#43"
+        }
+      ]
+    },
+    "dd": {
+      "status": "VALID_WITH_DIAGNOSTICS",
+      "hasHelp": true,
+      "helpSwitch": "--help",
+      "switchAccepted": false,
+      "selectedAttempt": 1,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "23550067ecbd29182faa7ba6dea307b11dc6ae05dfef701961a8fd884cd804ea",
+      "generatorHash": "ce87a5fd4fe714cb0f75b10fe5ee8f5fc546af98ec63bb11831ce85226d6c779",
+      "generatedAt": "2026-11-23T19:41:23.2690279Z",
+      "captures": [
+        {
+          "path": "captures/dd/2026-11-23T19-41-23.2690279Z/attempt-0.json",
+          "hash": "651c5507f7a95162080bc956bc10b370800af3aace122f9eb4898a08a41d44e7"
+        },
+        {
+          "path": "captures/dd/2026-11-23T19-41-23.2690279Z/attempt-1.json",
+          "hash": "4307bd929e0ce096d246f886e157ae50e15d4a9b963f3745d1070e163806e6ca"
+        }
+      ],
+      "document": "shell/dd/dd.txt",
+      "documentHash": "d11370da53e95c441803721233f972e371662629cf6670a463ba8170a4e90c34",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": []
+    },
+    "debuggerd": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "-b",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "7baf83c2d93c3fff8e7c8c00ab0334c82c28c0334b345813bd5bc240dc71dd7a",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T14:41:44.1285847Z",
+      "captures": [
+        {
+          "path": "captures/debuggerd/2026-11-27T14-41-44.1285847Z/attempt-0.json",
+          "hash": "b6354bd9c6008b4daca95bfe890b39eb0ef8e56027b970cbd707b06a054eee5d"
+        }
+      ],
+      "document": "shell/debuggerd/debuggerd.txt",
+      "documentHash": "34a68446578bbe9cd1dfb484fa5f199b5e3f7bde7842ec1637c620445c3018ed",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T14:05:23.5882612Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/debuggerd/debuggerd.c#498"
+        }
+      ]
+    },
+    "device_config": {
+      "status": "NOT_FOUND",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "79e1018517755b722d05512b8af90603466c727f7b0521998abb8c18e0296c96",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:33.727624Z",
+      "captures": [
+        {
+          "path": "captures/device_config/2026-11-24T12-33-33.727624Z/attempt-0.json",
+          "hash": "226da0f6d0693cb0270a612e8a3bb21eaf0c650c693c9e07c172630a80e16760"
+        }
+      ],
+      "document": "shell/device_config/device_config.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.8099628Z"
+      }
+    },
+    "dexdump": {
+      "status": "VALID_WITH_DIAGNOSTICS",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5594",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "e13b2e24017ebc55b5ed06b631fe5b5da54d5faaf6b70a4e54de399f8ac66f4d",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-26T13:51:14.7524107Z",
+      "captures": [
+        {
+          "path": "captures/dexdump/2026-11-26T13-51-14.7524107Z/attempt-0.json",
+          "hash": "a27d70b20a1e72c602c6d5b5c2823dec52b0f68df4b60f430b912ee2331bcfef"
+        }
+      ],
+      "document": "shell/dexdump/dexdump.txt",
+      "documentHash": "3458efe060b7967c1ae26e6190d1c841bc744fb37579f5b714f8ac88e1147631",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.8372915Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/dalvik/+/refs/tags/android-4.1.2_r1/dexdump/DexDump.cpp#1831"
+        }
+      ]
+    },
+    "dexopt": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "4cade83e90a71ba37783bc544cb92d8f348c6b29959c7d7b67bbed5a5a414e55",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T10:43:30.4380368Z",
+      "captures": [
+        {
+          "path": "captures/dexopt/2026-11-27T10-43-30.4380368Z/attempt-0.json",
+          "hash": "b5cebdbded7175e4352d969c424f22947613342bf66b4b3c5fd8aeac265ec25c"
+        }
+      ],
+      "document": "shell/dexopt/dexopt.txt",
+      "documentHash": "0dc049b91325bd7a6fe3b121f1755e75ee1e5073b8aedb49ae54824b524a7747",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.8536410Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/dalvik/+/refs/tags/android-4.1.2_r1/dexopt/OptMain.cpp#557"
+        }
+      ]
+    },
+    "df": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "16c78810798c9b61439d325d6f0165ace7dc93dcde12c3f174e3180ba04f6a6d",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-23T19:41:22.9595959Z",
+      "captures": [
+        {
+          "path": "captures/df/2026-11-23T19-41-22.9595959Z/attempt-0.json",
+          "hash": "25f3579d8b7011447d8f725706a622e62c9b6898084ae56ab78345f1ef6d9032"
+        },
+        {
+          "path": "captures/df/2026-11-23T19-41-22.9595959Z/attempt-1.json",
+          "hash": "26746ec7a47dce598f5816ad179e19c6ef139c1fac9e167f8f316a9e65a19e2f"
+        }
+      ],
+      "document": "shell/df/df.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "FUNCTIONING_COMMAND_HELP_EXHAUSTED",
+        "functioningEvidence": "FILESYSTEM_TABLE",
+        "functioningAttempt": 0,
+        "checkedSwitches": [
+          "--help"
+        ],
+        "probeOutcomes": [
+          {
+            "helpSwitch": "--help",
+            "attempt": 1,
+            "evidence": "ARGUMENT_REJECTED"
+          }
+        ],
+        "sampleMayBePartial": false
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T14:33:13.3121668Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/toolbox/df.c#43"
+        }
+      ]
+    },
+    "dmesg": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 1,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5570",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "fa3e85ccdf3ca58f44b4def794e28b38d345223b904462ac8ea4e305cb9b9204",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T14:50:53.6323335Z",
+      "captures": [
+        {
+          "path": "captures/dmesg/2026-11-28T14-50-53.6323335Z/attempt-0.json",
+          "hash": "4451af12f6c614dbc6a81926e7790e2eb1b3657df7f9ad2edeab9c5b3dd36eb9"
+        },
+        {
+          "path": "captures/dmesg/2026-11-28T14-50-53.6323335Z/attempt-1.json",
+          "hash": "7be8ff743fd9cc8b44645c10ad90f2cf738a7c7fdb0085aa85f6022c083962ee"
+        }
+      ],
+      "document": "shell/dmesg/dmesg.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/toolbox/dmesg.c#11"
+        }
+      ]
+    },
+    "dpm": {
+      "status": "NOT_FOUND",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "b6490d0ca046fa1da2466aaeabd124c8bd8998073c05757189595c0a6ca8efeb",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:33.2386778Z",
+      "captures": [
+        {
+          "path": "captures/dpm/2026-11-24T12-33-33.2386778Z/attempt-0.json",
+          "hash": "6e2ecc7ffd0a773153d67bb196726f409604337fb6b8eda3092651acde20c60f"
+        }
+      ],
+      "document": "shell/dpm/dpm.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.8716628Z"
+      }
+    },
+    "dumpsys": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "6bd48976e3eb8b84442bb833c5704e24a61ecf68f76e616be141c7367c6c12d3",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:31.2737716Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys/2026-11-24T12-33-31.2737716Z/attempt-0.json",
+          "hash": "8ea6f80f45cc34213bdf0e9d09717d1748f06b45d495da1a68ea75fb43c83e2a"
+        },
+        {
+          "path": "captures/dumpsys/2026-11-24T12-33-31.2737716Z/attempt-1.json",
+          "hash": "fa47fc837bb395d75ae966eb671326e311614070d3eb335e9a2036d37296b59f"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "LEGACY_SERVICE_LIST",
+        "checkedSwitches": [
+          "--help"
+        ],
+        "functioningAttempt": 0
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.9287794Z"
+      },
+      "implementationSources": [
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "dumpsys account": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5588",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "45eba36d72053ce7895b0661c31c254930c2dabec5fd3da919a0cc24bd04c448",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T15:13:34.0435558Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys account/2026-11-28T15-13-34.0435558Z/attempt-0.json",
+          "hash": "a907c4401e30ae9f812e758ce96ecd9fde298ce52351d6d6ca5c5d5fe5bef0a5"
+        },
+        {
+          "path": "captures/dumpsys account/2026-11-28T15-13-34.0435558Z/attempt-1.json",
+          "hash": "6f593e48348f5d62075e785ea637b90961d5f2f28e8837cc70871c26e80d1f56"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys account.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_SERVICE_STATE",
+        "checkedSwitches": [
+          "-h",
+          "--help"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/core/java/android/accounts/AccountManagerService.java#2017"
+        },
+        {
+          "role": "ENTRY_POINT",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/SystemServer.java#196"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "dumpsys backup": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5570",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "ed59e36157c9de5dbb2e646dd7bf0380f8afd35361a45ed8bff2acece6550c05",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T15:44:41.6529158Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys backup/2026-11-28T15-44-41.6529158Z/attempt-0.json",
+          "hash": "bd35b6449012eb2b9dc5eb00e70dbe300f2ad0c3cce937c73a181797f8f2e6d5"
+        },
+        {
+          "path": "captures/dumpsys backup/2026-11-28T15-44-41.6529158Z/attempt-1.json",
+          "hash": "ddefd7b4598ec080cf629d0b39137b5dc7c61c99e5d2ad446157bccfc69044f3"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys backup.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_SERVICE_STATE",
+        "checkedSwitches": [
+          "-h",
+          "--help"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/BackupManagerService.java#5760"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/SystemServer.java#599"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "dumpsys battery": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5590",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "377b2ad53c443c9be68cde665f8a19ab876cd754d4e43bcd90931aa0eff62f19",
+      "generatorHash": "22ded596472f7bf7d3227dc27e7b583e5b6ec3d510c9f0f346ae8962c06cd12f",
+      "generatedAt": "2026-11-28T16:26:13.2842471Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys battery/2026-11-28T16-26-13.2842471Z/attempt-0.json",
+          "hash": "ac9b9dac123b4e7cf46f9dbf0c8fe7347bed509126278b43b1a85f849a99bbf4"
+        },
+        {
+          "path": "captures/dumpsys battery/2026-11-28T16-26-13.2842471Z/attempt-1.json",
+          "hash": "f81a0f3f502cac927bf25596ae493fb32a4dc58bfebd7ea7adce9d3b29a134a5"
+        },
+        {
+          "path": "captures/dumpsys battery/2026-11-28T16-26-13.2842471Z/attempt-2.json",
+          "hash": "d4af5b2c4fc2bef495f8b8f475df1c545d33e6bdb09725d893f65343aa64ad69"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys battery.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_SERVICE_STATE",
+        "checkedSwitches": [
+          "-h",
+          "--help"
+        ],
+        "bareStateVerified": true
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/BatteryService.java#491"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/SystemServer.java#213"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "dumpsys devicestoragemonitor": {
+      "status": "REGISTERED_NO_OUTPUT",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5590",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "9ce00305a6b2ffe9e31c8c0c08669cc610ae21bf5214209f3988872e8ae3a72d",
+      "generatorHash": "22ded596472f7bf7d3227dc27e7b583e5b6ec3d510c9f0f346ae8962c06cd12f",
+      "generatedAt": "2026-11-28T16:26:13.6154142Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys devicestoragemonitor/2026-11-28T16-26-13.6154142Z/attempt-0.json",
+          "hash": "bc2309f0365f3e740b9af8de9922681426019ba0431464950ea40ce453c67d1e"
+        },
+        {
+          "path": "captures/dumpsys devicestoragemonitor/2026-11-28T16-26-13.6154142Z/attempt-1.json",
+          "hash": "fb9f368c7a9976d990e04b4edae47c8636da0102a8b9cf1b6bd2d29368bedff1"
+        },
+        {
+          "path": "captures/dumpsys devicestoragemonitor/2026-11-28T16-26-13.6154142Z/attempt-2.json",
+          "hash": "4fa4d950de61216bd7cd9b965495a8e24189030878c9f2b8dbd4a68bf693ade8"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys devicestoragemonitor.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": {
+        "policy": "REGISTERED_NO_OUTPUT",
+        "parentCommand": "shell dumpsys",
+        "name": "devicestoragemonitor",
+        "capturePath": "captures/dumpsys/archive/attempt-2.json",
+        "captureHash": "8b00af9ea0aabb90538b3fe252dbaf8f025f2c469b18beeae3af97c6a20613e7",
+        "sourceArguments": [
+          "shell",
+          "service",
+          "list"
+        ],
+        "sourceHash": "676351aec90baa7cb4206edb63e5ad7ab3de42c8194ce674c29d7abea41bb5dc",
+        "line": 20,
+        "evidence": "18\tdevicestoragemonitor: []",
+        "checkedInvocations": [
+          [
+            "shell",
+            "dumpsys",
+            "devicestoragemonitor",
+            "-h"
+          ],
+          [
+            "shell",
+            "dumpsys",
+            "devicestoragemonitor",
+            "--help"
+          ],
+          [
+            "shell",
+            "dumpsys",
+            "devicestoragemonitor"
+          ]
+        ]
+      },
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "dumpsys media.player": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5588",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "9223eb2d88b0ba6ccf635de51103cea5db66c77dbf0fe7d81968da2641b1fcc8",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T15:13:34.1450741Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys media.player/2026-11-28T15-13-34.1450741Z/attempt-0.json",
+          "hash": "3cd284eb4b0a4ae998a3799714a248e2efc277e32e46b0569e87934e97be834c"
+        },
+        {
+          "path": "captures/dumpsys media.player/2026-11-28T15-13-34.1450741Z/attempt-1.json",
+          "hash": "26552b91989248ed57a09db1e324559a55961c3d11bef81e57f8128813e2e8e4"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys media.player.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_SERVICE_STATE",
+        "checkedSwitches": [
+          "-h",
+          "--help"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/av/+/refs/tags/android-4.1.2_r1/media/libmediaplayerservice/MediaPlayerService.cpp#366"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "dumpsys mount": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5588",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "08d73a132417659279ad6b8db0b7167ab7ac5610b05f629f9fa701d38f0fd44c",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T15:13:34.2405935Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys mount/2026-11-28T15-13-34.2405935Z/attempt-0.json",
+          "hash": "844f08d6035401ac6a258e03ad0352541cc1ff259aba50077cb08068596307e9"
+        },
+        {
+          "path": "captures/dumpsys mount/2026-11-28T15-13-34.2405935Z/attempt-1.json",
+          "hash": "ac49b0d38812b5bacc7c9c6952b14c68f859eaed60a86ecc633a7ae6df14fac9"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys mount.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_SERVICE_STATE",
+        "checkedSwitches": [
+          "-h",
+          "--help"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/MountService.java#2427"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/SystemServer.java#334"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "dumpsys network_management": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5588",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "8f4b5fdec62802e321d2a8f2f203a907f7785804b7a150265c882ee552ff4e4d",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T15:13:34.3440048Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys network_management/2026-11-28T15-13-34.3440048Z/attempt-0.json",
+          "hash": "3853463da3189890bb70249d929b48b9007ca72bd4f918b114a484557d1e914e"
+        },
+        {
+          "path": "captures/dumpsys network_management/2026-11-28T15-13-34.3440048Z/attempt-1.json",
+          "hash": "08bb05206317648da6cff9bcd1edad6d6dc440dcdc5a6ae59cb1a5f5796b1ded"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys network_management.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_SERVICE_STATE",
+        "checkedSwitches": [
+          "-h",
+          "--help"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/NetworkManagementService.java#1318"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/SystemServer.java#375"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "dumpsys statusbar": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5588",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "4bbc12c6fd1e952a11751c5e54734cb29c74308b0d5b70338c2fe6c09caff76d",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T15:13:34.4806945Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys statusbar/2026-11-28T15-13-34.4806945Z/attempt-0.json",
+          "hash": "2488a4ac37c6e95e68293dec27ee606d5006c65022a2fca28171ddffe1e0393e"
+        },
+        {
+          "path": "captures/dumpsys statusbar/2026-11-28T15-13-34.4806945Z/attempt-1.json",
+          "hash": "d572fcc50572ffc9c9e5060ad4a836ea0d2b2ad6441eedf422cf640c81f602e5"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys statusbar.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_SERVICE_STATE",
+        "checkedSwitches": [
+          "-h",
+          "--help"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/StatusBarManagerService.java#561"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/SystemServer.java#359"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "dumpsys telephony.registry": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5588",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "24010f1969c5524d19e39eed4b57b8fe1a15ba16647ba37fe43507c7a2ed8b4c",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T15:13:34.6340284Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys telephony.registry/2026-11-28T15-13-34.6340284Z/attempt-0.json",
+          "hash": "e4bdea8d113598d6115cfe3c5ecf3a747e7a7bbb0646af52c6b26cd9a93765ad"
+        },
+        {
+          "path": "captures/dumpsys telephony.registry/2026-11-28T15-13-34.6340284Z/attempt-1.json",
+          "hash": "421a9530f6ef9546a6d5714ced4533fe22874da0880e68aa8e2d7d0e25db1b9c"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys telephony.registry.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_SERVICE_STATE",
+        "checkedSwitches": [
+          "-h",
+          "--help"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/TelephonyRegistry.java#539"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/SystemServer.java#159"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "dumpsys uimode": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5588",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "3af0d7597f59ac2e6da651f96443c8ceda47f8c52afba569c11c318eb393132e",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T15:13:34.7806444Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys uimode/2026-11-28T15-13-34.7806444Z/attempt-0.json",
+          "hash": "c61f770a4151b8f97916da5c7ababa05ce7873998266e0325fad44266b2c22fb"
+        },
+        {
+          "path": "captures/dumpsys uimode/2026-11-28T15-13-34.7806444Z/attempt-1.json",
+          "hash": "f6dc39e9620f12ba40cba58e952b9c7e72681165a5c8cd410cf6764d5def5aa5"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys uimode.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_SERVICE_STATE",
+        "checkedSwitches": [
+          "-h",
+          "--help"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/UiModeManagerService.java#840"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "dumpsys updatelock": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5588",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "881711b3b09dbcf62b6293f46a1157c5d46bbaa9af6f228f33f062a76f4d0915",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T15:13:34.8965752Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys updatelock/2026-11-28T15-13-34.8965752Z/attempt-0.json",
+          "hash": "287240216efbae21c76d43aef4329ccaca2ce722f127d22213a6aee603f2b07f"
+        },
+        {
+          "path": "captures/dumpsys updatelock/2026-11-28T15-13-34.8965752Z/attempt-1.json",
+          "hash": "0a6c98b2af8ab13a768eaa31a60a124c1031155d9484ecc5c33c37e1536250e9"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys updatelock.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_SERVICE_STATE",
+        "checkedSwitches": [
+          "-h",
+          "--help"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/UpdateLockService.java#114"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/SystemServer.java#455"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "dumpsys usb": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5590",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "d3900d4eeaf92682a022d86808b3bb8aaf235612df2ef102e9082d10012191f8",
+      "generatorHash": "22ded596472f7bf7d3227dc27e7b583e5b6ec3d510c9f0f346ae8962c06cd12f",
+      "generatedAt": "2026-11-28T16:26:13.7993048Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys usb/2026-11-28T16-26-13.7993048Z/attempt-0.json",
+          "hash": "3032e71e62b50c7cadaaec372d8668be1a46eec78fd426c7e384e3ae8e76cd0b"
+        },
+        {
+          "path": "captures/dumpsys usb/2026-11-28T16-26-13.7993048Z/attempt-1.json",
+          "hash": "626b2ef07df962df4ce4d2fb4b118ff775b2d5f5c915627ab06906534f8503b7"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys usb.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_SERVICE_STATE",
+        "checkedSwitches": [
+          "-h",
+          "--help"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/usb/UsbService.java#168"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/SystemServer.java#575"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "dumpsys wifi": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5588",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "5774697389b0674740f4c17711b99a148dc76f5f1c22c4441ade2fb20a3da5c5",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T15:13:35.0076131Z",
+      "captures": [
+        {
+          "path": "captures/dumpsys wifi/2026-11-28T15-13-35.0076131Z/attempt-0.json",
+          "hash": "63b70e4be774ddc5cfe26933f58d8e8e76f19d9878bc502d6fe9f8589f42d7ce"
+        },
+        {
+          "path": "captures/dumpsys wifi/2026-11-28T15-13-35.0076131Z/attempt-1.json",
+          "hash": "f6985b539c19f9b0c18b23b01644f0dec796845727fcf9b3aa56a2aa17e8e647"
+        }
+      ],
+      "document": "shell/dumpsys/dumpsys wifi.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_SERVICE_STATE",
+        "checkedSwitches": [
+          "-h",
+          "--help"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/WifiService.java#1169"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/services/java/com/android/server/SystemServer.java#417"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/native/+/refs/tags/android-4.1.2_r1/cmds/dumpsys/dumpsys.cpp"
+        }
+      ]
+    },
+    "getevent": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "-h",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "81147fbfdac5855d5d28c1d332c33626859b95eae8d4d6fa8be9822c535f7cc6",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:29.746483Z",
+      "captures": [
+        {
+          "path": "captures/getevent/2026-11-24T12-33-29.746483Z/attempt-0.json",
+          "hash": "7cdc622f63318a9d9fa1d6b7dcc88f71627eb78a9571ed80e43ce6cdd0474d1c"
+        }
+      ],
+      "document": "shell/getevent/getevent.txt",
+      "documentHash": "3098b490f430f9396eb662940a21ea77ec8891173affc7bcb26faebebc983669",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "Bare invocation streams input events. Use the explicit usage probe.",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.9457630Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/toolbox/getevent.c#490"
+        }
+      ]
+    },
+    "getprop": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "7015b2a40081d54584e855944518c56c1d221b3088bd7636ed0266a42334fa75",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:31.6369637Z",
+      "captures": [
+        {
+          "path": "captures/getprop/2026-11-24T12-33-31.6369637Z/attempt-0.json",
+          "hash": "796a7ddf3bd3ff68580f3b60b623c8906229d8abfe655c434ae7b4f05e3edbca"
+        },
+        {
+          "path": "captures/getprop/2026-11-24T12-33-31.6369637Z/attempt-1.json",
+          "hash": "6d68f3e322dcd069e6f7bbd22e94eeebf23f3fcca48eef189fcc8384b6c68b82"
+        },
+        {
+          "path": "captures/getprop/2026-11-24T12-33-31.6369637Z/attempt-2.json",
+          "hash": "190221b9f3068044991d6a5de4cdbe9da11baec8b78d8800fda5a7d7923d8a61"
+        }
+      ],
+      "document": "shell/getprop/getprop.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "GETPROP_SWITCHES_EXHAUSTED",
+        "functioningEvidence": "PROPERTIES",
+        "functioningAttempt": 0,
+        "checkedSwitches": [
+          "--help",
+          "-h"
+        ],
+        "probeOutcomes": [
+          {
+            "helpSwitch": "--help",
+            "attempt": 1,
+            "evidence": "EMPTY"
+          },
+          {
+            "helpSwitch": "-h",
+            "attempt": 2,
+            "evidence": "EMPTY"
+          }
+        ],
+        "sampleMayBePartial": true
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:00.9987374Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/toolbox/getprop.c#36"
+        }
+      ]
+    },
+    "gzip": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5570",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "eadcd022e9a6aacd3694864d345886eded35f72f1fb8c4a729a6dca876167fef",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T14:50:51.6435782Z",
+      "captures": [
+        {
+          "path": "captures/gzip/2026-11-28T14-50-51.6435782Z/attempt-0.json",
+          "hash": "ac06eea48edb9b8f5947a84de71f861a718149a682bb0fa05fbf077662d9f4b2"
+        },
+        {
+          "path": "captures/gzip/2026-11-28T14-50-51.6435782Z/attempt-1.json",
+          "hash": "163255fed97970558495f80eac5e899ec2918b14eaa953443ece4ff878b4d92e"
+        },
+        {
+          "path": "captures/gzip/2026-11-28T14-50-51.6435782Z/attempt-2.json",
+          "hash": "ac99bdef0a502ebb4d821bce3cb32ab1eb4a3d9960ddb7ce99fea9a05fa0dea0"
+        }
+      ],
+      "document": "shell/gzip/gzip.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_RUNTIME_CONTROL",
+        "checkedSwitches": [
+          "--help"
+        ],
+        "functioningAttempt": 2
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/zlib/+/refs/tags/android-4.1.2_r1/test/minigzip.c#540"
+        }
+      ]
+    },
+    "id": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "a6e1e25127d04e4343fcefd4f1308c0a58aa43f0b6d5a0706b546e4be706828b",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-23T19:41:23.0184219Z",
+      "captures": [
+        {
+          "path": "captures/id/2026-11-23T19-41-23.0184219Z/attempt-0.json",
+          "hash": "b5f15343a7b8d61b728e2c3294412974e5fa206eccec1696fea006e94867f3f4"
+        },
+        {
+          "path": "captures/id/2026-11-23T19-41-23.0184219Z/attempt-1.json",
+          "hash": "7743206cbcc8d13e29cf0f6ec467b434b0d33ef54c207e21a79e495dd4dce8e8"
+        }
+      ],
+      "document": "shell/id/id.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T14:33:13.6054204Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/toolbox/id.c#33"
+        }
+      ]
+    },
+    "ifconfig": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "f9cc23461dc47ee06ca1a3481aec7ede891fe5a055fcb86d13695ba9620625ce",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-23T19:39:56.701121Z",
+      "captures": [
+        {
+          "path": "captures/ifconfig/2026-11-23T19-39-56.701121Z/attempt-0.json",
+          "hash": "3f2fa8bf2a65f4144c554ad5b098951132d6a8d414104d4ba146701cc5db0e6c"
+        },
+        {
+          "path": "captures/ifconfig/2026-11-23T19-39-56.701121Z/attempt-1.json",
+          "hash": "408921da5a02cbbdcd7394794930dc19d0cb4869b613e249c0e35dda0c2981ec"
+        },
+        {
+          "path": "captures/ifconfig/2026-11-23T19-39-56.701121Z/attempt-2.json",
+          "hash": "32f380beb11a73a2cb1857d352f46c3bcee026e65196cf8e458c4c5d6c913999"
+        }
+      ],
+      "document": "shell/ifconfig/ifconfig.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_RUNTIME_CONTROL",
+        "checkedSwitches": [
+          "--help"
+        ],
+        "functioningAttempt": 2
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T14:33:13.7387170Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/toolbox/ifconfig.c#60"
+        }
+      ]
+    },
+    "ime": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "ce3dd4150fe42447475770d302c45b4a4846180232665b7dc1d04ce2b5d9b34e",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:32.9628695Z",
+      "captures": [
+        {
+          "path": "captures/ime/2026-11-24T12-33-32.9628695Z/attempt-0.json",
+          "hash": "18c8f5ec5179f99e1bda8c97cc85106ed2348b24a23b5c515c3db8c862be3b81"
+        }
+      ],
+      "document": "shell/ime/ime.txt",
+      "documentHash": "3adff96329548b2d58e53a250150de883927f6fb095a831208d37d4ea52e1813",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.0126237Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/ime/src/com/android/commands/ime/Ime.java#39"
+        }
+      ]
+    },
+    "input": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "d939db798a509208ac4d32a549fac4e42d779abac5b3815c7fd422515f2bdbf2",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:30.1713313Z",
+      "captures": [
+        {
+          "path": "captures/input/2026-11-24T12-33-30.1713313Z/attempt-0.json",
+          "hash": "97839e9f261f21de6799a705b0cb4413055fed69fe033dad3e4f5a0285919717"
+        }
+      ],
+      "document": "shell/input/input.txt",
+      "documentHash": "f816837d1ab017bf05f160714c00c96ce83247fb223438d193ebf1c2e48064b1",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.0293704Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/input/src/com/android/commands/input/Input.java#40"
+        }
+      ]
+    },
+    "ip": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "23550067ecbd29182faa7ba6dea307b11dc6ae05dfef701961a8fd884cd804ea",
+      "generatorHash": "ce87a5fd4fe714cb0f75b10fe5ee8f5fc546af98ec63bb11831ce85226d6c779",
+      "generatedAt": "2026-11-23T19:41:23.0583797Z",
+      "captures": [
+        {
+          "path": "captures/ip/2026-11-23T19-41-23.0583797Z/attempt-0.json",
+          "hash": "61adb76353eefc17f05cc7765d3c693c33c7add6690bb9e7da113937f9df4aa4"
+        }
+      ],
+      "document": "shell/ip/ip.txt",
+      "documentHash": "d6445e77999d6a097df45752070d39b9224589b265ad7c4ef8080df5e7801ac8",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": []
+    },
+    "ip addr": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "01017d906cc51f92e2fc68bce959dd2da86b23518a6cee8b9f27567ea8acec83",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:12.3340271Z",
+      "captures": [
+        {
+          "path": "captures/ip addr/2026-11-25T12-04-12.3340271Z/attempt-0.json",
+          "hash": "fc5f4df7a1a4396786d5961137e927b8900662d3f541fbd94c1307efedd532e1"
+        }
+      ],
+      "document": "shell/ip/ip addr.txt",
+      "documentHash": "efa069080879553f153e5fb9280b6da3ce4ae123bdfc46f4a4ea9f0c9c389944",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.7245601Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ipaddress.c#1177"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip addrlabel": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "a9e6393322650724018608335dbc0e57763a77e4bb6b453a360a30194e39fab5",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:12.4738037Z",
+      "captures": [
+        {
+          "path": "captures/ip addrlabel/2026-11-25T12-04-12.4738037Z/attempt-0.json",
+          "hash": "7414bfc1dfb5502526d0cf105858a1e9b7f114b4dd4be6c63504e7ad928ed54b"
+        }
+      ],
+      "document": "shell/ip/ip addrlabel.txt",
+      "documentHash": "d45802ebd439780b6699d7fd67efe491e8c8bc56b36985e935e4932b85d8595e",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.7395056Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ipaddrlabel.c#253"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip link": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "ef03bed9df70477fe8aa0bd4979a571c329298cbba865e54371e246cafe29631",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:12.1629665Z",
+      "captures": [
+        {
+          "path": "captures/ip link/2026-11-25T12-04-12.1629665Z/attempt-0.json",
+          "hash": "719ec8cd7a4ebd6c1992196ca90f08e6c288c9b297e0c7da804f3952bbf54bfb"
+        }
+      ],
+      "document": "shell/ip/ip link.txt",
+      "documentHash": "95479294aa3eceb055b99d54f2c60dcee2e97c90c47b46cf9f3044dd53adaccd",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.7616390Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/iplink.c#856"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip maddr": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "8235091d06f1a54df640023bfa3cf3fddb0018ddffe623ce48c329a7d7a97db7",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:13.4398809Z",
+      "captures": [
+        {
+          "path": "captures/ip maddr/2026-11-25T12-04-13.4398809Z/attempt-0.json",
+          "hash": "f3d15c0b7f481deb3447f80d01be30ab2f3c6e1638f118ff821434cfb3f5a02c"
+        }
+      ],
+      "document": "shell/ip/ip maddr.txt",
+      "documentHash": "9a8422dbab6dfaaba163ac64b1e3549d85eeb82dc58511759c804790b24d8629",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.7674575Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ipmaddr.c#329"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip monitor": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "1786c4a9d88592e01c683c38dbc57f4bfe4cdc2ed877349e44e46a87b05e7267",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:13.8622638Z",
+      "captures": [
+        {
+          "path": "captures/ip monitor/2026-11-25T12-04-13.8622638Z/attempt-0.json",
+          "hash": "f1292aab69a0c702160f6136da3e2bcc1b4d11f9f8dc6b8d367e854cbea2136b"
+        }
+      ],
+      "document": "shell/ip/ip monitor.txt",
+      "documentHash": "f02d091865502ff575d651137b6f8fd2785ad2d9216259b93a1e2c10f57d735c",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.7725137Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ipmonitor.c#112"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip mroute": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "57d49ef5faaffe7921d7f5061967dc5d78cf2fc7a72b266a47dffec39f448c18",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:13.5950677Z",
+      "captures": [
+        {
+          "path": "captures/ip mroute/2026-11-25T12-04-13.5950677Z/attempt-0.json",
+          "hash": "689a6ee015c2815bfce25c051a8f4d1075ae2413a872f8c4fd5ad09933edc288"
+        }
+      ],
+      "document": "shell/ip/ip mroute.txt",
+      "documentHash": "dbc2cdca6d6cd0155ec42d0d785d082db1043b9282bd6df2d0d6eec61ccb9f0f",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.7786302Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ipmroute.c#187"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip mrule": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "e3b92fb4347e5fd844a95efbf1804cdef1475611bdee922b6d4ff30c3c020f49",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:13.7510016Z",
+      "captures": [
+        {
+          "path": "captures/ip mrule/2026-11-25T12-04-13.7510016Z/attempt-0.json",
+          "hash": "bddad02b222ddcbb7699e7496e1934ad8506485f40ce4a3672414d26e2f6150c"
+        }
+      ],
+      "document": "shell/ip/ip mrule.txt",
+      "documentHash": "f2705bbffb14c00044bc5552248b6bfa9db0b4ac7fec028c3ed6dd3a648a1d66",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.7871478Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/iprule.c#440"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip neigh": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "caf158e293784a7e7bbd7c51d7b8b5606fe42d4de59a38f740e9da6f3ccbbf7d",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:12.9253612Z",
+      "captures": [
+        {
+          "path": "captures/ip neigh/2026-11-25T12-04-12.9253612Z/attempt-0.json",
+          "hash": "3b59d810e1c5864b7211bf245103fbba04df8a2e87a461d563f2ff8c67d58838"
+        }
+      ],
+      "document": "shell/ip/ip neigh.txt",
+      "documentHash": "30c69251e1979521c8919d3dbd7a8378f3fe194cc5032d9adaf36053724438cf",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.7966259Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ipneigh.c#436"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip neighbor": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "eb8a72f12209715998d1d0e1e050ed88ac03ffa694d6ba64fb9657778aee871e",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T15:44:42.4417682Z",
+      "captures": [
+        {
+          "path": "captures/ip neighbor/2026-11-28T15-44-42.4417682Z/attempt-0.json",
+          "hash": "9d2b60895654b8a0497183b028234771f18b0d71283b568617c9cf11c6f3f820"
+        }
+      ],
+      "document": "shell/ip/ip neighbor.txt",
+      "documentHash": "30c69251e1979521c8919d3dbd7a8378f3fe194cc5032d9adaf36053724438cf",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ipneigh.c#436"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip ntable": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "64cbbe2c44173f3a403c19e9705f4d47d9e098e29cd4ecba084515ccebac7972",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:13.0278609Z",
+      "captures": [
+        {
+          "path": "captures/ip ntable/2026-11-25T12-04-13.0278609Z/attempt-0.json",
+          "hash": "324407377a738a1aee587dda2120e5b63bdd43fd1318a9e94ec2504b3224210c"
+        }
+      ],
+      "document": "shell/ip/ip ntable.txt",
+      "documentHash": "ba721c0ff07166536513ed6b2fab90f2900fc0ebad949573b65f2a4b2eb6e8a4",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.8038803Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ipntable.c#636"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip route": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "06b2cc492779fc0e8f660e2ab38100aba0c92b1ce386083a1edc5d82389325b8",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:12.6192885Z",
+      "captures": [
+        {
+          "path": "captures/ip route/2026-11-25T12-04-12.6192885Z/attempt-0.json",
+          "hash": "14d30779111ecfebd5aacc7c62aa2618f78be2d97f6d9df63da4dd2d54a42b79"
+        }
+      ],
+      "document": "shell/ip/ip route.txt",
+      "documentHash": "023ca2a98908a2319d34d8dce4ce70d67a5eff9e101afb2af101f22052bedb10",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.8108527Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/iproute.c#1440"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip rule": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "93cea3e7d028f6236d9dadd624b64b15eb15a0981e7c9f73a5ea2e556b1fcfcc",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:12.8165922Z",
+      "captures": [
+        {
+          "path": "captures/ip rule/2026-11-25T12-04-12.8165922Z/attempt-0.json",
+          "hash": "84df704d2c313a54741f046c72e89cb724c2261d81083bc28cb148bcfa0f6d58"
+        }
+      ],
+      "document": "shell/ip/ip rule.txt",
+      "documentHash": "f2705bbffb14c00044bc5552248b6bfa9db0b4ac7fec028c3ed6dd3a648a1d66",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.8182102Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/iprule.c#419"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip tunnel": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "6f3eb57b07d7d2ffc0f1743d1978aa6e458d3503ef57b734af7897b159f869d5",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:13.1605551Z",
+      "captures": [
+        {
+          "path": "captures/ip tunnel/2026-11-25T12-04-13.1605551Z/attempt-0.json",
+          "hash": "dc9ec956fd8ca13cfc9d3bc72bfd8da03f458bd6b3de2a9fe58a86693c9ac70f"
+        }
+      ],
+      "document": "shell/ip/ip tunnel.txt",
+      "documentHash": "c2d855801585da433db32755da71296f3cadcb56757dc3ab30a651fb60e70b13",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.8251254Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/iptunnel.c#593"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip tuntap": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "9e6c815343136db405bb6e5a0f49edad8082c25f5f895773db08171730bc61e1",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:13.3023703Z",
+      "captures": [
+        {
+          "path": "captures/ip tuntap/2026-11-25T12-04-13.3023703Z/attempt-0.json",
+          "hash": "ea19b90d9c6b2243fd8a71f0843437b61da0911dac6efd56ace4175375756f1a"
+        }
+      ],
+      "document": "shell/ip/ip tuntap.txt",
+      "documentHash": "3972cf35bb1c309f4985792dfeecdb46a6b98a46b79a7f124360c7fb917bc661",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.8333545Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/iptuntap.c#304"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip xfrm": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5554",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "f644b8784bcd7d6c0c451c649f3efaf551aa0d2884da3930f1277167f5968f54",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T12:04:13.992378Z",
+      "captures": [
+        {
+          "path": "captures/ip xfrm/2026-11-25T12-04-13.992378Z/attempt-0.json",
+          "hash": "45f115ea1c5bf7a4a3c2ab39917ec8a17605cee3a7f4686998d8418a82c0274b"
+        }
+      ],
+      "document": "shell/ip/ip xfrm.txt",
+      "documentHash": "fe99ae86a817180a49f0a6239604b424ecaa3eca82aa48da0792114026250bc4",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.8498130Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ipxfrm.c#1342"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip xfrm monitor": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5590",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "8a0a55656b5e6d2b59c0daa7d49a69faf22cf91ce6b6a8e4099ad1b2ecb6cd3e",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T14:09:51.8798552Z",
+      "captures": [
+        {
+          "path": "captures/ip xfrm monitor/2026-11-25T14-09-51.8798552Z/attempt-0.json",
+          "hash": "2b3ab0d7898a53eba26fb86257609566c1875aab6af808b3d03d063859bd2eb6"
+        }
+      ],
+      "document": "shell/ip/ip xfrm monitor.txt",
+      "documentHash": "21cdb7ba3964de295213cfe5c2fbb5727fa68b354506b0d226dd9e79b5bfd31a",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.8570364Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/xfrm_monitor.c#303"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip xfrm policy": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5590",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "81e2194be0fa94d7585958442245e10842c5a438e951d72bec4cd2c6686ef090",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T14:09:52.1537635Z",
+      "captures": [
+        {
+          "path": "captures/ip xfrm policy/2026-11-25T14-09-52.1537635Z/attempt-0.json",
+          "hash": "eab16ead765023a5d5ae90af4cf0f14ce1687cfbf4f01529c9506d1b2093698f"
+        }
+      ],
+      "document": "shell/ip/ip xfrm policy.txt",
+      "documentHash": "63b3e625dafbb36c0a83555be4a7e004a11040dd68d049275939376576230387",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.8639663Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/xfrm_policy.c#979"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "ip xfrm state": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5590",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "1edf023aedc650ab2e5afa92e849f5bf99d05471bc6ae9de2f4f7995df095064",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T14:09:52.4423623Z",
+      "captures": [
+        {
+          "path": "captures/ip xfrm state/2026-11-25T14-09-52.4423623Z/attempt-0.json",
+          "hash": "a9133b5f1545465371a2789da55eeb4d425b1e7106400c2bacc532ba3607707b"
+        }
+      ],
+      "document": "shell/ip/ip xfrm state.txt",
+      "documentHash": "bfc5a4cd5fe1b3ab5cadc75feb9c2dc1ae417e2747f3c7a9dc9a373edda4650c",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:07:18.8781678Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/xfrm_state.c#1156"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/external/iproute2/+/refs/tags/android-4.1.2_r1/ip/ip.c#141"
+        }
+      ]
+    },
+    "keystore_cli": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "888fc98bb03f1992fed1949ec5aff16bc89df544e6953c597d9d0fdd0ef62aff",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T14:41:44.2693877Z",
+      "captures": [
+        {
+          "path": "captures/keystore_cli/2026-11-27T14-41-44.2693877Z/attempt-0.json",
+          "hash": "77ba3e7143d1e107d3128f42cd56281862940e5da53a40d5b9b8cbfb30edb786"
+        }
+      ],
+      "document": "shell/keystore_cli/keystore_cli.txt",
+      "documentHash": "79ae51859552a451aeb87ab5048962ec3572be0c3ea4ad37d314deb868c4132c",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.0512543Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/security/+/refs/tags/android-4.1.2_r1/keystore/keystore_cli.cpp#44"
+        }
+      ]
+    },
+    "librank": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "--help",
+      "switchAccepted": true,
+      "selectedAttempt": 1,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "ba7e937d197f054707f562f0c9c0b88db026f5740cf1b70c928d36af62bdef80",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-23T19:41:23.553669Z",
+      "captures": [
+        {
+          "path": "captures/librank/2026-11-23T19-41-23.553669Z/attempt-0.json",
+          "hash": "154d17e6a71ca4973b34d227077b1b56c0b8f1b986dc33e055baf8825a39cbc2"
+        },
+        {
+          "path": "captures/librank/2026-11-23T19-41-23.553669Z/attempt-1.json",
+          "hash": "47adfa046c7a3ba921b6a62070196d0dae8a168aae860fef24823a66d1be1345"
+        }
+      ],
+      "document": "shell/librank/librank.txt",
+      "documentHash": "cae8e1a0fd74a34e837982d4e6f0ffb65ac31b47aee8691a825b86a982ea5d52",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.0993883Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/extras/+/refs/tags/android-4.1.2_r1/librank/librank.c#165"
+        }
+      ]
+    },
+    "log": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "51438a56e20146b5afd4ddcac6f79d8a6a47052c9960dc577d13d18dbab35446",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:33.8738817Z",
+      "captures": [
+        {
+          "path": "captures/log/2026-11-24T12-33-33.8738817Z/attempt-0.json",
+          "hash": "225c43d67c94bdd8446a3708d53499708c6fd58afaa0fb8dea2b1e80405e0e57"
+        }
+      ],
+      "document": "shell/log/log.txt",
+      "documentHash": "d719118201b4bc251672ff349b19deafba19e9250f26fad9652df51af6a92f0f",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.1148796Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/toolbox/log.c#90"
+        }
+      ]
+    },
+    "logcat": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "--help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "a49c6d36c83e40f41d42134e8340b749f93d61cddbf7d480ed066a24fa392fd9",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:33.3960558Z",
+      "captures": [
+        {
+          "path": "captures/logcat/2026-11-24T12-33-33.3960558Z/attempt-0.json",
+          "hash": "e8fae753e7dbb6cca1d71cde3432c2fd52986d226d4eea2f03c3a585245530f5"
+        }
+      ],
+      "document": "shell/logcat/logcat.txt",
+      "documentHash": "05841c98e6b144d6dcac307ecce02346ec7b36409b74ad9eb720a0002c6150f0",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "Bare invocation streams log records. Use the explicit usage probe.",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.1311704Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/logcat/logcat.cpp#457"
+        }
+      ]
+    },
+    "logwrapper": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "abace1857af326c10944fa61450975eb5429235f257c8d9aba826b49ec225b2e",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T10:33:35.2009763Z",
+      "captures": [
+        {
+          "path": "captures/logwrapper/2026-11-27T10-33-35.2009763Z/attempt-0.json",
+          "hash": "caed09bc5ff1abd5e913a091ea6d2340a2c9cd440d038cce721569d68cbfd0a5"
+        }
+      ],
+      "document": "shell/logwrapper/logwrapper.txt",
+      "documentHash": "323220ecd4382e5ede1bf5a314f737f4343b937fb1af79ed769427c1938229f4",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.1497923Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/logwrapper/logwrapper.c#125"
+        }
+      ]
+    },
+    "ls": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "23550067ecbd29182faa7ba6dea307b11dc6ae05dfef701961a8fd884cd804ea",
+      "generatorHash": "ce87a5fd4fe714cb0f75b10fe5ee8f5fc546af98ec63bb11831ce85226d6c779",
+      "generatedAt": "2026-11-23T19:41:30.0628788Z",
+      "captures": [
+        {
+          "path": "captures/ls/2026-11-23T19-41-30.0628788Z/attempt-0.json",
+          "hash": "36ac01cd35d350912453b62cd61439887a79265ad97a8a8237b3f4a120d8ca22"
+        },
+        {
+          "path": "captures/ls/2026-11-23T19-41-30.0628788Z/attempt-1.json",
+          "hash": "8045087ea4d866b9afdb010887ac823dc11fe553f03f731219e09b42d8e1f387"
+        }
+      ],
+      "document": "shell/ls/ls.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "FUNCTIONING_COMMAND_HELP_EXHAUSTED",
+        "functioningEvidence": "FILE_LIST",
+        "functioningAttempt": 0,
+        "checkedSwitches": [
+          "--help"
+        ],
+        "probeOutcomes": [
+          {
+            "helpSwitch": "--help",
+            "attempt": 1,
+            "evidence": "ARGUMENT_REJECTED"
+          }
+        ],
+        "sampleMayBePartial": false
+      },
+      "noOutputEvidence": null,
+      "candidates": []
+    },
+    "lsmod": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "23550067ecbd29182faa7ba6dea307b11dc6ae05dfef701961a8fd884cd804ea",
+      "generatorHash": "ce87a5fd4fe714cb0f75b10fe5ee8f5fc546af98ec63bb11831ce85226d6c779",
+      "generatedAt": "2026-11-23T19:41:29.6064696Z",
+      "captures": [
+        {
+          "path": "captures/lsmod/2026-11-23T19-41-29.6064696Z/attempt-0.json",
+          "hash": "8a9f046461db68ce8d35876f6605c17cce26b7e12c5cbd2caaa358a30f81606f"
+        },
+        {
+          "path": "captures/lsmod/2026-11-23T19-41-29.6064696Z/attempt-1.json",
+          "hash": "4b86e575e346948c41798fb0672fdb5e73d8e5a8f5edb05433c9bc583c5c1b6d"
+        },
+        {
+          "path": "captures/lsmod/2026-11-23T19-41-29.6064696Z/attempt-2.json",
+          "hash": "96a66fdf6f54e2fc276e8a68220df99ad92d9c19e1d348737e134cf99d844328"
+        },
+        {
+          "path": "captures/lsmod/2026-11-23T19-41-29.6064696Z/attempt-3.json",
+          "hash": "9db79f4f1441eaade3e439ed49a71f1bb2d4361ab7315192ae0744c9f8bcbfb5"
+        }
+      ],
+      "document": "shell/lsmod/lsmod.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "VERIFIED_SILENT_RUNTIME",
+        "checkedSwitches": [
+          "--help",
+          "-h"
+        ],
+        "functioningAttempt": 3
+      },
+      "noOutputEvidence": null,
+      "candidates": []
+    },
+    "lsof": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "23550067ecbd29182faa7ba6dea307b11dc6ae05dfef701961a8fd884cd804ea",
+      "generatorHash": "ce87a5fd4fe714cb0f75b10fe5ee8f5fc546af98ec63bb11831ce85226d6c779",
+      "generatedAt": "2026-11-23T19:41:29.8089307Z",
+      "captures": [
+        {
+          "path": "captures/lsof/2026-11-23T19-41-29.8089307Z/attempt-0.json",
+          "hash": "12bc42726577a4fc4caae8611a1ef2be186a92d868011262b5814b9987da1c92"
+        },
+        {
+          "path": "captures/lsof/2026-11-23T19-41-29.8089307Z/attempt-1.json",
+          "hash": "da5dda5e6464642aaa3bca04027742316e0d3b2cfc2c924b25aa9f2a0665ff34"
+        },
+        {
+          "path": "captures/lsof/2026-11-23T19-41-29.8089307Z/attempt-2.json",
+          "hash": "aaf023140e4741c8d73c86f2bc000d241f886ab1773c9c149f650c9113347253"
+        }
+      ],
+      "document": "shell/lsof/lsof.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "MATCHED_RUNTIME_RESPONSES",
+        "functioningEvidence": "OPEN_FILES",
+        "checkedSwitches": [
+          "--help",
+          "-h"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": []
+    },
+    "monkey": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "3bbd67d4005af1fa2fd5ce6e9c83419b59fba3ba15b5ed36f958b4fe6d4f9c57",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:34.0897401Z",
+      "captures": [
+        {
+          "path": "captures/monkey/2026-11-24T12-33-34.0897401Z/attempt-0.json",
+          "hash": "aa082eb0867f199fcb12593c5c9c1178690bd5ab757363d21299a767d6940bbc"
+        }
+      ],
+      "document": "shell/monkey/monkey.txt",
+      "documentHash": "04fda13ced10285d939ad3b7f5c226a71ff694dbd51318a2f7621a790ccabfe1",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.1673456Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/development/+/refs/tags/android-4.1.2_r1/cmds/monkey/src/com/android/commands/monkey/Monkey.java#468"
+        }
+      ]
+    },
+    "mount": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "-t tmpfs",
+      "switchAccepted": true,
+      "selectedAttempt": 2,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "23550067ecbd29182faa7ba6dea307b11dc6ae05dfef701961a8fd884cd804ea",
+      "generatorHash": "ce87a5fd4fe714cb0f75b10fe5ee8f5fc546af98ec63bb11831ce85226d6c779",
+      "generatedAt": "2026-11-23T19:41:29.4140641Z",
+      "captures": [
+        {
+          "path": "captures/mount/2026-11-23T19-41-29.4140641Z/attempt-0.json",
+          "hash": "4e18e45efe71d54c0de16e60619178ed41fd0c33e4aba4b74b464273ac17aab1"
+        },
+        {
+          "path": "captures/mount/2026-11-23T19-41-29.4140641Z/attempt-1.json",
+          "hash": "670458d7c10bf9599a79816a2f09963f24a9b7334cd83f70a1f96a5b6936c7c7"
+        },
+        {
+          "path": "captures/mount/2026-11-23T19-41-29.4140641Z/attempt-2.json",
+          "hash": "c764632a0a9bbdf0554ffbe39d47eb20683e8149b3dc19ea5b1760ab03a376a2"
+        }
+      ],
+      "document": "shell/mount/mount.txt",
+      "documentHash": "64c1a0c15e18c88e4ef8769507fb09a4785c2642b5b6237d9374e36e03070976",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": []
+    },
+    "netcfg": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "--help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "cbb7fa126cae1a5eafcf40de3f8d6489df6d20dbf9519c53b8d8706483427481",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T14:41:44.3586682Z",
+      "captures": [
+        {
+          "path": "captures/netcfg/2026-11-27T14-41-44.3586682Z/attempt-0.json",
+          "hash": "b2f4b53b709a9f3ef1158e5a782dc3d69130a04985c715a0754dddd084d07e80"
+        }
+      ],
+      "document": "shell/netcfg/netcfg.txt",
+      "documentHash": "301355b47418746156ed1adfa62970b0ac1d46d46b936424ceb2be8eb5cc674f",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T14:05:23.6047936Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/netcfg/netcfg.c#136"
+        }
+      ]
+    },
+    "netstat": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "23550067ecbd29182faa7ba6dea307b11dc6ae05dfef701961a8fd884cd804ea",
+      "generatorHash": "ce87a5fd4fe714cb0f75b10fe5ee8f5fc546af98ec63bb11831ce85226d6c779",
+      "generatedAt": "2026-11-23T19:41:29.8515671Z",
+      "captures": [
+        {
+          "path": "captures/netstat/2026-11-23T19-41-29.8515671Z/attempt-0.json",
+          "hash": "83aedb5e7f3e0d9c0d2516148fda58a7a243b4a85be5c4f1c486401e67862c8c"
+        },
+        {
+          "path": "captures/netstat/2026-11-23T19-41-29.8515671Z/attempt-1.json",
+          "hash": "8b41fa941d052fcd1f0966341f113ebf65d8c4a490704fee71612634e0a20b92"
+        },
+        {
+          "path": "captures/netstat/2026-11-23T19-41-29.8515671Z/attempt-2.json",
+          "hash": "98e7030e5d33a6dad71b7bd15a799efc9d3d178c084ec234d329fa3641e268be"
+        }
+      ],
+      "document": "shell/netstat/netstat.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "MATCHED_RUNTIME_RESPONSES",
+        "functioningEvidence": "SOCKETS",
+        "checkedSwitches": [
+          "--help",
+          "-h"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": []
+    },
+    "pm": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "d6d30c20699d810f39e34202e314ed0000cdfe00304222a0a317a0a40407fcf0",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:32.3460234Z",
+      "captures": [
+        {
+          "path": "captures/pm/2026-11-24T12-33-32.3460234Z/attempt-0.json",
+          "hash": "641d9fb73c65c114dfb733661e0ff7b3ecab58d32838b5bfbd4b3920d921df23"
+        }
+      ],
+      "document": "shell/pm/pm.txt",
+      "documentHash": "52149bc7769ae8ee7c8c94998f08d620a4ff168dfaae846b9b2ec58147359de9",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.2032184Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/pm/src/com/android/commands/pm/Pm.java#74"
+        }
+      ]
+    },
+    "printenv": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "a548685b0a3fd54e228589cca67f387abe91d86c15acde1f455233313bedbd54",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-23T19:41:22.893306Z",
+      "captures": [
+        {
+          "path": "captures/printenv/2026-11-23T19-41-22.893306Z/attempt-0.json",
+          "hash": "7e738162abdcc845b1e34901e9ca6ae2dcbd847cc67097a202f356a2b92b8a1f"
+        },
+        {
+          "path": "captures/printenv/2026-11-23T19-41-22.893306Z/attempt-1.json",
+          "hash": "1a9fccc63a3cd28ac082c57238354a6c125f2a3d1dcf8bce7872d590c51eca89"
+        },
+        {
+          "path": "captures/printenv/2026-11-23T19-41-22.893306Z/attempt-2.json",
+          "hash": "fa6541501ba96f318846403062542a88bf9603d7daebb27ef3babd2ca13b1a05"
+        }
+      ],
+      "document": "shell/printenv/printenv.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "MATCHED_RUNTIME_RESPONSES",
+        "functioningEvidence": "ENVIRONMENT",
+        "checkedSwitches": [
+          "--help",
+          "-h"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T14:33:13.8635551Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/toolbox/printenv.c#6"
+        }
+      ]
+    },
+    "procmem": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "ceb10f56724e84a281e871487a747c7f00f29c360aaab675ed41a457b832bb98",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T14:41:44.4918227Z",
+      "captures": [
+        {
+          "path": "captures/procmem/2026-11-27T14-41-44.4918227Z/attempt-0.json",
+          "hash": "aff6e8f9df7734eaddb9d7c8c59dd49bb02c90c1c1ffd54c04fd564bbc81436f"
+        }
+      ],
+      "document": "shell/procmem/procmem.txt",
+      "documentHash": "6415d10ba9ba8ef5ed05dbe276aa81f78a56393b2f947745f10ab8ea191e3c9b",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.2266438Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/extras/+/refs/tags/android-4.1.2_r1/procmem/procmem.c#41"
+        }
+      ]
+    },
+    "procrank": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "-h",
+      "switchAccepted": true,
+      "selectedAttempt": 1,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "ae3cedca7b18e54724ce3c2739cc5e5a77869327561d43f705c2b26eac7f2892",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-23T19:41:23.1142954Z",
+      "captures": [
+        {
+          "path": "captures/procrank/2026-11-23T19-41-23.1142954Z/attempt-0.json",
+          "hash": "208fe5114129fcaf20470ce86bef1fb2dbe03fc32f465901e6c8d14a69a11fe7"
+        },
+        {
+          "path": "captures/procrank/2026-11-23T19-41-23.1142954Z/attempt-1.json",
+          "hash": "773fd6840d6d77057cebead800695a293040033504a55003a5adc92ddb883889"
+        }
+      ],
+      "document": "shell/procrank/procrank.txt",
+      "documentHash": "52031abd34378698f5de27958c2322c1f789455aea0a9574e24c2b8dc5551182",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.2581747Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/extras/+/refs/tags/android-4.1.2_r1/procrank/procrank.c#117"
+        }
+      ]
+    },
+    "ps": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "23550067ecbd29182faa7ba6dea307b11dc6ae05dfef701961a8fd884cd804ea",
+      "generatorHash": "ce87a5fd4fe714cb0f75b10fe5ee8f5fc546af98ec63bb11831ce85226d6c779",
+      "generatedAt": "2026-11-23T19:41:30.0343978Z",
+      "captures": [
+        {
+          "path": "captures/ps/2026-11-23T19-41-30.0343978Z/attempt-0.json",
+          "hash": "c8c415f833d260d881d7155b4d1b4449d7c7f4e036a7750f672f7b9944269fee"
+        },
+        {
+          "path": "captures/ps/2026-11-23T19-41-30.0343978Z/attempt-1.json",
+          "hash": "fcadd7dca105d10ae46994f8b6a707bda72801c05c5fae7b5cd5140ea6eec9b3"
+        }
+      ],
+      "document": "shell/ps/ps.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "FUNCTIONING_COMMAND_HELP_EXHAUSTED",
+        "functioningEvidence": "PROCESS_TABLE",
+        "functioningAttempt": 0,
+        "checkedSwitches": [
+          "--help"
+        ],
+        "probeOutcomes": [
+          {
+            "helpSwitch": "--help",
+            "attempt": 1,
+            "evidence": "HEADER_WITHOUT_RECORDS"
+          }
+        ],
+        "sampleMayBePartial": true
+      },
+      "noOutputEvidence": null,
+      "candidates": []
+    },
+    "run-as": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "f891f28eca8f118dbbda6aa74e0dd74a295700c83ba1cd1c78ef6d7932b104dc",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:34.2440251Z",
+      "captures": [
+        {
+          "path": "captures/run-as/2026-11-24T12-33-34.2440251Z/attempt-0.json",
+          "hash": "bf257ec219974f312a6688752216f231da1736de1065448eae79d104174d1c27"
+        }
+      ],
+      "document": "shell/run-as/run-as.txt",
+      "documentHash": "a6ada20772325a8f3ab31b2505183685c5ef6fddb1c2b9ee12356050a7d97a59",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.2728934Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/run-as/run-as.c#102"
+        }
+      ]
+    },
+    "screencap": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "-h",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "a8d0904214e3ebf5d1e7f365c5aa1e6f946eb48cf09633b094908b3fefb4a0cd",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:33.5316888Z",
+      "captures": [
+        {
+          "path": "captures/screencap/2026-11-24T12-33-33.5316888Z/attempt-0.json",
+          "hash": "b03e0813bc3812591d1f064e597a33273aced3ae0f39f17a654e221b1b81d59b"
+        }
+      ],
+      "document": "shell/screencap/screencap.txt",
+      "documentHash": "bc799b2765423c37f88a225eb9e3db570550baf8914ebfe90de75d1059fa0aaf",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "Bare invocation produces image data, not a help query.",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.2918791Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/screencap/screencap.cpp#86"
+        }
+      ]
+    },
+    "service": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "91aaf26bcadf90e669f14fd784752d8cfdd78eceafe033cb7ee047ae04d01fe6",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:34.3680142Z",
+      "captures": [
+        {
+          "path": "captures/service/2026-11-24T12-33-34.3680142Z/attempt-0.json",
+          "hash": "2047d20901f14241ebc5997eb5a158d9a8ea93bff1ff0a13ec9fe72a5ebe6d9d"
+        }
+      ],
+      "document": "shell/service/service.txt",
+      "documentHash": "010282043128d70266a2ad9d6e0e70e016b01e56a5e5a7bf47d725e77b60e043",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.3184492Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/service/service.cpp#58"
+        }
+      ]
+    },
+    "setprop": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "24c9ecfc8dae4f7efde8a181c4169282586076fd6b984a1838b5c6462a8504d7",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:34.4956701Z",
+      "captures": [
+        {
+          "path": "captures/setprop/2026-11-24T12-33-34.4956701Z/attempt-0.json",
+          "hash": "20929a6f57f8b1341f5b8fd61dc2dad27532b4ce8c299ceb92cdf7ae0189d3a1"
+        }
+      ],
+      "document": "shell/setprop/setprop.txt",
+      "documentHash": "432d17204b89e8f98635f393434bf81ccd6ecc61fd78d6ebba4e22e9242016d2",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.3412841Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/toolbox/setprop.c#5"
+        }
+      ]
+    },
+    "settings": {
+      "status": "NOT_FOUND",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "96151f76869c5d8be5b824d62ca186f7b382c806e9ebe0727379ea8f7ebab7ea",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:32.6278305Z",
+      "captures": [
+        {
+          "path": "captures/settings/2026-11-24T12-33-32.6278305Z/attempt-0.json",
+          "hash": "abbc0f42b1d8b1692894dc39cd2e63717b91944759698d0b5823056e117fd558"
+        }
+      ],
+      "document": "shell/settings/settings.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.3583370Z"
+      }
+    },
+    "showmap": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "e8537141af956dbcc23bd5a789f43be2073328c35464739bce6ab291b523f77d",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-23T19:41:23.1577532Z",
+      "captures": [
+        {
+          "path": "captures/showmap/2026-11-23T19-41-23.1577532Z/attempt-0.json",
+          "hash": "4ae3d2c7e0c89e350c1be7af0a3a4e4c75105f10446c157c8c2dd3823353fc81"
+        }
+      ],
+      "document": "shell/showmap/showmap.txt",
+      "documentHash": "5d3387c9854c00882f4dcca1038a2049e543b15f8457b186e8be3ac6fa6c325e",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.3760905Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/extras/+/refs/tags/android-4.1.2_r1/showmap/showmap.c#316"
+        }
+      ]
+    },
+    "showslab": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "-h",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "265288d0fc9ebc42f2413131704b1960c28427bcab225a15a7ffcd54ce288c76",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T14:41:44.59613Z",
+      "captures": [
+        {
+          "path": "captures/showslab/2026-11-27T14-41-44.59613Z/attempt-0.json",
+          "hash": "cde63fc090719b8f52c7adc94cd5eec84450106f3ed02f674d07f558aa54d905"
+        }
+      ],
+      "document": "shell/showslab/showslab.txt",
+      "documentHash": "6ba624f0f836002fa4e1a7d15833ca6a09f94af5cbc94e90ec03e4c1dd6443b0",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T13:49:25.0368779Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/extras/+/refs/tags/android-4.1.2_r1/showslab/showslab.c#270"
+        }
+      ]
+    },
+    "sleep": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5570",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "52470f47097da8b75c03a79cb054618588ff8f3e974dce99c14127c301c0b108",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T14:50:51.9343529Z",
+      "captures": [
+        {
+          "path": "captures/sleep/2026-11-28T14-50-51.9343529Z/attempt-0.json",
+          "hash": "7547854f72dbd61cd6620ff97e564867e2552b9cb6c7db8ed9ae9b722a50c148"
+        }
+      ],
+      "document": "shell/sleep/sleep.txt",
+      "documentHash": "e5920587241e0645d1cddaf10090989a57a78baba364c89a984bfec59c811fd9",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/toolbox/sleep.c#43"
+        }
+      ]
+    },
+    "sqlite3": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "--help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5600",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "f43239ba827ae09f8dd4724470050283f7dfc304740c69bd9b449aaa1916cec0",
+      "generatorHash": "d2df057375fcb3ad4c7353ca7091b23165c7a72f52f6613902b54f829e419104",
+      "generatedAt": "2026-11-28T17:32:02.6230121Z",
+      "captures": [
+        {
+          "path": "captures/sqlite3/2026-11-28T17-32-02.6230121Z/attempt-0.json",
+          "hash": "68fc10ff920e2eb9d5c055f6526fc6a59b672536e5d4cff931983b54169325a1"
+        }
+      ],
+      "document": "shell/sqlite3/sqlite3.txt",
+      "documentHash": "f18e0553c74d100b9bbcc239d4562e2ad8fe3aa1ed00487e303bcf45af056b54",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/external/sqlite/+/refs/tags/android-4.1.2_r1/dist/shell.c#2779"
+        }
+      ]
+    },
+    "svc": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "ec4d31042c9fa7b897514770df7a2aa5ffe70ca47d9755c9064cfd96df1ff760",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:31.0161712Z",
+      "captures": [
+        {
+          "path": "captures/svc/2026-11-24T12-33-31.0161712Z/attempt-0.json",
+          "hash": "de27cd0e4eaf0b0d22199dae68dda7293a9381ca61a7bac1f96bd008e0b556cf"
+        }
+      ],
+      "document": "shell/svc/svc.txt",
+      "documentHash": "c6bdc72315667093e9639ab1550e079141b44c17369b77b52f403040ddd15553",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [
+        {
+          "id": "1957785a79b04622e2c3e50738f77617f5c818df55c12f970685175a0a84a30f",
+          "parent": "shell svc",
+          "apiLevel": "16",
+          "name": "power",
+          "kind": "CANDIDATE",
+          "source": "HELP",
+          "sourceArguments": [
+            "shell",
+            "svc"
+          ],
+          "sourceHash": "c6bdc72315667093e9639ab1550e079141b44c17369b77b52f403040ddd15553",
+          "extractor": "Svc",
+          "line": 3,
+          "lineBasis": "NORMALIZED_HELP",
+          "evidence": "    power    Control the power manager",
+          "suggestedArguments": [],
+          "helpEligible": true,
+          "helpEvidence": "GLOBAL_HELP",
+          "reviewStatus": "PENDING",
+          "helpStatus": "UNVERIFIED",
+          "observedInCurrentCapture": true,
+          "avdName": "Phone_API_16",
+          "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+          "capturePath": "captures/svc/2026-11-24T12-33-31.0161712Z/attempt-0.json"
+        },
+        {
+          "id": "aeac100f04d2dd0cf7e8ecf909de7f6ffab0364b11d9dac8560e230bb718b888",
+          "parent": "shell svc",
+          "apiLevel": "16",
+          "name": "data",
+          "kind": "CANDIDATE",
+          "source": "HELP",
+          "sourceArguments": [
+            "shell",
+            "svc"
+          ],
+          "sourceHash": "c6bdc72315667093e9639ab1550e079141b44c17369b77b52f403040ddd15553",
+          "extractor": "Svc",
+          "line": 4,
+          "lineBasis": "NORMALIZED_HELP",
+          "evidence": "    data     Control mobile data connectivity",
+          "suggestedArguments": [],
+          "helpEligible": true,
+          "helpEvidence": "GLOBAL_HELP",
+          "reviewStatus": "PENDING",
+          "helpStatus": "UNVERIFIED",
+          "observedInCurrentCapture": true,
+          "avdName": "Phone_API_16",
+          "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+          "capturePath": "captures/svc/2026-11-24T12-33-31.0161712Z/attempt-0.json"
+        },
+        {
+          "id": "053ce7f3493804de55bfc5fba5cfc358b4f188a332e11a20f632f2b79e7f2f5e",
+          "parent": "shell svc",
+          "apiLevel": "16",
+          "name": "wifi",
+          "kind": "CANDIDATE",
+          "source": "HELP",
+          "sourceArguments": [
+            "shell",
+            "svc"
+          ],
+          "sourceHash": "c6bdc72315667093e9639ab1550e079141b44c17369b77b52f403040ddd15553",
+          "extractor": "Svc",
+          "line": 5,
+          "lineBasis": "NORMALIZED_HELP",
+          "evidence": "    wifi     Control the Wi-Fi manager",
+          "suggestedArguments": [],
+          "helpEligible": true,
+          "helpEvidence": "GLOBAL_HELP",
+          "reviewStatus": "PENDING",
+          "helpStatus": "UNVERIFIED",
+          "observedInCurrentCapture": true,
+          "avdName": "Phone_API_16",
+          "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+          "capturePath": "captures/svc/2026-11-24T12-33-31.0161712Z/attempt-0.json"
+        },
+        {
+          "id": "946504d88c76c27496bc21fd37cadc1f394f181a669d833b73beefaf26e72c69",
+          "parent": "shell svc",
+          "apiLevel": "16",
+          "name": "usb",
+          "kind": "CANDIDATE",
+          "source": "HELP",
+          "sourceArguments": [
+            "shell",
+            "svc"
+          ],
+          "sourceHash": "c6bdc72315667093e9639ab1550e079141b44c17369b77b52f403040ddd15553",
+          "extractor": "Svc",
+          "line": 6,
+          "lineBasis": "NORMALIZED_HELP",
+          "evidence": "    usb      Control Usb state",
+          "suggestedArguments": [],
+          "helpEligible": true,
+          "helpEvidence": "GLOBAL_HELP",
+          "reviewStatus": "PENDING",
+          "helpStatus": "UNVERIFIED",
+          "observedInCurrentCapture": true,
+          "avdName": "Phone_API_16",
+          "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+          "capturePath": "captures/svc/2026-11-24T12-33-31.0161712Z/attempt-0.json"
+        }
+      ],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.4291918Z"
+      },
+      "implementationSources": [
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/svc/src/com/android/commands/svc/Svc.java#37"
+        }
+      ]
+    },
+    "svc data": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5584",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "8944fafe7f557f416c2fe9c6022af51d5f0ddcbbb95d84b2fa03a97be2aaef60",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T10:39:54.2355973Z",
+      "captures": [
+        {
+          "path": "captures/svc data/2026-11-25T10-39-54.2355973Z/attempt-0.json",
+          "hash": "719aa5035c9f79e3fa0de3de33978f38110658d879e09f860b460a6eb88ae73d"
+        }
+      ],
+      "document": "shell/svc/svc data.txt",
+      "documentHash": "6623c3cb11661e12eca9b6b90a7377290893dcf93602992de35796deb197874c",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.4562715Z"
+      },
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/svc/src/com/android/commands/svc/DataCommand.java#44"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/svc/src/com/android/commands/svc/Svc.java#37"
+        }
+      ]
+    },
+    "svc power": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5584",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "09f77fd277b0a9eb631a539efee13e5b6b3a4211b53b1a860d516319f2ee57c0",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T10:39:53.9297622Z",
+      "captures": [
+        {
+          "path": "captures/svc power/2026-11-25T10-39-53.9297622Z/attempt-0.json",
+          "hash": "a38641f140243d7a09b1284e32a45bde543617cf61862e59aee49006a69b4861"
+        }
+      ],
+      "document": "shell/svc/svc power.txt",
+      "documentHash": "445071e54f3f137faae262ded9ff367524c2984531278a878819ff4b318c0e71",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.4669266Z"
+      },
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/svc/src/com/android/commands/svc/PowerCommand.java#44"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/svc/src/com/android/commands/svc/Svc.java#37"
+        }
+      ]
+    },
+    "svc usb": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5584",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "ad4ce42a1157fdb334fcca922d17e7e439bb99bdb5d46241b0a45bb5055548b0",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T10:39:54.8379531Z",
+      "captures": [
+        {
+          "path": "captures/svc usb/2026-11-25T10-39-54.8379531Z/attempt-0.json",
+          "hash": "938eb10ba3e7b2fed6e3aba87b32ab95d4c313eec512d17dcf8b9c362865a786"
+        }
+      ],
+      "document": "shell/svc/svc usb.txt",
+      "documentHash": "f8b11d1d35a48087191e61b4bfe43bf260b39165fae18e85f1d496e200aa6676",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.4753979Z"
+      },
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/svc/src/com/android/commands/svc/UsbCommand.java#46"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/svc/src/com/android/commands/svc/Svc.java#37"
+        }
+      ]
+    },
+    "svc wifi": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5584",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "2587d9d635b58d8081ed1cebf28e0ea5810a96e116339b5d337d3295a0aeb9a4",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-25T10:39:54.5429084Z",
+      "captures": [
+        {
+          "path": "captures/svc wifi/2026-11-25T10-39-54.5429084Z/attempt-0.json",
+          "hash": "18be2d864d6a50e8ea97a93ed40207b35865885e137f8ce21c48a7f1010b3094"
+        }
+      ],
+      "document": "shell/svc/svc wifi.txt",
+      "documentHash": "27367d14a31824f4482ee0b76a3af82ae67f746dbe3b04b4f0ffd1b954e2c856",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.4840515Z"
+      },
+      "implementationSources": [
+        {
+          "role": "HANDLER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/svc/src/com/android/commands/svc/WifiCommand.java#44"
+        },
+        {
+          "role": "DISPATCHER",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-4.1.2_r1/cmds/svc/src/com/android/commands/svc/Svc.java#37"
+        }
+      ]
+    },
+    "timeinfo": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "c577808f868dbf80032334f61406f5a5486b789eb2c7c890b383ae02e896b6ed",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T14:41:44.9660100Z",
+      "captures": [
+        {
+          "path": "captures/timeinfo/2026-11-27T14-41-44.9660100Z/attempt-0.json",
+          "hash": "9334daff9438a37f093172aae73bdd61027fb4e7c907a64b04f5501e77eac9b8"
+        },
+        {
+          "path": "captures/timeinfo/2026-11-27T14-41-44.9660100Z/attempt-1.json",
+          "hash": "808d459ec312741513e6efbe912a25325f1e89162493138499691d773ed8c46b"
+        },
+        {
+          "path": "captures/timeinfo/2026-11-27T14-41-44.9660100Z/attempt-2.json",
+          "hash": "823fb67863bcae4725ae71d4138d8fa40a8c15b1c119c4f87e1676c2f671bb6c"
+        }
+      ],
+      "document": "shell/timeinfo/timeinfo.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "MATCHED_RUNTIME_RESPONSES",
+        "functioningEvidence": "COUNTERS",
+        "checkedSwitches": [
+          "--help",
+          "-h"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.5489815Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/extras/+/refs/tags/android-4.1.2_r1/timeinfo/timeinfo.cpp#27"
+        }
+      ]
+    },
+    "top": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "--help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5604",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "ca103cb884b7b44128528c44f41caa2a8c6a9f363a477ff657206b7a2d16d386",
+      "generatorHash": "d2df057375fcb3ad4c7353ca7091b23165c7a72f52f6613902b54f829e419104",
+      "generatedAt": "2026-11-28T17:34:33.7590034Z",
+      "captures": [
+        {
+          "path": "captures/top/2026-11-28T17-34-33.7590034Z/attempt-0.json",
+          "hash": "d3f9fc634022365ed80819be854df7a2435b27c874505def250dc5867a9792df"
+        }
+      ],
+      "document": "shell/top/top.txt",
+      "documentHash": "cdadb7a2a2bedb469019aed7353cf5a55cc4e6912b9af404da9b45935a332fd6",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/toolbox/top.c#111"
+        }
+      ]
+    },
+    "uiautomator": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "2c9373c88ebe79fda10665e2e84d59f895d58c22b21deb57268a48458d5116bc",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:34.8378259Z",
+      "captures": [
+        {
+          "path": "captures/uiautomator/2026-11-24T12-33-34.8378259Z/attempt-0.json",
+          "hash": "e97bbb500b9fdf79021d297e539c4795d618259026909a9e05f7aaa48348157d"
+        }
+      ],
+      "document": "shell/uiautomator/uiautomator.txt",
+      "documentHash": "db1a8f7d71d4dde3afdabf5834a1ed0f19736cddf398fbccc6a652c0f95100e1",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.5816158Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/frameworks/testing/+/refs/tags/android-4.1.2_r1/uiautomator/cmds/uiautomator/src/com/android/commands/uiautomator/Launcher.java#72"
+        }
+      ]
+    },
+    "uptime": {
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "23550067ecbd29182faa7ba6dea307b11dc6ae05dfef701961a8fd884cd804ea",
+      "generatorHash": "ce87a5fd4fe714cb0f75b10fe5ee8f5fc546af98ec63bb11831ce85226d6c779",
+      "generatedAt": "2026-11-23T19:41:29.6710051Z",
+      "captures": [
+        {
+          "path": "captures/uptime/2026-11-23T19-41-29.6710051Z/attempt-0.json",
+          "hash": "d6d70e1263248014934e8ff789f833c2e255a261539c0ca39048db79af322b6f"
+        },
+        {
+          "path": "captures/uptime/2026-11-23T19-41-29.6710051Z/attempt-1.json",
+          "hash": "3504319d8baf3657be7a2479bcb59b005e75c0ebd128a6bad60a825121303cbf"
+        },
+        {
+          "path": "captures/uptime/2026-11-23T19-41-29.6710051Z/attempt-2.json",
+          "hash": "8137d719b21e99f0778071967ceb6d98ed4d413841f8604b9783b486dd408a30"
+        }
+      ],
+      "document": "shell/uptime/uptime.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": {
+        "policy": "MATCHED_RUNTIME_RESPONSES",
+        "functioningEvidence": "UPTIME",
+        "checkedSwitches": [
+          "--help",
+          "-h"
+        ]
+      },
+      "noOutputEvidence": null,
+      "candidates": []
+    },
+    "vmstat": {
+      "status": "VALID",
+      "hasHelp": true,
+      "helpSwitch": "--help",
+      "switchAccepted": true,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5604",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "334027e84539779b19e64989717c640f7e514a6a387ebd0210ac4fef23fc8710",
+      "generatorHash": "d2df057375fcb3ad4c7353ca7091b23165c7a72f52f6613902b54f829e419104",
+      "generatedAt": "2026-11-28T17:34:33.8202275Z",
+      "captures": [
+        {
+          "path": "captures/vmstat/2026-11-28T17-34-33.8202275Z/attempt-0.json",
+          "hash": "9059dd95545cb2f503935a48df854cea97cdc47c8dea603f3c456ad62564063f"
+        }
+      ],
+      "document": "shell/vmstat/vmstat.txt",
+      "documentHash": "16275105d269d0f4be2ea1a08677de2e5c892c62943ec4ad7c89eb02e2898bdf",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-4.1.2_r1/toolbox/vmstat.c#72"
+        }
+      ]
+    },
+    "wm": {
+      "status": "NOT_FOUND",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "Phone_API_16",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.1.2/MASTER/eng.wdu.20191213.040452:eng/test-keys",
+      "rulesHash": "42e0c349d21facbc25b4bb09e00b9cd7fcfc738003f96d85096d8be82ce3e936",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-24T12:33:32.4956662Z",
+      "captures": [
+        {
+          "path": "captures/wm/2026-11-24T12-33-32.4956662Z/attempt-0.json",
+          "hash": "3b76f5a988852f180a119b5a138121b60baba7dc74ab1799b7307ee2bafac1f8"
+        }
+      ],
+      "document": "shell/wm/wm.txt",
+      "documentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": true,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:51:01.5951657Z"
+      }
+    }
+  }
+}

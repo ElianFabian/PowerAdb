@@ -1,0 +1,11 @@
+PccSandboxManager commands:
+  help
+    Print this help text.
+  add-allowed-package PACKAGE
+    Add a package to the list of allowed PCC packages for testing.
+  remove-allowed-package PACKAGE
+    Remove a package from the list of allowed PCC packages for testing.
+  enable-trust-instrumented-clients
+    Temporarily consider instrumented clients as trusted.
+  disable-trust-instrumented-clients
+    Stop considering instrumented clients as trusted.

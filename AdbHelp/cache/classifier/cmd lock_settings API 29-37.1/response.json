@@ -1,0 +1,74 @@
+{
+  "requestId": "b18e7a3c2d015ba5fdff364ef2b2aa5ceb7d6fddff46ea26f2aa1484a2de7d1d",
+  "classifications": [
+    {
+      "diffId": "dc47d84c5d7745d78b4a0a4238b80351cfda32862acd3160c249578961f3e8fa",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Lock settings adds remove-cache for a managed profile's cached unified challenge.",
+      "evidenceLines": [
+        "+",
+        "+  remove-cache [--user USER_ID]",
+        "+    Removes cached unified challenge for the managed profile."
+      ]
+    },
+    {
+      "diffId": "2d8945b7fc3ddc70e9f9c8cefae8be60d40a07a32210661d92da3037961c3492",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Lock settings renames set-pin to set-password and adds a resume-on-reboot provider setting.",
+      "evidenceLines": [
+        "-  set-pin [--old <CREDENTIAL>] [--user USER_ID] <PASSWORD>",
+        "+  set-password [--old <CREDENTIAL>] [--user USER_ID] <PASSWORD>",
+        "+",
+        "+  set-resume-on-reboot-provider-package <package_name>"
+      ]
+    },
+    {
+      "diffId": "ca4fd6925def1f51844fe72e9ed6c24d9dfbdaba2599c598d119e7f2b355c1af",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Lock settings adds require-strong-auth with a user and reason operand.",
+      "evidenceLines": [
+        "+",
+        "+  require-strong-auth [--user USER_ID] <reason>",
+        "+    Requires the strong authentication. The current supported reasons: STRONG_AUTH_REQUIRED_AFTER_USER_LOCKDOWN."
+      ]
+    },
+    {
+      "diffId": "2142c10ba9dad18e1b331db6867b044e117038a5d4f04754749e56dbfc3fbc64",
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "needsReview": false,
+      "evidence": "Lock settings removes both documented sp forms for querying and setting synthetic-password state.",
+      "evidenceLines": [
+        "-  sp [--old <CREDENTIAL>] [--user USER_ID]",
+        "-    Gets whether synthetic password is enabled.",
+        "-",
+        "-  sp [--old <CREDENTIAL>] [--user USER_ID] <1|0>"
+      ]
+    },
+    {
+      "diffId": "b29771176042251def1717ca0eeef8c8234bec93fac4c2d2eb9905e1c1a5e69f",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Lock settings changes when credentials are required and removes --old from get-disabled and set-disabled while clarifying secure lock behavior.",
+      "evidenceLines": [
+        "-NOTE: when lock screen is set, all commands require the --old <CREDENTIAL> argument.",
+        "+NOTE: when a secure lock screen is set, most commands require the",
+        "+--old <CREDENTIAL> option.",
+        "-  get-disabled [--old <CREDENTIAL>] [--user USER_ID]"
+      ]
+    },
+    {
+      "diffId": "9b84b4884de4c07adc4abd193d017309015e3984356a5f60e18ca5f5486e5b66",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Lock settings adds is-user-secure with an optional user selector.",
+      "evidenceLines": [
+        "+",
+        "+  is-user-secure [--user USER_ID]",
+        "+    Checks if the given user (or current user, when not specified) has a secure lock screen."
+      ]
+    }
+  ]
+}

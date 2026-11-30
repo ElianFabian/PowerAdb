@@ -1,0 +1,17 @@
+{
+  "requestId": "8dcec3e095483db7f9ee440459bab95c2e95a8b96f27251f03c7496772f5b025",
+  "classifications": [
+    {
+      "diffId": "fd0d017fd4a9fce4b45392dd668977ad57bba40ce639391d65ce93c07686826e",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Package manager removes the documented -w install flag while adding cache-only clearing and permission-flag operations.",
+      "evidenceLines": [
+        "-  install [-rtfdgw] [-i PACKAGE] [--user USER_ID|all|current]",
+        "+  install [-rtfdg] [-i PACKAGE] [--user USER_ID|all|current]",
+        "-  clear [--user USER_ID] PACKAGE",
+        "+  clear [--user USER_ID] [--cache-only] PACKAGE"
+      ]
+    }
+  ]
+}

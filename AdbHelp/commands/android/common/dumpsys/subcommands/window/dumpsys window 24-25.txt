@@ -1,0 +1,18 @@
+Window manager dump options:
+  [-a] [-h] [cmd] ...
+  cmd may be one of:
+    l[astanr]: last ANR information
+    p[policy]: policy state
+    a[animator]: animator state
+    s[essions]: active sessions
+    surfaces: active surfaces (debugging enabled only)
+    d[isplays]: active display contents
+    t[okens]: token list
+    w[indows]: window list
+  cmd may also be a NAME to dump windows.  NAME may
+    be a partial substring in a window name, a
+    Window hex object identifier, or
+    "all" for all windows, or
+    "visible" for the visible windows.
+    "visible-apps" for the visible app windows.
+  -a: include all available server state.

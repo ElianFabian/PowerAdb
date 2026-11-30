@@ -1,0 +1,41 @@
+Package manager dump options:
+  [-h] [-f] [--checkin] [--all-components] [cmd] ...
+    --checkin: dump for a checkin
+    -f: print details of intent filters
+    -h: print this help
+    --proto: dump data to proto
+    --all-components: include all component names in package dump
+    --include-apex: includes the apex packages in package dump
+  cmd may be one of:
+    apex: list active APEXes and APEX session state
+    l[ibraries]: list known shared libraries
+    f[eatures]: list device features
+    k[eysets]: print known keysets
+    r[esolvers] [activity|service|receiver|content]: dump intent resolvers
+    perm[issions]: dump permissions
+    permission [name ...]: dump declaration and use of given permission
+    pref[erred]: print preferred package settings
+    preferred-xml [--full]: print preferred package settings as xml
+    prov[iders]: dump content providers
+    p[ackages]: dump installed packages
+    q[ueries]: dump app queryability calculations
+    s[hared-users] [noperm]: dump shared user IDs
+    m[essages]: print collected runtime messages
+    v[erifiers]: print package verifier info
+    d[omain-preferred-apps]: print domains preferred apps
+    i[ntent-filter-verifiers]|ifv: print intent filter verifier info
+    t[imeouts]: print read timeouts for known digesters
+    version: print database version info
+    write: write current settings now
+    installs: details about install sessions
+    check-permission <permission> <package> [<user>]: does pkg hold perm?
+    dexopt: dump dexopt state
+    compiler-stats: dump compiler statistics
+    service-permissions: dump permissions required by services
+    snapshot [--full|--brief]: dump snapshot statistics
+    protected-broadcasts: print list of protected broadcast actions
+    known-packages: dump known packages
+    changes: dump the packages that have been changed
+    frozen: dump the frozen packages
+    volumes: dump the loaded volumes
+    <package.name>: info about given package

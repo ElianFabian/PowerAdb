@@ -1,0 +1,16 @@
+{
+  "requestId": "f4fc824973ed3254b168dbb6fb30e354e6feaab143ea96d5eecd28bb2b0e121b",
+  "classifications": [
+    {
+      "diffId": "b1f4b1a6b5787f2dfa690b95bde1ddb698cde6802fd68f44bd03ca7b63c0ebc3",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The transparency service help adds old-hash and header controls to info operations and introduces mobile-bundle app details.",
+      "evidenceLines": [
+        "-    get apex_info [-v]",
+        "+  get apex_info [-o] [-v] [--no-headers]",
+        "+  get mba_info [-o] [-v] [-l] [--no-headers] [--preloads-only]"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: chcon [-hRv] CONTEXT FILE...
+
+Change the SELinux security context of listed file[s].
+
+-h	Change symlinks instead of what they point to
+-R	Recurse into subdirectories
+-v	Verbose

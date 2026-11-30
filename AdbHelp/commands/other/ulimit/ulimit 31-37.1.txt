@@ -1,0 +1,1 @@
+usage: ulimit [-acdefHilmnpqrSstvx] [value]

@@ -1,0 +1,65 @@
+{
+  "requestId": "447caa11d59fb82e73805aea6b0e4cd457a9b6c71a938a8092a9904067fb9e04",
+  "classifications": [
+    {
+      "diffId": "afd5ce026491b4b2519c13763434deae63c486386e5d729800477cc06e77313e",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds connect-network <ssid> open|owe|wpa2|wpa3 [<passphrase>] [-m] [-d] [-b <bssid>] [-r auto|none|persistent|non_persistent]; -h - Mark the network hidden..",
+      "evidenceLines": [
+        "+  connect-network <ssid> open|owe|wpa2|wpa3 [<passphrase>] [-m] [-d] [-b <bssid>] [-r auto|none|persistent|non_persistent]",
+        "+    -h - Mark the network hidden."
+      ]
+    },
+    {
+      "diffId": "673f9c66cfd2908bc366bd0f13c1ba4f78935525f95c3fd71665a3a35a6b56c1",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes connect-network <ssid> open|owe|wpa2|wpa3 [<passphrase>] [-m] [-d] [-b <bssid>] [-r auto|none|persistent|non_persistent]; remove-suggestion <ssid> [-l].",
+      "evidenceLines": [
+        "-  connect-network <ssid> open|owe|wpa2|wpa3 [<passphrase>] [-m] [-d] [-b <bssid>] [-r auto|none|persistent|non_persistent]",
+        "+  remove-suggestion <ssid> [-l]"
+      ]
+    },
+    {
+      "diffId": "c9d1471e5073dee3ec7a07ac8ef36de0e35d304eba8a7cd112d4b207c3fc6d92",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes set-verbose-logging enabled|disabled; connect-network <ssid> open|owe|wpa2|wpa3|wep [<passphrase>] [-x] [-m] [-d] [-b <bssid>] [-r auto|none|persistent|non_pe.",
+      "evidenceLines": [
+        "-  set-verbose-logging enabled|disabled",
+        "+  connect-network <ssid> open|owe|wpa2|wpa3|wep [<passphrase>] [-x] [-m] [-d] [-b <bssid>] [-r auto|none|persistent|non_persistent]"
+      ]
+    },
+    {
+      "diffId": "36852a2f18fda29c6c2c76dcae5420c55f1c9599086006a0c55fb7b524a39c58",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes launch-dialog-p2p-invitation-sent <device_name> <pin> [-i <display_id>]; launch-dialog-p2p-invitation-sent <device_name> [-d <pin>] [-i <display_id>].",
+      "evidenceLines": [
+        "-  launch-dialog-p2p-invitation-sent <device_name> <pin> [-i <display_id>]",
+        "+  launch-dialog-p2p-invitation-sent <device_name> [-d <pin>] [-i <display_id>]"
+      ]
+    },
+    {
+      "diffId": "5a0b67b5144988d2074611f91513252f5cb52de2671243681fdb609139bb11c2",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes launch-dialog-simple [-t <title>] [-m <message>] [-l <url> <url_start> <url_end>] [-y <positive_button_text>] [-n <negat; launch-dialog-simple [-t <title>] [-m <message>] [-l <url> <url_start> <url_end>] [-i <label1> <content1> ... <labelN> <.",
+      "evidenceLines": [
+        "-  launch-dialog-simple [-t <title>] [-m <message>] [-l <url> <url_start> <url_end>] [-y <positive_button_text>] [-n <negative_button_text>] [-x <neutral_button_text>] [-c <timeout_millis>]",
+        "+  launch-dialog-simple [-t <title>] [-m <message>] [-l <url> <url_start> <url_end>] [-i <label1> <content1> ... <labelN> <contentN>] [-y <positive_button_text>] [-n <negative_button_text>] [-x <neutral_button_text>] [-c <timeout_millis>]"
+      ]
+    },
+    {
+      "diffId": "b8f32feb860d820ace06e562323273bc57512625ce39f7f797a2da58007e9130",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes launch-dialog-simple [-t <title>] [-m <message>] [-l <url> <url_start> <url_end>] [-i <label1> <content1> ... <labelN> <; launch-dialog-simple [-t <title>] [-m <message>] [-l <url> <url_start> <url_end>] [-i <label1> <content1> ... <labelN> <.",
+      "evidenceLines": [
+        "-  launch-dialog-simple [-t <title>] [-m <message>] [-l <url> <url_start> <url_end>] [-i <label1> <content1> ... <labelN> <contentN>] [-y <positive_button_text>] [-n <negative_button_text>] [-x <neutral_button_text>] [-c <timeout_millis>]",
+        "+  launch-dialog-simple [-t <title>] [-m <message>] [-l <url> <url_start> <url_end>] [-i <label1> <content1> ... <labelN> <contentN>] [-y <positive_button_text>] [-n <negative_button_text>] [-x <neutral_button_text>] [-b <positive_button_id>] [-c <timeout_millis>]"
+      ]
+    }
+  ]
+}

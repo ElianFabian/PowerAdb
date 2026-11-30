@@ -1,0 +1,17 @@
+{
+  "requestId": "97467cefa31b9a09daa0ce5c5342d7d5729b9b97606d0ddf0b099bc5575a7506",
+  "classifications": [
+    {
+      "diffId": "1443d2146319ee4db3212b5cc5ea0b4cca29253b1cc374f47b858965cbca56a9",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Fingerprint adds virtual sensor fingerdown and re-enrollment notification commands.",
+      "evidenceLines": [
+        "+  fingerdown",
+        "+      Simulate finger down event (virtualized sensors only).",
+        "+  notification",
+        "+     Sends a Fingerprint re-enrollment notification"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: getfattr [-d] [-h] [-n NAME] FILE...
+
+Read POSIX extended attributes.
+
+-d	Show values as well as names
+-h	Do not dereference symbolic links
+-n	Show only attributes with the given name
+--only-values	Don't show names

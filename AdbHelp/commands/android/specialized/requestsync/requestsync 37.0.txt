@@ -1,0 +1,41 @@
+Usage:
+
+  requestsync [options]
+    With no options, a sync will be requested for all account and all sync
+    authorities with no extras.
+    Basic options:
+       -h|--help: Display this message
+       -n|--account-name <ACCOUNT-NAME>
+       -t|--account-type <ACCOUNT-TYPE>
+       -a|--authority <AUTHORITY>
+    App-standby related options
+
+       -f|--foreground (defeat app-standby job throttling, but not battery saver)
+       -F|--top (defeat app-standby job throttling and battery saver)
+    ContentResolver extra options:
+      --is|--ignore-settings: Add SYNC_EXTRAS_IGNORE_SETTINGS
+      --ib|--ignore-backoff: Add SYNC_EXTRAS_IGNORE_BACKOFF
+      --dd|--discard-deletions: Add SYNC_EXTRAS_DISCARD_LOCAL_DELETIONS
+      --nr|--no-retry: Add SYNC_EXTRAS_DO_NOT_RETRY
+      --ex|--expedited: Add SYNC_EXTRAS_EXPEDITED
+      -i|--initialize: Add SYNC_EXTRAS_INITIALIZE
+      --m|--manual: Add SYNC_EXTRAS_MANUAL
+      --od|--override-deletions: Add SYNC_EXTRAS_OVERRIDE_TOO_MANY_DELETIONS
+      -u|--upload-only: Add SYNC_EXTRAS_UPLOAD
+      --rc|--require-charging: Add SYNC_EXTRAS_REQUIRE_CHARGING
+    Custom extra options:
+      -e|--es|--extra-string <KEY> <VALUE>
+      --esn|--extra-string-null <KEY>
+      --ei|--extra-int <KEY> <VALUE>
+      --el|--extra-long <KEY> <VALUE>
+      --ef|--extra-float <KEY> <VALUE>
+      --ed|--extra-double <KEY> <VALUE>
+      --ez|--extra-bool <KEY> <VALUE>
+
+  requestsync add-periodic INTERVAL-SECOND [options]
+  requestsync remove-periodic [options]
+    Mandatory options:
+      -n|--account-name <ACCOUNT-NAME>
+      -t|--account-type <ACCOUNT-TYPE>
+      -a|--authority <AUTHORITY>
+    Also takes the above extra options.

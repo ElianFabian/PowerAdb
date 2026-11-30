@@ -1,0 +1,5 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: getenforce
+
+Shows whether SELinux is disabled, enforcing, or permissive.

@@ -1,0 +1,3 @@
+'dumpsys backup' optional arguments:
+  -h       : this help text
+  a[gents] : dump information about defined backup agents

@@ -1,0 +1,18 @@
+usage: incident OPTIONS [SECTION...]
+
+Takes an incident report.
+
+OPTIONS
+  -l           list available sections
+  -p           privacy spec, LOCAL, EXPLICIT or AUTOMATIC. Default AUTOMATIC.
+  -r REASON    human readable description of why the report is taken.
+  -z           gzip the incident report, i.e. pipe the output through gzip.
+
+and one of these destinations:
+  -b           (default) print the report to stdout (in proto format)
+  -d           send the report into dropbox
+  -u           print a full report to stdout for dumpstate to zip as a bug
+               report. SECTION is ignored. Should only be called by dumpstate.
+  -s PKG/CLS   send broadcast to the broadcast receiver.
+
+  SECTION     the field numbers of the incident report fields to include

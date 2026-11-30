@@ -1,0 +1,70 @@
+{
+  "requestId": "6ae9441434051cc7048cfcaf91b81e33b7288dd503893933972f19ae66359fec",
+  "classifications": [
+    {
+      "diffId": "0c43088f7270d1599c6a313c1260eba27c4c7943673ef1457f29a1793325937e",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The companion-device manager adds association-cache maintenance and device-appearance simulation commands.",
+      "evidenceLines": [
+        "+  clear-association-memory-cache",
+        "+  simulate-device-appeared ASSOCIATION_ID",
+        "+  simulate-device-disappeared ASSOCIATION_ID"
+      ]
+    },
+    {
+      "diffId": "ada194b48de54dff96b7a362b03b6fa85daa3a526298fca4d1c231a812644a75",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds create-emulated-transport for testing.",
+      "evidenceLines": [
+        "+  create-emulated-transport <ASSOCIATION_ID>"
+      ]
+    },
+    {
+      "diffId": "d0b8c1003bd5f117ec572036f7e24599cec23ad9919aa77ace4b99bbf50fae30",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "associate gains a device-profile operand and the cleanup property is renamed, alongside new association, backup, and permission-sync commands.",
+      "evidenceLines": [
+        "-  associate USER_ID PACKAGE MAC_ADDRESS",
+        "+  associate USER_ID PACKAGE MAC_ADDRESS [DEVICE_PROFILE]",
+        "-      \"debug.cdm.cdmservice.cleanup_time_window\" system property)."
+      ]
+    },
+    {
+      "diffId": "0e7eaa03051f2c21109451443dee9594a57669b8017adb6a5a0f66ea11ffbd98",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "associate gains self-managed selection and the help adds simulated device events, UUID presence observers, and lock-state callbacks.",
+      "evidenceLines": [
+        "+  associate USER_ID PACKAGE MAC_ADDRESS [DEVICE_PROFILE] [SELF_MANAGED]",
+        "+  simulate-device-event ASSOCIATION_ID EVENT",
+        "+  simulate-device-uuid-event UUID PACKAGE USERID EVENT"
+      ]
+    },
+    {
+      "diffId": "cf0180765b7599232eff60a5e28fbec0d2e4d1a64a9aca8e763c593c5a682f95",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds local metadata set, get, and clear operations.",
+      "evidenceLines": [
+        "+  set-local-metadata <USER_ID> <FEATURE_KEY> <KEY> <VALUE>",
+        "+  get-local-metadata <USER_ID> <FEATURE_KEY> <KEY>",
+        "+  clear-local-metadata <USER_ID>"
+      ]
+    },
+    {
+      "diffId": "fa13514883af6ed79ccb4d7ff166218146ee65c40089f3b382aefcd56d158745",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Association creation and removal switch from positional MAC/profile/self-managed operands to named options, and extra permissions and AI-agent support are added.",
+      "evidenceLines": [
+        "-  associate USER_ID PACKAGE MAC_ADDRESS [DEVICE_PROFILE] [SELF_MANAGED]",
+        "+  associate USER_ID PACKAGE",
+        "+    --extra-permissions [PERMISSIONS]",
+        "-  disassociate USER_ID PACKAGE MAC_ADDRESS"
+      ]
+    }
+  ]
+}

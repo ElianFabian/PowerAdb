@@ -1,0 +1,14 @@
+Virtual Device Manager (virtualdevice) commands:
+  help
+      Print this help text.
+  create-device NAME [--owner-uid UID] [--owner-package PACKAGE]
+      Creates a new virtual device and outputs its ID. Requires the device to
+      have insecure keyguard.
+  create-display DEVICE_ID
+      Creates a new trusted virtual display for the virtual device with the
+      given DEVICE_ID and outputs the ID of the new display. The device must
+      have been created with the create-device command and requires the
+      device to have insecure keyguard.
+  close-device DEVICE_ID
+      Closes an existing virtual device with the given DEVICE_ID. The device
+      must have been created with the create-device command.

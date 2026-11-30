@@ -1,0 +1,8 @@
+usage: lsof [-lt] [-p PID1,PID2,...] [NAME]...
+
+Lists open files. If names are given on the command line, only
+those files will be shown.
+
+-l	list uids numerically
+-p	for given comma-separated pids only (default all pids)
+-t	terse (pid only) output

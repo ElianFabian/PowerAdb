@@ -1,0 +1,10 @@
+Toybox 0.8.11-android multicall binary (see toybox --help)
+
+usage: file [-bhLs] [FILE...]
+
+Examine the given files and describe their content types.
+
+-b	Brief (no filename)
+-h	Don't follow symlinks (default)
+-L	Follow symlinks
+-s	Show block/char device contents

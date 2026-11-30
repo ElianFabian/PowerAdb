@@ -1,0 +1,19 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: getopt [-aTu] [-lo OPTIONS] [-n NAME] [OPTIONS] ARG...
+
+Outputs command line with recognized OPTIONS character arguments moved to
+front, then "--", then non-option arguments. Returns 1 if unknown options.
+OPTIONS followed by : take an argument, or :: for optional arguments (which
+must be attached, ala -xblah or --long=blah).
+
+-a	Allow long options starting with a single -
+-l	Long OPTIONS (repeated or comma separated)
+-n	Command NAME for error messages
+-o	Short OPTIONS (instead of using first argument)
+-T	Test whether this is a modern getopt
+-u	Unquoted output (default if no other options set)
+
+Example:
+  $ getopt -l long:,arg:: abc command --long -b there --arg
+  --long '-b' --arg '' -- 'command' 'there'

@@ -1,0 +1,15 @@
+{
+  "requestId": "811dbe9dab647815336a52015366eae889fc6c5224e7abc9d8b2e0f2e990084d",
+  "classifications": [
+    {
+      "diffId": "b6df0b9988d86c5e992ec4c8fab995d6a88633133b10f0c0e828e3c31bf718e6",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds set-service-enabled Sets the enabled state of the service..; clear-feature-enabled-map clears the cached featureEnabled map..",
+      "evidenceLines": [
+        "+  set-service-enabled Sets the enabled state of the service..",
+        "+  clear-feature-enabled-map clears the cached featureEnabled map."
+      ]
+    }
+  ]
+}

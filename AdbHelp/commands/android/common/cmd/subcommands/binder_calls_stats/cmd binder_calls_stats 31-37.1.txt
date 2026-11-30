@@ -1,0 +1,8 @@
+binder_calls_stats commands:
+  --reset: Reset stats
+  --enable: Enable tracking binder calls
+  --disable: Disables tracking binder calls
+  --no-sampling: Tracks all calls
+  --enable-detailed-tracking: Enables detailed tracking
+  --disable-detailed-tracking: Disables detailed tracking
+  --work-source-uid <UID>: Track all binder calls from the UID

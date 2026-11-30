@@ -1,0 +1,3 @@
+usage: logname
+
+Print the current user name.

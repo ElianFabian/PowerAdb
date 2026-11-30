@@ -1,0 +1,9 @@
+usage: pgrep [-cL] [-d DELIM] [-L SIGNAL] [PATTERN]
+
+Search for process(es). PATTERN is an extended regular expression checked
+against command names.
+
+-c	Show only count of matches
+-d	Use DELIM instead of newline
+-L	Send SIGNAL instead of printing name
+-l	Show command name

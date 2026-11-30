@@ -1,0 +1,15 @@
+Toybox 0.8.11-android multicall binary (see toybox --help)
+
+usage: realpath [-LPemqsz] [--relative-base DIR] [-R DIR] FILE...
+
+Display the canonical absolute pathname
+
+-R Show ../path relative to DIR (--relative-to)
+-L Logical path (resolve .. before symlinks)
+-P Physical path (default)
+-e Canonical path to existing entry (fail if missing)
+-m Ignore missing entries, show where it would be
+-q Quiet (no error messages)
+-s Don't expand symlinks
+-z NUL instead of newline
+--relative-base  If path under DIR trim off prefix

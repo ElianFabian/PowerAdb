@@ -1,0 +1,23 @@
+AppFunctionManagerService commands:
+  help
+    Prints this help text.
+
+  list-app-functions [--user <USER_ID>]
+    Lists all app functions for a specified user in JSON.
+    --user <USER_ID> (optional): The user ID to list functions for. Defaults to the current user.
+
+  execute-app-function --package <PACKAGE_NAME> --function <FUNCTION_ID> --parameters <PARAMETERS_JSON> [--user <USER_ID>][--timeout-duration <SECONDS>] [--brief-yaml]
+    Executes an app function for the given package with the provided parameters  and returns the result as a JSON string
+    --package <PACKAGE_NAME>: The target package name.
+    --function <FUNCTION_ID>: The ID of the app function to execute.
+    --parameters <PARAMETERS_JSON>: JSON string containing the parameters for the function.
+    --user <USER_ID> (optional): The user ID to execute the function under. Defaults to the current user.
+    --timeout-duration <SECONDS> (optional): The timeout for the function execution in seconds. Defaults to 30 seconds.
+    --brief-yaml (optional): Prints a concise yaml output.
+
+  set-enabled --package <PACKAGE_NAME> --function <FUNCTION_ID> --state <enable|disable> [--user <USER_ID>]
+    Enables or disables an app function for the specified package.
+    --package <PACKAGE_NAME>: The target package name.
+    --function <FUNCTION_ID>: The ID of the app function.
+    --state <enable|disable|default>: The desired enabled state.
+    --user <USER_ID> (optional): The user ID under which to set the function state. Defaults to the current user.

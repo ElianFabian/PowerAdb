@@ -1,0 +1,17 @@
+{
+  "requestId": "654a9a0e13eabbd28be75ef27d0fe654b3e6b43d2a983589559cc55ff6d341fa",
+  "classifications": [
+    {
+      "diffId": "2a44681ede396baa91cf105621b766047bf5d439878f1f03fa00d11213ac2e0a",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Time detector adds automatic detection controls, time suggestions, current-state queries, and test-state commands.",
+      "evidenceLines": [
+        "+  set_auto_detection_enabled true|false",
+        "+    Sets the automatic time detection setting.",
+        "+",
+        "+  suggest_manual_time <manual suggestion opts>"
+      ]
+    }
+  ]
+}

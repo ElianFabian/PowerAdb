@@ -1,0 +1,8 @@
+Toybox 0.8.6-android multicall binary (see toybox --help)
+
+usage: mknod [-m MODE] NAME TYPE [MAJOR MINOR]
+
+Create a special file NAME with a given type. TYPE is b for block device,
+c or u for character device, p for named pipe (which ignores MAJOR/MINOR).
+
+-m	Mode (file permissions) of new device, in octal or u+x format

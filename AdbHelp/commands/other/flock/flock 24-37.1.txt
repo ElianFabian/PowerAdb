@@ -1,0 +1,10 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: flock [-sxun] fd
+
+Manage advisory file locks.
+
+-s	Shared lock
+-x	Exclusive lock (default)
+-u	Unlock
+-n	Non-blocking: fail rather than wait for the lock

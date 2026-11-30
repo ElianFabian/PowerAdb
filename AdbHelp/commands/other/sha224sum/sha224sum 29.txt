@@ -1,0 +1,9 @@
+usage: sha?sum [-bcs] [FILE]...
+
+Calculate sha hash for each input file, reading from stdin if none. Output
+one hash (40 hex digits for sha1, 56 for sha224, 64 for sha256, 96 for sha384,
+and 128 for sha512) for each input file, followed by filename.
+
+-b	Brief (hash only, no filename)
+-c	Check each line of each FILE is the same hash+filename we'd output
+-s	No output, exit status 0 if all hashes match, 1 otherwise

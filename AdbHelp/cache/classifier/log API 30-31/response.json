@@ -1,0 +1,14 @@
+{
+  "requestId": "5dbadb2fa6c96ca64e2b0f883ebbf401418b6d1b8140c85aee01cd285e9f0f65",
+  "classifications": [
+    {
+      "diffId": "9055a6492e2dc3b5617e4708aff9e6a2532363903fa16fbff928645650b45264",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only a Toybox version banner is added; the log command usage and description are unchanged.",
+      "evidenceLines": [
+        "+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)"
+      ]
+    }
+  ]
+}

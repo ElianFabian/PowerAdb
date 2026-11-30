@@ -1,0 +1,12 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: uclampset [-m MIN] [-M MAX] {-p PID | COMMAND...}
+
+Set or query process utilization limits ranging from 0 to 1024, or -1 to
+reset to system default. With no arguments, prints current values.
+
+-m MIN      Reserve at least this much CPU utilization for task
+-M MAX      Limit task to at most this much CPU utilization
+-p PID	Apply to PID rather than new COMMAND
+-R	Reset child processes to default values on fork
+-a	Apply to all threads for the given PID

@@ -1,0 +1,16 @@
+{
+  "requestId": "894a9e7271811d620db5841e200f2f2b83be9e89b75dce111d99978d31eda944",
+  "classifications": [
+    {
+      "diffId": "240670afead7cee6c261a9842f347749a6d68504ad4091d949e826cde909532a",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds -o to report the userspace type.",
+      "evidenceLines": [
+        "+usage: uname [-asnrvmo]",
+        "+-o\tUserspace type"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

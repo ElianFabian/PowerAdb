@@ -1,0 +1,11 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: hostname [-bdsf] [-F FILENAME] [newname]
+
+Get/set the current hostname.
+
+-b	Set hostname to 'localhost' if otherwise unset
+-d	Show DNS domain name (no host)
+-f	Show fully-qualified name (host+domain, FQDN)
+-F	Set hostname to contents of FILENAME
+-s	Show short host name (no domain)

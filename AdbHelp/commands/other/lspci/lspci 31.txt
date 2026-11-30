@@ -1,0 +1,9 @@
+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)
+
+usage: lspci [-ekm]
+
+List PCI devices.
+
+-e	Print all 6 digits in class
+-k	Print kernel driver
+-m	Machine readable format

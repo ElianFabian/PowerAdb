@@ -1,0 +1,17 @@
+{
+  "requestId": "d6992fdbc8139e5d1d8675395ed33c98ae59feb9f9a8e34d6ba588d4df03cef4",
+  "classifications": [
+    {
+      "diffId": "f6dccce06237b56d601d37c17c021425ca00b32064751a822fd4926d033ce176",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The new help documents output delimiters and memory/cache tuning options, while adding -ascii; this is a substantive expansion of sqlite3 options.",
+      "evidenceLines": [
+        "+   -ascii               set output mode to 'ascii'",
+        "+   -lookaside SIZE N    use N entries of SZ bytes for lookaside memory",
+        "+   -mmap N              default mmap size set to N"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

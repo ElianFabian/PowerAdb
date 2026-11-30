@@ -1,0 +1,21 @@
+Usage: procrank [ -W ] [ -v | -r | -p | -u | -s | -h ] [-d PID]
+    -v  Sort by VSS.
+    -r  Sort by RSS.
+    -p  Sort by PSS.
+    -u  Sort by USS.
+    -s  Sort by swap.
+        (Default sort order is PSS.)
+        Note:
+        - Swap is the total amount of uncompressed swap memory.
+        - PSwap is uncompressed PSS in swap memory
+        - USwap is uncompressed exclusive memory in swap
+        - ZSwap is the actual memory cost of swap in ZRAM.
+    -R  Reverse sort order (default is descending).
+    -c  Only show cached (storage backed) pages
+    -C  Only show non-cached (ram/swap backed) pages
+    -k  Only show pages collapsed by KSM
+    -w  Display statistics for working set only.
+    -W  Reset working set of processes.
+    -o  Show and sort by oom score against lowmemorykiller thresholds.
+    -d  Filter to descendants of specified process (can be repeated)
+    -h  Display this help screen.

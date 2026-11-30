@@ -1,0 +1,224 @@
+{
+  "description": "Native API 24 captures from the authorized svc/cmd pilot; registration is a complete cmd -l query. No device is needed to replay them.",
+  "apiLevel": "24",
+  "nativeRun": "20261112T145544719Z-82a48d88",
+  "registrationAttempt": {
+    "arguments": [
+      "shell",
+      "cmd",
+      "-l"
+    ],
+    "helpSwitch": null,
+    "capture": {
+      "output": "Currently running services:\r\n  DockObserver\r\n  SurfaceFlinger\r\n  accessibility\r\n  account\r\n  activity\r\n  alarm\r\n  android.hardware.fingerprint.IFingerprintDaemon\r\n  android.security.keystore\r\n  appops\r\n  appwidget\r\n  assetatlas\r\n  audio\r\n  backup\r\n  battery\r\n  batteryproperties\r\n  batterystats\r\n  carrier_config\r\n  clipboard\r\n  commontime_management\r\n  connectivity\r\n  connectivity_metrics_logger\r\n  consumer_ir\r\n  content\r\n  contexthub_service\r\n  country_detector\r\n  cpuinfo\r\n  dbinfo\r\n  device_policy\r\n  deviceidle\r\n  devicestoragemonitor\r\n  diskstats\r\n  display\r\n  dns_listener\r\n  dreams\r\n  drm.drmManager\r\n  dropbox\r\n  fingerprint\r\n  gfxinfo\r\n  gpu\r\n  graphicsstats\r\n  hardware_properties\r\n  imms\r\n  input\r\n  input_method\r\n  iphonesubinfo\r\n  isms\r\n  isub\r\n  jobscheduler\r\n  launcherapps\r\n  location\r\n  lock_settings\r\n  media.audio_flinger\r\n  media.audio_policy\r\n  media.camera\r\n  media.camera.proxy\r\n  media.codec\r\n  media.drm\r\n  media.extractor\r\n  media.player\r\n  media.radio\r\n  media.resource_manager\r\n  media.sound_trigger_hw\r\n  media_projection\r\n  media_router\r\n  media_session\r\n  meminfo\r\n  midi\r\n  mount\r\n  netpolicy\r\n  netstats\r\n  network_management\r\n  network_score\r\n  network_time_update_service\r\n  notification\r\n  otadexopt\r\n  package\r\n  permission\r\n  phone\r\n  pinner\r\n  power\r\n  print\r\n  processinfo\r\n  procstats\r\n  recovery\r\n  restrictions\r\n  rttmanager\r\n  samplingprofiler\r\n  scheduling_policy\r\n  search\r\n  sensorservice\r\n  serial\r\n  servicediscovery\r\n  shortcut\r\n  simphonebook\r\n  soundtrigger\r\n  statusbar\r\n  telecom\r\n  telephony.registry\r\n  textservices\r\n  trust\r\n  uimode\r\n  updatelock\r\n  usagestats\r\n  usb\r\n  user\r\n  vibrator\r\n  voiceinteraction\r\n  vrmanager\r\n  wallpaper\r\n  webviewupdate\r\n  wifi\r\n  wifip2p\r\n  wifiscanner\r\n  window\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 95,
+      "stopReason": "COMPLETED",
+      "bytesCaptured": 1757,
+      "sample": "",
+      "sampleDecision": "NOT_SAMPLED",
+      "sampleCharacters": 0,
+      "maxOutputBytes": 1048576,
+      "serialNumber": "emulator-5554",
+      "arguments": [
+        "shell",
+        "cmd",
+        "-l"
+      ]
+    },
+    "assessment": {
+      "contentKind": "DATA",
+      "status": "VALID_NO_HELP",
+      "hasHelp": false,
+      "normalizedText": "",
+      "switchAccepted": null,
+      "diagnostics": [],
+      "matchedHelpPatterns": [],
+      "normalizationSteps": [],
+      "rawHash": "d7cc3051bcc2bad05e4c0a49ab4e12294fccbf39a2a981a91e3e7bff29169b6b"
+    }
+  },
+  "cases": [
+    {
+      "command": "shell cmd media.extractor",
+      "attempts": [
+        {
+          "arguments": [
+            "shell",
+            "cmd",
+            "media.extractor"
+          ],
+          "helpSwitch": "",
+          "capture": {
+            "output": "",
+            "localError": "",
+            "exitCode": 0,
+            "timedOut": false,
+            "incomplete": false,
+            "durationMs": 74,
+            "stopReason": "COMPLETED",
+            "bytesCaptured": 0,
+            "sample": "",
+            "sampleDecision": "COMPLETE",
+            "sampleCharacters": 1000,
+            "maxOutputBytes": 1048576,
+            "serialNumber": "emulator-5554",
+            "arguments": [
+              "shell",
+              "cmd",
+              "media.extractor"
+            ],
+            "cacheHit": false,
+            "cacheKey": "10e8b2fef639b6d10cc2aa579434da2378a483c3fd5c44002686e82ae855ada7"
+          },
+          "assessment": {
+            "contentKind": "EMPTY",
+            "status": "UNRESOLVED",
+            "hasHelp": false,
+            "normalizedText": "",
+            "switchAccepted": null,
+            "diagnostics": [],
+            "matchedHelpPatterns": [],
+            "normalizationSteps": [],
+            "rawHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "arguments": [
+            "shell",
+            "cmd",
+            "media.extractor",
+            "help"
+          ],
+          "helpSwitch": "help",
+          "capture": {
+            "output": "",
+            "localError": "",
+            "exitCode": 0,
+            "timedOut": false,
+            "incomplete": false,
+            "durationMs": 56,
+            "stopReason": "COMPLETED",
+            "bytesCaptured": 0,
+            "sample": "",
+            "sampleDecision": "NOT_SAMPLED",
+            "sampleCharacters": 0,
+            "maxOutputBytes": 1048576,
+            "serialNumber": "emulator-5554",
+            "arguments": [
+              "shell",
+              "cmd",
+              "media.extractor",
+              "help"
+            ],
+            "cacheHit": false,
+            "cacheKey": "d17fed3b7c66b4c018f0a01f149ed1f66a67e380ee284d264fbb0b3c7041b450"
+          },
+          "assessment": {
+            "contentKind": "EMPTY",
+            "status": "UNRESOLVED",
+            "hasHelp": false,
+            "normalizedText": "",
+            "switchAccepted": null,
+            "diagnostics": [],
+            "matchedHelpPatterns": [],
+            "normalizationSteps": [],
+            "rawHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ]
+    },
+    {
+      "command": "shell cmd batteryproperties",
+      "attempts": [
+        {
+          "arguments": [
+            "shell",
+            "cmd",
+            "batteryproperties"
+          ],
+          "helpSwitch": "",
+          "capture": {
+            "output": "",
+            "localError": "",
+            "exitCode": 0,
+            "timedOut": false,
+            "incomplete": false,
+            "durationMs": 68,
+            "stopReason": "COMPLETED",
+            "bytesCaptured": 0,
+            "sample": "",
+            "sampleDecision": "COMPLETE",
+            "sampleCharacters": 1000,
+            "maxOutputBytes": 1048576,
+            "serialNumber": "emulator-5554",
+            "arguments": [
+              "shell",
+              "cmd",
+              "batteryproperties"
+            ],
+            "cacheHit": false,
+            "cacheKey": "e4ac317420ac4a8a66dad28b27ca5df5eb84b5fa4272c2649022875c92dce93e"
+          },
+          "assessment": {
+            "contentKind": "EMPTY",
+            "status": "UNRESOLVED",
+            "hasHelp": false,
+            "normalizedText": "",
+            "switchAccepted": null,
+            "diagnostics": [],
+            "matchedHelpPatterns": [],
+            "normalizationSteps": [],
+            "rawHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "arguments": [
+            "shell",
+            "cmd",
+            "batteryproperties",
+            "help"
+          ],
+          "helpSwitch": "help",
+          "capture": {
+            "output": "",
+            "localError": "",
+            "exitCode": 0,
+            "timedOut": false,
+            "incomplete": false,
+            "durationMs": 52,
+            "stopReason": "COMPLETED",
+            "bytesCaptured": 0,
+            "sample": "",
+            "sampleDecision": "NOT_SAMPLED",
+            "sampleCharacters": 0,
+            "maxOutputBytes": 1048576,
+            "serialNumber": "emulator-5554",
+            "arguments": [
+              "shell",
+              "cmd",
+              "batteryproperties",
+              "help"
+            ],
+            "cacheHit": false,
+            "cacheKey": "393e7493ba931a2338f4fa13f2a5c6a7e3133cdee3c3139e37cc153463bf6094"
+          },
+          "assessment": {
+            "contentKind": "EMPTY",
+            "status": "UNRESOLVED",
+            "hasHelp": false,
+            "normalizedText": "",
+            "switchAccepted": null,
+            "diagnostics": [],
+            "matchedHelpPatterns": [],
+            "normalizationSteps": [],
+            "rawHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+usage: paste [-s] [-d list] [file...]
+
+Replace newlines in files.
+
+-d list    list of delimiters to separate lines
+-s         process files sequentially instead of in parallel
+
+By default print corresponding lines separated by <tab>.

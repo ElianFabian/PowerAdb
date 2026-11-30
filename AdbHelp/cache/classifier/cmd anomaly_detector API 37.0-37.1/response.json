@@ -1,0 +1,17 @@
+{
+  "requestId": "54234872375ac2daff72e04b850d5200f7d38fa59a71d8791496af9c59422b51",
+  "classifications": [
+    {
+      "diffId": "a15e892319cdc573c60a21bb1c4abd77ee032f6bbd3c161c2b1f4f7f3e4bee29",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Anomaly detector adds rate-limiter enable and disable control.",
+      "evidenceLines": [
+        "+  rate-limiter <--enable | --disable>",
+        "+    Enable or disable the rate limiter for anomaly detection.",
+        "+    The argument is required and must be either --enable or --disable.",
+        "+    This setting will be reset to enabled after reboot."
+      ]
+    }
+  ]
+}

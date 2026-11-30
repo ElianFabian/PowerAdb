@@ -1,0 +1,38 @@
+Usage: dexoptanalyzer [options]...
+
+  --dex-file=<filename>: the dex file which should be analyzed.
+
+  --isa=<string>: the instruction set for which the analysis should be performed.
+
+  --compiler-filter=<string>: the target compiler filter to be used as reference
+       when deciding if the dex file needs to be optimized.
+
+  --assume-profile-changed: assumes the profile information has changed
+       when deciding if the dex file needs to be optimized.
+
+  --image=<filename>: optional, the image to be used to decide if the associated
+       oat file is up to date. Defaults to $ANDROID_ROOT/framework/boot.art.
+       Example: --image=/system/framework/boot.art
+
+  --android-data=<directory>: optional, the directory which should be used as
+       android-data. By default ANDROID_DATA env variable is used.
+
+  --downgrade: optional, if the purpose of dexopt is to downgrade the dex file
+       By default, dexopt considers upgrade case.
+
+Return code:
+  To make it easier to integrate with the internal tools this command will make
+    available its result (dexoptNeeded) as the exit/return code. i.e. it will not
+    return 0 for success and a non zero values for errors as the conventional
+    commands. The following return codes are possible:
+        kNoDexOptNeeded = 0
+        kDex2OatFromScratch = 1
+        kDex2OatForBootImageOat = 2
+        kDex2OatForFilterOat = 3
+        kDex2OatForRelocationOat = 4
+        kDex2OatForBootImageOdex = 5
+        kDex2OatForFilterOdex = 6
+        kDex2OatForRelocationOdex = 7
+        kErrorInvalidArguments = 101
+        kErrorCannotCreateRuntime = 102
+        kErrorUnknownDexOptNeeded = 103

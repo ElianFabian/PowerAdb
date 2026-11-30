@@ -1,0 +1,8 @@
+Toybox 0.8.9-android multicall binary (see toybox --help)
+
+usage: microcom [-s SPEED] [-X] DEVICE
+
+Simple serial console.
+
+-s	Set baud rate to SPEED (default 115200)
+-X	Ignore ^@ (send break) and ^] (exit)

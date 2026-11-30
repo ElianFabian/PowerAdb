@@ -1,0 +1,28 @@
+{
+  "requestId": "88e6594f2f5f7c10c22a07430bd1d02e70f7301056daba9eff77b90eff6b0d89",
+  "classifications": [
+    {
+      "diffId": "a8d2db6b38f874cb45c79e6a0e57379095bd7c7e3be89386910e336655bbff5e",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The logcat help changes the regex engine description and adds kernel to the default buffer set, alongside a revised clear behavior.",
+      "evidenceLines": [
+        "-                  where <expr> is a Perl-compatible regular expression",
+        "+                              an ECMAScript regular expression.",
+        "-                  allowed. Buffers interleaved. Default -b main,system,crash.",
+        "+                              Default -b main,system,crash,kernel."
+      ]
+    },
+    {
+      "diffId": "a226bc7351a273ca95017661f5ed55dfe0a5a82528c2f98fb0a3f2fed8f68524",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Prune documentation adds the ~1000/! rule, and logcat adds a UID filter while retaining the existing prune controls.",
+      "evidenceLines": [
+        "+                              automatic pruning for the noisiest UID as determined by the current",
+        "+                              statistics.  Special case ~1000/! represents pruning of the worst PID",
+        "+  --uid=<uids>                Only display log messages from UIDs present in the comma separate list"
+      ]
+    }
+  ]
+}

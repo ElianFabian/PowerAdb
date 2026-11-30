@@ -1,0 +1,14 @@
+Toybox 0.8.6-android multicall binary (see toybox --help)
+
+usage: i2cdetect [-aqry] BUS [FIRST LAST]
+usage: i2cdetect -F BUS
+usage: i2cdetect -l
+
+Detect i2c devices.
+
+-a	All addresses (0x00-0x7f rather than 0x03-0x77 or FIRST-LAST)
+-F	Show functionality
+-l	List available buses
+-q	Probe with SMBus Quick Write (default)
+-r	Probe with SMBus Read Byte
+-y	Answer "yes" to confirmation prompts (for script use)

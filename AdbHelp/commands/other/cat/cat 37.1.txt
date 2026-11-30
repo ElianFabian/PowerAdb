@@ -1,0 +1,12 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: cat [-etuv] [FILE...]
+
+Copy (concatenate) files to stdout.  If no files listed, copy from stdin.
+Filename "-" is a synonym for stdin.
+
+-e	Mark each newline with $
+-t	Show tabs as ^I
+-u	Copy one byte at a time (slow)
+-v	Display nonprinting characters as escape sequences with M-x for
+	high ascii characters (>127), and ^x for other nonprinting chars

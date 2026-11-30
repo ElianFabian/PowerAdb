@@ -1,0 +1,5 @@
+usage: swapon [-d] [-p priority] filename
+
+Enable swapping on a given device/file.
+
+-d	Discard freed SSD pages

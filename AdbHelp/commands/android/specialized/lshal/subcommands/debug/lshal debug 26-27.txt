@@ -1,0 +1,6 @@
+debug:
+    lshal debug <interface> [options [options [...]]]
+        Print debug information of a specified interface.
+        <inteface>: Format is `android.hardware.foo@1.0::IFoo/default`.
+            If instance name is missing `default` is used.
+        options: space separated options to IBase::debug.

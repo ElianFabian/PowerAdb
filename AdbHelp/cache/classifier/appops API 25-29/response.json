@@ -1,0 +1,41 @@
+{
+  "requestId": "d0eb7b35dc716cb23e3f4b4d2d3f27dbb00f6ced585ff435f754953bdfa733ca",
+  "classifications": [
+    {
+      "diffId": "88ae497a1940115a4cea19faaabb92a1bf283b94c23f6f4914c6c06650861d27",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "AppOps set and get now document UID as an accepted operand alongside package names.",
+      "evidenceLines": [
+        "-  set [--user <USER_ID>] <PACKAGE> <OP> <MODE>",
+        "+  set [--user <USER_ID>] <PACKAGE | UID> <OP> <MODE>",
+        "-  get [--user <USER_ID>] <PACKAGE> [<OP>]",
+        "+  get [--user <USER_ID>] <PACKAGE | UID> [<OP>]"
+      ]
+    },
+    {
+      "diffId": "367c166a69d95a06a45e5d185d423053d3845c90fadb60dbe3edc276155c8668",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "AppOps adds start and stop operations for a package or UID.",
+      "evidenceLines": [
+        "+  start [--user <USER_ID>] <PACKAGE | UID> <OP>",
+        "+    Starts a given operation for a particular application.",
+        "+  stop [--user <USER_ID>] <PACKAGE | UID> <OP>",
+        "+    Stops a given operation for a particular application."
+      ]
+    },
+    {
+      "diffId": "6a2483d272f90189575222b116eee1134ee3be9eed9139ed2543a9cabdfffa0f",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "AppOps changes set to require the --uid marker when the package operand is a UID.",
+      "evidenceLines": [
+        "-  set [--user <USER_ID>] <PACKAGE | UID> <OP> <MODE>",
+        "+  set [--user <USER_ID>] <[--uid] PACKAGE | UID> <OP> <MODE>",
+        "-    <PACKAGE> an Android package name.",
+        "+    <PACKAGE> an Android package name or its UID if prefixed by --uid"
+      ]
+    }
+  ]
+}

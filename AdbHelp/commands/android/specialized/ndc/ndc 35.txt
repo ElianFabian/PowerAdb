@@ -1,0 +1,1 @@
+Usage: ndc (<cmd> [arg ...])

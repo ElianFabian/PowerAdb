@@ -1,0 +1,15 @@
+{
+  "requestId": "70c313ad00b45224165817885c4b11378db93db57dca0eb85235737d1a649b90",
+  "classifications": [
+    {
+      "diffId": "9683138777402838b1337f00628d6f33ce7f96a02b16aa46c509a195e64e9ed3",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds an optional -u/--user argument to the post command.",
+      "evidenceLines": [
+        "+  -u|--user <user_id>"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

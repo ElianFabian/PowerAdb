@@ -1,0 +1,38 @@
+{
+  "requestId": "6e2b5b72782c2394b3536dd0817bb998a19850601cb9e603f8e400abf1c81482",
+  "classifications": [
+    {
+      "diffId": "f49b4c1768e4fc61fdf9105cc99288a45e2c6d8ee8c703478c5c4168b3cfbfdb",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The help adds broadcast, instrumentation, exit-info, and compat controls while removing two stack resize operations from the documented stack interface.",
+      "evidenceLines": [
+        "-       resize <STACK_ID> <LEFT,TOP,RIGHT,BOTTOM>",
+        "+  clear-exit-info [--user <USER_ID> | all | current] [package]",
+        "+  compat [COMMAND] [...]: sub-commands for toggling app-compat changes."
+      ]
+    },
+    {
+      "diffId": "e0b2d05bbd15a1c04df77871ffd999232f20cb9eb5c3dc2e780621e79ed85b29",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Broadcast gains async and related options, standby accepts restricted, compat gains no-kill controls, and several docked-stack and pinned-stack operations disappear.",
+      "evidenceLines": [
+        "-  broadcast [--user <USER_ID> | all | current] <INTENT>",
+        "+          [--async] <INTENT>",
+        "-       resize-docked-stack <LEFT,TOP,RIGHT,BOTTOM> [<TASK_LEFT,TASK_TOP,TASK_RIGHT,TASK_BOTTOM>]",
+        "+  memory-factor [command] [...]: sub-commands for overriding memory pressure factor"
+      ]
+    },
+    {
+      "diffId": "90c6d3c83d554204e117d77cb932189ae5996075092538b4b4908645ec548815",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds set-stop-user-on-switch and documents its boolean setting and platform reset behavior.",
+      "evidenceLines": [
+        "+  set-stop-user-on-switch [true|false]",
+        "+         Without arguments, it resets to the value defined by platform."
+      ]
+    }
+  ]
+}

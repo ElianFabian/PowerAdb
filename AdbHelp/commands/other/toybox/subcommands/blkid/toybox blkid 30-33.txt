@@ -1,0 +1,9 @@
+Toybox 0.8.6-android multicall binary (see toybox --help)
+
+usage: blkid [-s TAG] [-UL] DEV...
+
+Print type, label and UUID of filesystem on a block device or image.
+
+-U	Show UUID only (or device with that UUID)
+-L	Show LABEL only (or device with that LABEL)
+-s TAG	Only show matching tags (default all)

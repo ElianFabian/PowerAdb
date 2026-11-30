@@ -1,0 +1,46 @@
+Dump current USB state or issue command:
+  ports
+  set-port-roles <id> <source|sink|no-power> <host|device|no-data>
+  add-port <id> <ufp|dfp|dual|none>
+  connect-port <id> <ufp|dfp><?> <source|sink><?> <host|device><?>
+    (add ? suffix if mode, power role, or data role can be changed)
+  disconnect-port <id>
+  remove-port <id>
+  reset
+
+Example USB type C port role switch:
+  dumpsys usb set-port-roles "default" source device
+
+Example USB type C port simulation with full capabilities:
+  dumpsys usb add-port "matrix" dual
+  dumpsys usb connect-port "matrix" ufp? sink? device?
+  dumpsys usb ports
+  dumpsys usb disconnect-port "matrix"
+  dumpsys usb remove-port "matrix"
+  dumpsys usb reset
+
+Example USB type C port where only power role can be changed:
+  dumpsys usb add-port "matrix" dual
+  dumpsys usb connect-port "matrix" dfp source? host
+  dumpsys usb reset
+
+Example USB OTG port where id pin determines function:
+  dumpsys usb add-port "matrix" dual
+  dumpsys usb connect-port "matrix" dfp source host
+  dumpsys usb reset
+
+Example USB device-only port:
+  dumpsys usb add-port "matrix" ufp
+  dumpsys usb connect-port "matrix" ufp sink device
+  dumpsys usb reset
+
+Example simulate contaminant status:
+  dumpsys usb add-port "matrix" ufp
+  dumpsys usb set-contaminant-status "matrix" true
+  dumpsys usb set-contaminant-status "matrix" false
+
+Example USB device descriptors:
+  dumpsys usb dump-descriptors -dump-short
+  dumpsys usb dump-descriptors -dump-tree
+  dumpsys usb dump-descriptors -dump-list
+  dumpsys usb dump-descriptors -dump-raw

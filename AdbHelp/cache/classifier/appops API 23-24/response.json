@@ -1,0 +1,16 @@
+{
+  "requestId": "cf9da29830ce363fb80882b07617deba117210ed12f9205343b90f8275deb826",
+  "classifications": [
+    {
+      "diffId": "cf9dbe31c04f2a695deb0260e9b34cc36fb0279907894cd465c735298c7e0462",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The existing set, get, and reset commands remain, and the help adds query-op plus read-settings and write-settings.",
+      "evidenceLines": [
+        "+  query-op [--user <USER_ID>] <OP> [<MODE>]",
+        "+  write-settings",
+        "+  read-settings"
+      ]
+    }
+  ]
+}

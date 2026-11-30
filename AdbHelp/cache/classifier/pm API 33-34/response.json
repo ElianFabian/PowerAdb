@@ -1,0 +1,17 @@
+{
+  "requestId": "fa165cb5d6277363c44196a78338ca2e7ed19c8d135cf6c41bfdc0e7ba287517",
+  "classifications": [
+    {
+      "diffId": "fbf83a4393aec511bf338b3a3f74707c78689b63aa44836dd2001abb8d34cb11",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Package manager changes the compile interface and replaces its former mode/reason syntax with compiler-reason, filter, priority, and scope options.",
+      "evidenceLines": [
+        "-  compile [-m MODE | -r REASON] [-f] [-c] [--split SPLIT_NAME]",
+        "+  compile [-r COMPILATION_REASON] [-m COMPILER_FILTER] [-p PRIORITY] [-f]",
+        "-          [--reset] [--check-prof (true | false)] (-a | TARGET-PACKAGE)",
+        "+      [--primary-dex] [--secondary-dex] [--include-dependencies] [--full]"
+      ]
+    }
+  ]
+}

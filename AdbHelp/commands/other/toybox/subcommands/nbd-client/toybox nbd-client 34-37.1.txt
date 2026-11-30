@@ -1,0 +1,7 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: nbd-client [-ns] [-b BLKSZ] HOST PORT DEVICE
+
+-b	Block size (default 4096)
+-n	Do not daemonize
+-s	nbd swap support (lock server into memory)

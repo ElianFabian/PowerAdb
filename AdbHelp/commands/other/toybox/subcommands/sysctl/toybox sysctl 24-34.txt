@@ -1,0 +1,13 @@
+Toybox 0.8.9-android multicall binary (see toybox --help)
+
+usage: sysctl [-aAeNnqw] [-p [FILE] | KEY[=VALUE]...]
+
+Read/write system control data (under /proc/sys).
+
+-a,A	Show all values
+-e	Don't warn about unknown keys
+-N	Don't print key values
+-n	Don't print key names
+-p	Read values from FILE (default /etc/sysctl.conf)
+-q	Don't show value after write
+-w	Only write values (object to reading)

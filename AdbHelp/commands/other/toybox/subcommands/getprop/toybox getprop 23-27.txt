@@ -1,0 +1,3 @@
+usage: getprop [NAME [DEFAULT]]
+
+Gets an Android system property, or lists them all.

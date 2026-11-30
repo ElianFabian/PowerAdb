@@ -1,0 +1,161 @@
+{
+  "requestId": "a4f37eb3e46e51a7055bd11fb9499098a54c065d50f8364a1be4aa2e78619c51",
+  "classifications": [
+    {
+      "diffId": "5bd2b583d2fe8a2324e347922d15b304036fafe3c94ddaa3dbf3b282fc477c8d",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Package compile changes the documented compiler filter set and removes older filter names while introducing the newer values.",
+      "evidenceLines": [
+        "-            verify-none",
+        "-            verify-at-runtime",
+        "-            verify-profile",
+        "-            interpret-only"
+      ]
+    },
+    {
+      "diffId": "1fa50916cb07eae8a689e63463d555aaf6821a4059b6866a566fe79897983964",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Package compile adds the optional --split selector for compiling one split.",
+      "evidenceLines": [
+        "-  compile [-m MODE | -r REASON] [-f] [-c]",
+        "+  compile [-m MODE | -r REASON] [-f] [-c] [--split SPLIT_NAME]",
+        "+            inactive",
+        "+            shared"
+      ]
+    },
+    {
+      "diffId": "e5933f529f7cc2c157671046c63911d1cd3f88849a02d72c59c149552fa70c6b",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Package adds path, dump, list-features, has-feature, and related package inspection commands.",
+      "evidenceLines": [
+        "+  path [--user USER_ID] PACKAGE",
+        "+    Print the path to the .apk of the given PACKAGE.",
+        "+",
+        "+  dump PACKAGE"
+      ]
+    },
+    {
+      "diffId": "de1c7ff9ce06c1f8ff8b7468593cd2a7ceda35d43f3386fce44ec45cd70e4344",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Package adds package-list filters and query flags to activity, service, and receiver resolution commands.",
+      "evidenceLines": [
+        "-      [--uid UID] [--user USER_ID] [FILTER]",
+        "+      [--show-versioncode] [--apex-only] [--uid UID] [--user USER_ID] [FILTER]",
+        "+      -a: all known packages (but excluding APEXes)",
+        "+      --show-versioncode: also show the version code"
+      ]
+    },
+    {
+      "diffId": "7112bc3953cb56aaa3383438d0a0ca8de4b4e7343eeeaeb11af041dc46c8d740",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Package install removes existing flags and renames --instantapp to --instant while adding staged-session and user-list features.",
+      "evidenceLines": [
+        "-  list features",
+        "-    Prints all features of the system.",
+        "-",
+        "+  list features"
+      ]
+    },
+    {
+      "diffId": "ef5d9e6ed54f4a0aa2213cfb506dda43959c58448395f53174a3f640d758e158",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Package renames --wait to --staged-ready-timeout and changes its timeout wording while suspend and unsuspend now accept multiple packages.",
+      "evidenceLines": [
+        "-       [--apex] [--wait TIMEOUT]",
+        "+       [--apex] [--staged-ready-timeout TIMEOUT]",
+        "-      --wait: when performing staged install, wait TIMEOUT milliseconds",
+        "-          for pre-reboot verification to complete. If TIMEOUT is not"
+      ]
+    },
+    {
+      "diffId": "d0945a969dd0def42e871eba146f42f0b9234c1bf91d64e1ebc988a23bfd033a",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Package removes the install -w flag and changes clear semantics with cache-only, alongside added permission and dexopt operations.",
+      "evidenceLines": [
+        "-  install [-rtfdgw] [-i PACKAGE] [--user USER_ID|all|current]",
+        "+  install [-rtfdg] [-i PACKAGE] [--user USER_ID|all|current]",
+        "-  clear [--user USER_ID] PACKAGE",
+        "-    Deletes all data associated with a package."
+      ]
+    },
+    {
+      "diffId": "ed948126ac35c7bd4314d99e0eabd5202f7c46bea40d219c203a198eda3a9e6c",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Package changes the compile interface and behavior while adding options and renaming the compilation-reason and filter arguments.",
+      "evidenceLines": [
+        "-      [--show-versioncode] [--apex-only] [--uid UID] [--user USER_ID] [FILTER]",
+        "+      [--show-versioncode] [--apex-only] [--factory-only]",
+        "+      [--uid UID] [--user USER_ID] [FILTER]",
+        "+      --factory-only: only show system packages excluding updates"
+      ]
+    },
+    {
+      "diffId": "5bada8f12e3e1cede8ab6f88b1005c7e552eb34f3f1fce4632dca2ff1ec62310",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Package adds dump-package, library and user options, rollback modes, non-staged install controls, and additional install-session operations.",
+      "evidenceLines": [
+        "+  dump-package PACKAGE",
+        "+    Print package manager state associated with the given PACKAGE.",
+        "+",
+        "-  list libraries"
+      ]
+    },
+    {
+      "diffId": "d5850fb9c679208715e62cd7debc3c8f415e7f53dd22bfecb474d8504072111d",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Package adds a dependency option and changes --reset dexopt behavior for primary and secondary files.",
+      "evidenceLines": [
+        "+      --disable-auto-install-dependencies: if set, any missing shared",
+        "+          library dependencies will not be auto-installed",
+        "-         installed.",
+        "-         More specifically, it clears reference profiles, current profiles, and"
+      ]
+    },
+    {
+      "diffId": "97fa0918adccbbeb400e36ed66ba38d6ad0334c0ce9e667dfb119e7e7a840d5d",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Package adds force-verification and user-type queries while preserving get-max-users with its prior no-argument form.",
+      "evidenceLines": [
+        "+      --force-verification: if set, enable the verification for this install",
+        "-  get-max-users",
+        "+  get-max-users [--user-type USER_TYPE]",
+        "+    Returns the current maximum allowed number of users of type USER_TYPE."
+      ]
+    },
+    {
+      "diffId": "08abaf6a2a91e4f1002e5f1f529027db37d0edc73bfe02178841e66fa86edf01",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Package removes disable-auto-install-dependencies while adding speedbump and dexopt verification capabilities.",
+      "evidenceLines": [
+        "-      --disable-auto-install-dependencies: if set, any missing shared",
+        "-          library dependencies will not be auto-installed",
+        "+      speedbumps: Requires a speedbump to launch the package",
+        "+    verify-dexopt-artifacts"
+      ]
+    },
+    {
+      "diffId": "aa2e25fdd051f3f1243fd323f04e00e70cf9e49afa07dcb6eb5ef3de98fc52de",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Package adds demo, verification, and fs-verity commands while removing the documented compile -v log-tag form.",
+      "evidenceLines": [
+        "+      --allow-persistent: allow updating persistent apps on userdebug/eng builds",
+        "-  create-user [--profileOf USER_ID] [--managed] [--restricted] [--guest]",
+        "+  create-user [--profileOf USER_ID] [--managed] [--restricted] [--guest] [--demo]",
+        "+      --demo is shorthand for '--user-type android.os.usertype.full.DEMO'."
+      ]
+    }
+  ]
+}

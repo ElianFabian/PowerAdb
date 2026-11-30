@@ -1,0 +1,13 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: taskset [-ap] [mask] [PID | cmd [args...]]
+
+Launch a new task which may only run on certain processors, or change
+the processor affinity of an existing PID.
+
+Mask is a hex string where each bit represents a processor the process
+is allowed to run on. PID without a mask displays existing affinity.
+A PID of zero means the taskset process.
+
+-p	Set/get affinity of given PID instead of a new command
+-a	Set/get affinity of all threads of the PID

@@ -1,0 +1,7 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: iorenice PID [CLASS] [PRIORITY]
+
+Display or change I/O priority of existing process. CLASS can be
+"rt" for realtime, "be" for best effort, "idle" for only when idle, or
+"none" to leave it alone. PRIORITY can be 0-7 (0 is highest, default 4).

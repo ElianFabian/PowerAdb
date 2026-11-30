@@ -1,0 +1,30 @@
+Usage: ip xfrm policy { add | update } SELECTOR dir DIR [ ctx CTX ]
+        [ mark MARK [ mask MASK ] ] [ index INDEX ] [ ptype PTYPE ]
+        [ action ACTION ] [ priority PRIORITY ] [ flag FLAG-LIST ]
+        [ LIMIT-LIST ] [ TMPL-LIST ]
+Usage: ip xfrm policy { delete | get } { SELECTOR | index INDEX } dir DIR
+        [ ctx CTX ] [ mark MARK [ mask MASK ] ] [ ptype PTYPE ]
+Usage: ip xfrm policy { deleteall | list } [ SELECTOR ] [ dir DIR ]
+        [ index INDEX ] [ ptype PTYPE ] [ action ACTION ] [ priority PRIORITY ]
+        [ flag FLAG-LIST ]
+Usage: ip xfrm policy flush [ ptype PTYPE ]
+Usage: ip xfrm policy count
+Usage: ip xfrm policy set [ hthresh4 LBITS RBITS ] [ hthresh6 LBITS RBITS ]
+SELECTOR := [ src ADDR[/PLEN] ] [ dst ADDR[/PLEN] ] [ dev DEV ] [ UPSPEC ]
+UPSPEC := proto { { 6 | 17 | 132 | 33 } [ sport PORT ] [ dport PORT ] |
+                  { 1 | 58 | 135 } [ type NUMBER ] [ code NUMBER ] |
+                  47 [ key { DOTTED-QUAD | NUMBER } ] | PROTO }
+DIR := in | out | fwd
+PTYPE := main | sub
+ACTION := allow | block
+FLAG-LIST := [ FLAG-LIST ] FLAG
+FLAG := localok | icmp
+LIMIT-LIST := [ LIMIT-LIST ] limit LIMIT
+LIMIT := { time-soft | time-hard | time-use-soft | time-use-hard } SECONDS |
+         { byte-soft | byte-hard } SIZE | { packet-soft | packet-hard } COUNT
+TMPL-LIST := [ TMPL-LIST ] tmpl TMPL
+TMPL := ID [ mode MODE ] [ reqid REQID ] [ level LEVEL ]
+ID := [ src ADDR ] [ dst ADDR ] [ proto XFRM-PROTO ] [ spi SPI ]
+XFRM-PROTO := esp | ah | comp | route2 | hao
+MODE := transport | tunnel | beet | ro | in_trigger
+LEVEL := required | use

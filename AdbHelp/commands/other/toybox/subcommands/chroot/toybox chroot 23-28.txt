@@ -1,0 +1,3 @@
+usage: chroot NEWPATH [commandline...]
+
+Run command within a new root directory. If no command, run /bin/sh.

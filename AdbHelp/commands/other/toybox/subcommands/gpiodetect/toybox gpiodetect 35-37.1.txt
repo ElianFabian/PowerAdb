@@ -1,0 +1,5 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: gpiodetect
+
+Show all gpio chips' names, labels, and number of lines.

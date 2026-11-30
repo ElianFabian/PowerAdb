@@ -1,0 +1,6 @@
+'dumpsys backup' optional arguments:
+  -h       : this help text
+  a[gents] : dump information about defined backup agents
+  transportclients : dump information about transport clients
+  transportstats : dump transport statts
+  users    : dump the list of users for which backup service is running

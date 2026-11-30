@@ -1,0 +1,11 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: acpi [-abctV]
+
+Show status of power sources and thermal devices.
+
+-a	Show power adapters
+-b	Show batteries
+-c	Show cooling device state
+-t	Show temperatures
+-V	Show everything

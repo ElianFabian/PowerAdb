@@ -1,0 +1,53 @@
+{
+  "requestId": "d6d655df9824dc198d20452ea8337324a76a01e4b5c0f7ef3886fd081e195007",
+  "classifications": [
+    {
+      "diffId": "ea062aa821c0f8176ee5cbaca17e907497395860522346eaffa8623bd3b68904",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only capitalization changes in the option descriptions; the listed behaviors remain the same.",
+      "evidenceLines": [
+        "--c\tshow counts before each line",
+        "+-c\tShow counts before each line"
+      ]
+    },
+    {
+      "diffId": "b000023ed19329ff690bd907b76ef15e7d5f042de4af59458bd34522ee440c03",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Operand placeholders change capitalization, with no documented change in their role.",
+      "evidenceLines": [
+        "-usage: uniq [-cduiz] [-w maxchars] [-f fields] [-s char] [input_file [output_file]]",
+        "+usage: uniq [-cduiz] [-w MAXCHARS] [-f FIELDS] [-s CHAR] [INFILE [OUTFILE]]"
+      ]
+    },
+    {
+      "diffId": "cc8b8731b09d3a570a7dda3c4abf4c9a4ee75652e4f589e39180f68b759694aa",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "A Toybox banner is added.",
+      "evidenceLines": [
+        "+Toybox 0.8.9-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "0d69230850efd5516d810d8eb2afc6c438a137c0dd16ebf3d216e94449422c65",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox banner changes.",
+      "evidenceLines": [
+        "+Toybox 0.8.11-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "6cd70ea53076c00a98c19046c0eb42f9f6fc39adf579719fb757ba2cdc9a6d7f",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox banner changes.",
+      "evidenceLines": [
+        "+Toybox 0.8.13-android multicall binary (see toybox --help)"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

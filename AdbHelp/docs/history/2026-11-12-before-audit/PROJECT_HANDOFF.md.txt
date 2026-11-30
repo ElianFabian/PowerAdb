@@ -1,0 +1,312 @@
+# AdbHelp Modernization — Project Handoff & Context Document
+
+This is a historical handoff. For current generation work, follow [GENERATION_SPEC.md](GENERATION_SPEC.md) and the current-generation note in [PROJECT_KNOWLEDGE.md](PROJECT_KNOWLEDGE.md). The completion claims and full-extraction commands below do not validate the current generator. The reduced live pilot ran on November 12, 2026; its results and pending candidate review are recorded in [GENERATION_PILOT_REVIEW.md](GENERATION_PILOT_REVIEW.md).
+
+> **Session Handoff Date**: October 2026  
+> **Target Module**: `PowerAdb / AdbHelp`  
+> **Mandatory Agent Knowledge Base**: [PROJECT_KNOWLEDGE.md](PROJECT_KNOWLEDGE.md) — *All agents must read this document at the start of a session and update it whenever making architectural or heuristic changes.*  
+> **Purpose**: This document provides the next AI session with complete context, architectural decisions, current implementation state, and an exact step-by-step checklist of pending tasks.
+
+---
+
+## 1. Project Background & Architecture
+
+**PowerAdb** maintains an authoritative offline reference documentation library of Android Debug Bridge (`adb`) and shell commands across Android API levels **16 through 37.1** (Android 4.1 Jelly Bean through Android 16.0+ Vanilla Ice Cream/Baklava preview).
+
+### The Two Core Scripts & Their Division of Labor
+1. **`AdbHelp/Export-RawAdbData.ps1` (Data Extractor & AI Output Prober)**:
+   - Boots official Android Virtual Devices (AVDs) sequentially (`Phone_API_16` to `Pixel_10_Pro_API_37.1`).
+   - Discovers binary files (`/system/bin`, `/system/xbin`), `svc` subcommands, `toybox` applets (API 23+), and `cmd` services (API 24+).
+   - **Probes help switches**: Tests candidate switches in strict order: `--help`, `-h`, `help`, `""`.
+   - **AI Classification & Subcommand Discovery in Export Phase**: Evaluates outputs using deterministic patterns + Ollama AI (`qwen2.5:14b`), extracts subcommands and subcommands accepting `--help` (e.g. `notification post`), and persists the working `HelpSwitch` and discovered `Subcommands` directly into `AdbHelp/AdbHelpMetadata.json`.
+   - **Fast-path execution**: For known commands/switches in `AdbHelpMetadata.json`, executes directly (~50ms) without probing.
+   - **4-Stage Validation & Sanitization**:
+     1. `Test-IsHelpDoc`: Distinguishes docs from runtime output/dumps (e.g. `dmesg`, `date`, `logcat`). If not a doc, saves an empty file and records `HelpSwitch: ""` in metadata.
+     2. `Test-HasCliError`: Samples head/tail (1,000 chars each) for errors. If found, uses AI to correct switch and sanitizes output.
+     3. `Test-HasSubcommands`: Heuristics check for subcommands; if positive, invokes AI (`Get-SubcommandsWithAI`) to extract subcommands with help.
+     4. `DiscoveryType: DIRECT_LIST`: Uses `ListSwitch` (e.g. `cmd -l`, `dumpsys -l`, `toybox`) for commands with external subcommands.
+   - Saves raw output files into `AdbHelp/.raw-adb-help/<api>/...`.
+
+2. **`AdbHelp/Process-AdbHelpData.ps1` (Document Processor & Builder)**:
+   - Reads raw files from `.raw-adb-help/`.
+   - Reads `AdbHelp/AdbHelpMetadata.json` as the **authoritative single source of truth** for statuses and switches.
+   - Computes `git diff -U0` between consecutive API levels.
+   - Evaluates diffs using Ollama AI (`qwen2.5:14b` with deterministic `temperature: 0.0`):
+     - `SAME-*` (`SAME-TYPO_FIX`, `SAME-REORDERING`, `SAME-BLANK_SPACE`) $\rightarrow$ Merged into one continuous API range.
+     - `DIFFERENT-*` (`DIFFERENT-FEATURE_ADDED`, `DIFFERENT-FEATURE_REMOVED`, `DIFFERENT-FEATURE_UPDATED`, `DIFFERENT-MISCELLANEOUS`) $\rightarrow$ Separated into distinct API ranges.
+   - Generates `.txt` reference files in `AdbHelp/commands/shell/` and `AdbHelp/commands/emu/`.
+   - Updates the version `Ranges` in `AdbHelp/AdbHelpMetadata.json`.
+
+---
+
+## 2. Key Architectural Decisions Established
+
+### A. Switch Probing Order: `--help` $\rightarrow$ `-h` $\rightarrow$ `help` $\rightarrow$ `""`
+- **Crucial Rule**: The empty argument string `""` **must always be tested last**.
+  - Reason: Some binaries (e.g. `reboot`, `kill`, destructive file commands) immediately execute actions when called without arguments. Testing flags like `--help` or `-h` first ensures safe help retrieval.
+
+### B. Single Consolidated Metadata File: `AdbHelp/AdbHelpMetadata.json`
+- **Location**: `AdbHelp/AdbHelpMetadata.json` directly inside the `AdbHelp/` root (tracked in Git).
+  - *Note*: It does **NOT** live in `.raw-adb-help/`.
+- **All fragmented config files are deleted**:
+  - `AdbHelpAiCache.json` $\rightarrow$ **Deleted** (unnecessary volatile hash-based cache).
+  - `AdbCommands.json` $\rightarrow$ **Deleted** (merged into `AdbHelpMetadata.json`).
+  - `AdbCmdCommands.json` $\rightarrow$ **Deleted** (merged into `AdbHelpMetadata.json`).
+  - `.raw-adb-help/AdbHelpMetadata.json` $\rightarrow$ **Deleted**.
+
+### C. Hierarchical / Recursive JSON Schema
+The JSON structure organizes commands into a clear tree:
+- Top-level keys: `"shell"`, `"emu"`, `"specs"`.
+- Each command node contains:
+  - `"HelpSwitch"`: Default/configured switch (e.g. `"--help"`, `"-h"`, `"help"`, `"-l"`, `""`).
+  - `"Ranges"`: Object mapping version range strings (e.g. `"16-22"`, `"24-37.1"`) to range metadata.
+  - `"Subcommands"` (optional): Nested command nodes for subcommands, applets, or services.
+
+#### Exact Schema Example:
+```json
+{
+  "shell": {
+    "getprop": {
+      "HelpSwitch": "--help",
+      "Ranges": {
+        "16-22": {
+          "MinApi": 16.0,
+          "MaxApi": 22.0,
+          "Status": "VALID_NO_HELP",
+          "HasHelp": false,
+          "HelpSwitch": "",
+          "Symbol": "!",
+          "FileName": "getprop 16-22!.txt"
+        },
+        "23-27": {
+          "MinApi": 23.0,
+          "MaxApi": 27.0,
+          "Status": "VALID",
+          "HasHelp": true,
+          "HelpSwitch": "",
+          "Symbol": "",
+          "FileName": "getprop 23-27.txt"
+        },
+        "28-37.1": {
+          "MinApi": 28.0,
+          "MaxApi": 37.1,
+          "Status": "VALID",
+          "HasHelp": true,
+          "HelpSwitch": "",
+          "Symbol": "",
+          "FileName": "getprop 28-37.1.txt"
+        }
+      }
+    },
+    "cmd": {
+      "HelpSwitch": "-l",
+      "Ranges": {
+        "24-37.1": {
+          "MinApi": 24.0,
+          "MaxApi": 37.1,
+          "Status": "VALID",
+          "HasHelp": true,
+          "HelpSwitch": "-l",
+          "Symbol": "",
+          "FileName": "!shell cmd -l 24-37.1.txt"
+        }
+      },
+      "Subcommands": {
+        "notification": {
+          "HelpSwitch": "",
+          "Ranges": {
+            "24-26": {
+              "MinApi": 24.0,
+              "MaxApi": 26.0,
+              "Status": "MISSING_IMPLEMENTATION",
+              "HasHelp": false,
+              "HelpSwitch": "",
+              "Symbol": "~",
+              "FileName": "notification 24-26~.txt"
+            },
+            "29": {
+              "MinApi": 29.0,
+              "MaxApi": 29.0,
+              "Status": "VALID",
+              "HasHelp": true,
+              "HelpSwitch": "",
+              "Symbol": "",
+              "FileName": "notification 29.txt"
+            }
+          },
+          "Subcommands": {
+            "post": {
+              "HelpSwitch": "--help",
+              "Ranges": {
+                "29-37.1": {
+                  "MinApi": 29.0,
+                  "MaxApi": 37.1,
+                  "Status": "VALID",
+                  "HasHelp": true,
+                  "HelpSwitch": "--help",
+                  "Symbol": "",
+                  "FileName": "post 29-37.1.txt"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "svc": {
+      "HelpSwitch": "",
+      "Ranges": {
+        "16-37.1": {
+          "MinApi": 16.0,
+          "MaxApi": 37.1,
+          "Status": "VALID",
+          "HasHelp": true,
+          "HelpSwitch": "",
+          "Symbol": "",
+          "FileName": "svc 16-37.1.txt"
+        }
+      },
+      "Subcommands": {
+        "power": {
+          "HelpSwitch": "",
+          "Ranges": {
+            "16": {
+              "MinApi": 16.0,
+              "MaxApi": 16.0,
+              "Status": "VALID",
+              "HasHelp": true,
+              "HelpSwitch": "",
+              "Symbol": "",
+              "FileName": "power 16.txt"
+            }
+          }
+        }
+      }
+    }
+  },
+  "emu": {
+    "kill": {
+      "HelpSwitch": "help",
+      "Ranges": {
+        "16-37.1": {
+          "MinApi": 16.0,
+          "MaxApi": 37.1,
+          "Status": "VALID",
+          "HasHelp": true,
+          "HelpSwitch": "help",
+          "Symbol": "",
+          "FileName": "kill 16-37.1.txt"
+        }
+      }
+    }
+  },
+  "specs": {
+    "intent": {
+      "HelpSwitch": "",
+      "Ranges": {
+        "16": {
+          "MinApi": 16.0,
+          "MaxApi": 16.0,
+          "Status": "VALID",
+          "HasHelp": true,
+          "HelpSwitch": "",
+          "Symbol": "",
+          "FileName": "intent 16.txt"
+        }
+      }
+    }
+  }
+}
+```
+
+### D. Status Symbols & Rules
+- `VALID` (no symbol): Binary works and has built-in help text.
+- `VALID_NO_HELP` (`!`): Binary exists, but lacks built-in help or syntax error on help flags (e.g. `sleep --help`, `df --help`). Header prepended: `# Command works, but lacks a built-in help switch or usage documentation.`
+- `MISSING_IMPLEMENTATION` (`~`): Binary not found, or returns `"No shell command implementation."`
+- `DISCONTINUED` (`$`): Command was available earlier but removed in later Android versions.
+
+---
+
+## 3. Current State of the Codebase
+
+### A. What Was Completed in This Session
+1. **Redundant Files Deleted**:
+   - `AdbHelp/AdbHelpAiCache.json` (deleted)
+   - `AdbHelp/AdbCommands.json` (deleted after merging)
+   - `AdbHelp/AdbCmdCommands.json` (deleted after merging)
+   - `AdbHelp/.raw-adb-help/AdbHelpMetadata.json` (deleted)
+2. **Initial `AdbHelp/AdbHelpMetadata.json` Seeded**:
+   - Created with all seed shell commands (`am`, `dumpsys`, `getprop`, `svc`, `toybox`, etc.), `svc` subcommands (`power`, `data`, `wifi`, `usb`, `bluetooth`, `nfc`), `cmd` services (`package`, `notification`, `wallpaper`, etc.), `emu` (`kill`), and `specs` (`intent`).
+3. **`Process-AdbHelpData.ps1` Updated**:
+   - Reads `AdbHelp/AdbHelpMetadata.json` at startup via `Convert-JsonToOrdered`.
+   - `Get-MetadataHelpSwitch` and `Get-MetadataListSwitch` implemented.
+   - `Set-MetadataNodeRanges` implemented to insert ranges into the hierarchical tree.
+   - Removed hash cache and `AdbHelpAiCache.json` saving.
+   - Saves `$metadata` back to `AdbHelpMetadata.json` with 2-space indentation.
+   - Fixed pipeline scalar `.Count` issue in PowerShell 5.1 for single API level runs.
+4. **`Export-RawAdbData.ps1` Modernization**:
+   - Fully rewritten with `$MetadataPath` and `AdbHelpMetadata.json` integration.
+   - Safe candidate switch probing order: `@("--help", "-h", "help", "")` with `""` strictly last.
+   - Fast-path execution for known switches in metadata.
+   - Multi-call inventory listing via `ListSwitch` (for `cmd -l`, `toybox`, `dumpsys -l`, `svc`).
+   - AST syntax verified (0 errors).
+5. **`ListSwitch` Property Introduced**:
+   - Differentiates between a command's help switch (`HelpSwitch`) and its subcommand/service inventory enumeration switch (`ListSwitch`).
+   - Applied to `cmd` (`ListSwitch: "-l"`), `dumpsys` (`ListSwitch: "-l"`), `toybox` (`ListSwitch: ""`), and `svc` (`ListSwitch: ""`).
+
+---
+
+## 4. Current Status & Verification Checklist
+
+All tasks from the modernization plan are complete and verified:
+- [x] **Syntax Verification**: `Export-RawAdbData.ps1` and `Process-AdbHelpData.ps1` AST syntax verified clean (**0 AST errors**).
+- [x] **`ListSwitch` & Metadata Integration**: Single source of truth established at `AdbHelp/AdbHelpMetadata.json`.
+- [x] **Decoupled Device Data Queries**: `AdbDeviceDataQueries.json` created with `"maxApi": "latest"` support and full command strings.
+- [x] **Device-Side Binary Discovery**: Live discovery via `adb shell ls /system/bin` & `/system/xbin` integrated into `Export-RawAdbData.ps1`.
+- [x] **Strict Output Normalization**: All raw text files trimmed and written with **exactly one trailing newline**.
+- [x] **Clean Root Directory Layout**: Legacy top-level folders (`exec-out/`, `props/`, `settings/`) eliminated; only `shell/` and `device data/` exist under `.raw-adb-help/<api>/`.
+- [x] **Space-Delimited Naming Convention**: Space delimiters strictly enforced across device data dumps and help reference files.
+
+---
+
+## 5. Next Steps for Full Dataset Extraction
+
+When ready to execute a complete data extraction run across all 23 AVDs (API levels 16 to 37.1):
+
+1. **Run Full Emulator Extraction**:
+   ```powershell
+   powershell.exe -ExecutionPolicy Bypass -File .\AdbHelp\Export-RawAdbData.ps1 -MinApi 16 -MaxApi 37.1 -SkipExisting
+   ```
+2. **Run Full Help Document Processing**:
+   ```powershell
+   powershell.exe -ExecutionPolicy Bypass -File .\AdbHelp\Process-AdbHelpData.ps1
+   ```
+3. **Audit Baseline & Commit Reference Library**:
+   ```powershell
+   git status
+   ```
+
+---
+
+## 6. Device Data Queries Integration (`AdbDeviceDataQueries.json`)
+
+- **Standalone JSON Config**: Located at `AdbHelp/AdbDeviceDataQueries.json`, decoupled from command help metadata.
+- **Configured Queries**:
+  ```json
+  {
+    "queries": [
+      { "command": "shell getprop", "minApi": 16, "maxApi": "latest" },
+      { "command": "shell settings list system", "minApi": 23, "maxApi": "latest" },
+      { "command": "shell settings list global", "minApi": 23, "maxApi": "latest" },
+      { "command": "shell settings list secure", "minApi": 23, "maxApi": "latest" },
+      { "command": "shell pm list features", "minApi": 16, "maxApi": "latest" },
+      { "command": "shell pm list permissions", "minApi": 16, "maxApi": "latest" },
+      { "command": "shell pm list permission-groups", "minApi": 16, "maxApi": "latest" },
+      { "command": "shell pm list packages", "minApi": 16, "maxApi": "latest" },
+      { "command": "shell dumpsys", "minApi": 16, "maxApi": "latest" },
+      { "command": "shell dumpsys package", "minApi": 16, "maxApi": "latest" }
+    ]
+  }
+  ```
+- **Storage Directory Structure**: Saved strictly under `.raw-adb-help/<api>/device data/<type>/<primaryCmd>/<cmd arguments>.txt` (e.g. `.raw-adb-help/34/device data/shell/settings/settings list system.txt`).
+- **`maxApi: "latest"`**: Fully supported across all query items.

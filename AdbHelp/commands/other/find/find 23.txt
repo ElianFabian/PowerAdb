@@ -1,0 +1,32 @@
+usage: find [-HL] [DIR...] [<options>]
+
+Search directories for matching files.
+Default: search "." match all -print all matches.
+
+-H  Follow command line symlinks         -L  Follow all symlinks
+
+Match filters:
+-name  PATTERN filename with wildcards   -iname      case insensitive -name
+-path  PATTERN path name with wildcards  -ipath      case insensitive -path
+-user  UNAME   belongs to user UNAME     -nouser     user not in /etc/passwd
+-group GROUP   belongs to group GROUP    -nogroup    group not in /etc/group
+-perm  [-]MODE permissons (-=at least)   -prune      ignore contents of dir
+-size  N[c]    512 byte blocks (c=bytes) -xdev       stay in this filesystem
+-links N       hardlink count            -atime N    accessed N days ago
+-ctime N       created N days ago        -mtime N    modified N days ago
+-newer FILE    newer mtime than FILE     -mindepth # at least # dirs down
+-depth         ignore contents of dir    -maxdepth # at most # dirs down
+-type [bcdflps] (block, char, dir, file, symlink, pipe, socket)
+
+Numbers N may be prefixed by a - (less than) or + (greater than):
+
+Combine matches with:
+!, -a, -o, ( )    not, and, or, group expressions
+
+Actions:
+-print   Print match with newline  -print0    Print match with null
+-exec    Run command with path     -execdir   Run command in file's dir
+-ok      Ask before exec           -okdir     Ask before execdir
+
+Commands substitute "{}" with matched file. End with ";" to run each file,
+or "+" (next argument after "{}") to collect and run with multiple files.

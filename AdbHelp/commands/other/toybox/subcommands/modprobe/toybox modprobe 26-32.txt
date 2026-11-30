@@ -1,0 +1,15 @@
+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)
+
+usage: modprobe [-alrqvsDb] [-d DIR] MODULE [symbol=value][...]
+
+modprobe utility - inserts modules and dependencies.
+
+-a  Load multiple MODULEs
+-d  Load modules from DIR, option may be used multiple times
+-l  List (MODULE is a pattern)
+-r  Remove MODULE (stacks) or do autoclean
+-q  Quiet
+-v  Verbose
+-s  Log to syslog
+-D  Show dependencies
+-b  Apply blacklist to module names too

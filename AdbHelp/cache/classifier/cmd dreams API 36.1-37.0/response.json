@@ -1,0 +1,15 @@
+{
+  "requestId": "cc063bb5e5eb4d479b11b5390b9258a315ea6a835d6bc462aaf076a07ac9ce46",
+  "classifications": [
+    {
+      "diffId": "4560c08df11f45aca6e11add24ab7a0d515206121a2939645054ee39784f2b73",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds playlist; Prints the current dream playlist.",
+      "evidenceLines": [
+        "+  playlist",
+        "+      Prints the current dream playlist"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "requestId": "f5d75b2fabe641aca5a9f6398d61f96f28cfbae5b0e417fcfc52c8731e11aa91",
+  "classifications": [
+    {
+      "diffId": "e001085345d8880d4926b5bb61debadc9b3b819273c2844cf13c7cd79f597a49",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The window-manager help drops screen-capture and overscan while adding tracing, changing the documented subcommand set.",
+      "evidenceLines": [
+        "-wm screen-capture: enable/disable screen capture.",
+        "-wm overscan: set overscan area for display.",
+        "+  tracing (start | stop)",
+        "+    Start or stop window tracing."
+      ]
+    },
+    {
+      "diffId": "bee0f06f33d863074329f021cda9771b60f419bc7305d1eac1384789cff2df1d",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "wm adds per-display selectors, folded-area, user-rotation, and fixed-to-user-rotation operations.",
+      "evidenceLines": [
+        "+  folded-area [reset|LEFT,TOP,RIGHT,BOTTOM]",
+        "+  set-user-rotation [free|lock] [-d DISPLAY_ID] [rotation]",
+        "+  set-fix-to-user-rotation [-d DISPLAY_ID] [enabled|disabled]",
+        "+  size [reset|WxH|WdpxHdp] [-d DISPLAY_ID]"
+      ]
+    }
+  ]
+}

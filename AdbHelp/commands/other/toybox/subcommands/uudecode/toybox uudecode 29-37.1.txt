@@ -1,0 +1,7 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: uudecode [-o OUTFILE] [INFILE]
+
+Decode file from stdin (or INFILE).
+
+-o	Write to OUTFILE instead of filename in header

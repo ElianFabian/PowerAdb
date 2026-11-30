@@ -1,0 +1,11 @@
+AppOps service (appops) dump options:
+  -h
+    Print this help text.
+  --op [OP]
+    Limit output to data associated with the given app op code.
+  --mode [MODE]
+    Limit output to data associated with the given app op mode.
+  --package [PACKAGE]
+    Limit output to data associated with the given package name.
+  --watchers
+    Only output the watcher sections.

@@ -1,0 +1,25 @@
+usage: grep [-EFivwcloqsHbhn] [-A NUM] [-m MAX] [-e REGEX]... [-f REGFILE] [FILE]...
+
+Show lines matching regular expressions. If no -e, first argument is
+regular expression to match. With no files (or "-" filename) read stdin.
+Returns 0 if matched, 1 if no match found.
+
+-e  Regex to match. (May be repeated.)
+-f  File containing regular expressions to match.
+
+match type:
+-A  Show NUM lines after     -B  Show NUM lines before match
+-C  NUM lines context (A+B)  -E  extended regex syntax
+-F  fixed (literal match)    -i  case insensitive
+-m  match MAX many lines     -r  recursive (on dir)
+-v  invert match             -w  whole word (implies -E)
+-x  whole line               -z  input NUL terminated
+
+display modes: (default: matched line)
+-c  count of matching lines  -l  show matching filenames
+-o  only matching part       -q  quiet (errors only)
+-s  silent (no error msg)    -Z  output NUL terminated
+
+output prefix (default: filename if checking more than 1 file)
+-H  force filename           -b  byte offset of match
+-h  hide filename            -n  line number of match

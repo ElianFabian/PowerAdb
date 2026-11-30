@@ -1,0 +1,19 @@
+dumpsys blob_store [options]:
+    --help | -h
+        Dump this help text
+    --sessions
+        Dump only the sessions info
+    --blobs
+        Dump only the committed blobs info
+    --config
+        Dump only the config values
+    --package | -p [package-name]
+        Dump blobs info associated with the given package
+    --uid | -u [uid]
+        Dump blobs info associated with the given uid
+    --user [user-id]
+        Dump blobs info in the given user
+    --blob | -b [session-id | blob-id]
+        Dump blob info corresponding to the given ID
+    --full | -f
+        Dump full unredacted blobs data

@@ -1,0 +1,27 @@
+{
+  "requestId": "197151d0c3a94559eb2711a046d932d2a3b938447d8187e23fcfee9e6779e48f",
+  "classifications": [
+    {
+      "diffId": "038d872516ff28aff14de6c607af0c125db182da6e1c79031e9cddb703b6fe31",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The lock-task operation is renamed under task, while profile gains sampling and stop-user gains a wait option alongside new stack and task operations.",
+      "evidenceLines": [
+        "-       am lock-task <TASK_ID>",
+        "+       am task lock <TASK_ID>",
+        "+       am stop-user [-w] <USER_ID>"
+      ]
+    },
+    {
+      "diffId": "2479468c6e9a2d2bfe40877333fa6f99c7c4369609fa980b77f466958d4a5a52",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The start options replace OpenGL tracing with allocation tracking, and the diff also adds bug-report and changes the stack and task command set.",
+      "evidenceLines": [
+        "-    --opengl-trace: enable tracing of OpenGL functions",
+        "+    --track-allocation: enable tracking of object allocations",
+        "-       am stack split <STACK_ID> <v|h> [INTENT]"
+      ]
+    }
+  ]
+}

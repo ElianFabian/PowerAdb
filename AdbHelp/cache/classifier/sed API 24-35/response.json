@@ -1,0 +1,17 @@
+{
+  "requestId": "8d793c3fb936222e48d970795cc0b17013859507f0914b46ce55911c7e1a3012",
+  "classifications": [
+    {
+      "diffId": "9c8b415bc93d83825e6b018d3ed69b00f6924f71451da41111c26f005b2ff182",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Adds -z, address inversion and relative ranges, and revises documented command and text behaviors.",
+      "evidenceLines": [
+        "+usage: sed [-inrszE] [-e SCRIPT]...|SCRIPT [-f SCRIPT_FILE]... [FILE...]",
+        "+-z\tUse \\0 rather than \\n as input line separator",
+        "+  [ADDRESS[,ADDRESS]][!]COMMAND"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

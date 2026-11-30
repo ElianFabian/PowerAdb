@@ -1,0 +1,7 @@
+usage: iconv [-f FROM] [-t TO] [FILE...]
+
+Convert character encoding of files.
+
+-c	Omit invalid chars
+-f	Convert from (default utf8)
+-t	Convert to   (default utf8)

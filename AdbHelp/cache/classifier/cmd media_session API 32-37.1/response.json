@@ -1,0 +1,35 @@
+{
+  "requestId": "ffea99a23a5232b86637829166a5ad2d860affbd652b0c85ef107fa44220bea2",
+  "classifications": [
+    {
+      "diffId": "8c0ff23aaeb63d416d0cd1bd22f361584ebdc5b61ce5c5aec53f45dab88cb995",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "The change is limited to media_session dispatch KEY; stop, next, previous, rewind, record, fast-forward..",
+      "evidenceLines": [
+        "-       media_session dispatch KEY",
+        "+                stop, next, previous, rewind, record, fast-forward."
+      ]
+    },
+    {
+      "diffId": "fc399ef5592fd1082c76e7ee525fba345d12bdd24b8a31e2c42feed00f39271b",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds media_session expire-temp-engaged-sessions; .",
+      "evidenceLines": [
+        "+       media_session expire-temp-engaged-sessions",
+        "+"
+      ]
+    },
+    {
+      "diffId": "2daf5e96b753b15f6a889136e217d02b74b9912ed0bdcacf2c1ac285fd75e2b1",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "The change is limited to adb shell media volume --show --stream 3 --set 11; adb shell cmd media_session volume --show --stream 3 --set 11.",
+      "evidenceLines": [
+        "-\t\tadb shell media volume --show --stream 3 --set 11",
+        "+\t\tadb shell cmd media_session volume --show --stream 3 --set 11"
+      ]
+    }
+  ]
+}

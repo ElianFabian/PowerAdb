@@ -1,0 +1,13 @@
+Toybox 0.8.12-android multicall binary (see toybox --help)
+
+usage: lspci [-ekmn] [-i FILE]
+
+List PCI devices.
+
+-e	Extended (6 digit) class
+-i	ID database (default /etc/pci.ids[.gz])
+-k	Show kernel driver
+-m	Machine readable
+-n	Numeric output (-nn for both)
+-D	Print domain numbers
+-x	Hex dump of config space (64 bytes; -xxx for 256, -xxxx for 4096)

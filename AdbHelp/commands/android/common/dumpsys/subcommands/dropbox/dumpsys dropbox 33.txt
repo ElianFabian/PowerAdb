@@ -1,0 +1,7 @@
+Dropbox (dropbox) dump options:
+  [-h|--help] [-p|--print] [-f|--file] [timestamp]
+    -h|--help: print this help
+    -p|--print: print full contents of each entry
+    -f|--file: print path of each entry's file
+    --proto: dump data to proto
+  [timestamp] optionally filters to only those entries.

@@ -1,0 +1,10 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: rm [-fiRrv] FILE...
+
+Remove each argument from the filesystem.
+
+-f	Force: remove without confirmation, no error if it doesn't exist
+-i	Interactive: prompt for confirmation
+-rR	Recursive: remove directory contents
+-v	Verbose

@@ -1,0 +1,41 @@
+{
+  "requestId": "b7ad591e9ab6bef8a462b7272b5e3705b1bf79e8e3d1e4c8181e58c7c3a142d9",
+  "classifications": [
+    {
+      "diffId": "7bab9bce4c03b5e9164852ee3f97c5819b665f6bc9cc2b7114d6cb83cae5a601",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "WebView update adds enable-multiprocess and disable-multiprocess commands.",
+      "evidenceLines": [
+        "+  enable-multiprocess",
+        "+    Enable multi-process mode for WebView",
+        "+  disable-multiprocess",
+        "+    Disable multi-process mode for WebView"
+      ]
+    },
+    {
+      "diffId": "b1ad753c447b234bcca79c221c5c73dd3108741030ffc6358a7a6d9e73153ee9",
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "needsReview": false,
+      "evidence": "WebView update removes enable-redundant-packages and disable-redundant-packages commands.",
+      "evidenceLines": [
+        "-  enable-redundant-packages",
+        "-    Allow a fallback package to be installed and enabled even when a",
+        "-    more-preferred package is available. This command is useful when testing",
+        "-    fallback packages."
+      ]
+    },
+    {
+      "diffId": "5572900fbc19e353c6502bf7cfa537fc7391190cd4ffd3c38136d535929c11f7",
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "needsReview": false,
+      "evidence": "WebView update removes the two multiprocess mode commands from its documented interface.",
+      "evidenceLines": [
+        "-  enable-multiprocess",
+        "-    Enable multi-process mode for WebView",
+        "-  disable-multiprocess",
+        "-    Disable multi-process mode for WebView"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "requestId": "8086d0d4c3b28f267768e05b074342187585971703844ee09692c1833028349e",
+  "classifications": [
+    {
+      "diffId": "ba34c56e71341775acba2580a0415e52239181104cadeb868f94aa619524522c",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Pm adds several operations and options while changing existing install, permission, and cache-trimming syntax and constraints.",
+      "evidenceLines": [
+        "-       pm install [-lrtsfd] [-i PACKAGE] [PATH]",
+        "+       pm install [-lrtsfd] [-i PACKAGE] [--user USER_ID] [PATH]",
+        "+               [--install-location 0/1/2]",
+        "+               [--force-uuid internal|UUID]"
+      ]
+    },
+    {
+      "diffId": "5229942a468c6b754dfbc6590066ba136d4b92107e34b74c9d90c25288ccee99",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Pm documents list operations as moved to cmd package, removes them from this command’s help, and adds or changes other operations and constraints.",
+      "evidenceLines": [
+        "-usage: pm list packages [-f] [-d] [-e] [-s] [-3] [-i] [-u] [--user USER_ID] [FILTER]",
+        "-       pm list permission-groups",
+        "-       pm list permissions [-g] [-f] [-d] [-u] [GROUP]",
+        "-       pm list instrumentation [-f] [TARGET-PACKAGE]"
+      ]
+    },
+    {
+      "diffId": "7cee663c6daad2656ce869f722f4cb3bbe7d4bbde07977e7b76e6335189d5f08",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Pm adds an optional uninstall version-code constraint and the set-user-restriction command.",
+      "evidenceLines": [
+        "-       pm uninstall [-k] [--user USER_ID] PACKAGE",
+        "+       pm uninstall [-k] [--user USER_ID] [--versionCode VERSION_CODE] PACKAGE",
+        "+       pm set-user-restriction [--user USER_ID] RESTRICTION VALUE"
+      ]
+    }
+  ]
+}

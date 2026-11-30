@@ -1,0 +1,12 @@
+Toybox 0.8.9-android multicall binary (see toybox --help)
+
+usage: getopt [OPTIONS] [--] ARG...
+
+Parse command-line options for use in shell scripts.
+
+-a	Allow long options starting with a single -.
+-l OPTS	Specify long options.
+-n NAME	Command name for error messages.
+-o OPTS	Specify short options.
+-T	Test whether this is a modern getopt.
+-u	Output options unquoted.

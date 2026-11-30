@@ -1,0 +1,1 @@
+usage: awk [-F fs | --csv] [-v var=value] [-f progfile | 'prog'] [file ...]

@@ -1,0 +1,17 @@
+{
+  "requestId": "2bbebf3e4c5fadeb36a0a53a0704aca9f02a9fb10aff8253d8f1837411d41005",
+  "classifications": [
+    {
+      "diffId": "ef8bfd76f9fff79f3b0d19b5c8466d75463a5cf62a5e6eea38c3a65b86688f94",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Ambient context adds wearable and mixed event detection and service-status commands, plus temporary service selection.",
+      "evidenceLines": [
+        "+  start-detection-wearable USER_ID PACKAGE_NAME: Starts AmbientContextEvent detection for wearable.",
+        "+  start-detection-mixed USER_ID PACKAGE_NAME:  Starts AmbientContextEvent detection for mixed events.",
+        "+  query-wearable-service-status USER_ID PACKAGE_NAME: Prints the service status code for wearable.",
+        "+  query-mixed-service-status USER_ID PACKAGE_NAME: Prints the service status code for mixed events."
+      ]
+    }
+  ]
+}

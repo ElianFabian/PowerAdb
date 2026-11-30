@@ -1,0 +1,8 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: rmdir [-p] [DIR...]
+
+Remove one or more directories.
+
+-p	Remove path
+--ignore-fail-on-non-empty	Ignore failures caused by non-empty directories

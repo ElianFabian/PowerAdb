@@ -1,0 +1,11 @@
+usage: touch [-amch] [-d DATE] [-t TIME] [-r FILE] FILE...
+
+Update the access and modification times of each FILE to the current time.
+
+-a	change access time
+-m	change modification time
+-c	don't create file
+-h	change symlink
+-d	set time to DATE (in YYYY-MM-DDThh:mm:SS[.frac][tz] format)
+-t	set time to TIME (in [[CC]YY]MMDDhhmm[.ss][frac] format)
+-r	set time same as reference FILE

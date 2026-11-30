@@ -1,0 +1,7 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: memeater [-M] BYTES
+
+Consume the specified amount of memory and wait to be killed.
+
+-M	Don't mlock() the memory (let it swap out).

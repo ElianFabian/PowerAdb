@@ -1,0 +1,6 @@
+usage: bugreportz [-hpsv]
+  -h: to display this help message
+  -p: display progress
+  -s: stream content to standard output
+  -v: to display the version
+  or no arguments to generate a zipped bugreport

@@ -1,0 +1,7 @@
+Usage: unwind_reg_info ELF_FILE PC [OFFSET]
+  ELF_FILE
+    The path to an elf file.
+  PC
+    The pc for which the register information should be obtained.
+  OFFSET
+    Use the offset into the ELF file as the beginning of the elf.

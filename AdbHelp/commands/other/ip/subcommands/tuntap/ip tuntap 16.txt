@@ -1,0 +1,6 @@
+Usage: ip tuntap { add | del } [ dev PHYS_DEV ]
+          [ mode { tun | tap } ] [ user USER ] [ group GROUP ]
+          [ one_queue ] [ pi ] [ vnet_hdr ]
+
+Where: USER  := { STRING | NUMBER }
+       GROUP := { STRING | NUMBER }

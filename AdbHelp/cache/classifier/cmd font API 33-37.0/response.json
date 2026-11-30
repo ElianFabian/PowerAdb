@@ -1,0 +1,23 @@
+{
+  "requestId": "96b722b841b14c7d39b9e8de930e305b1aebe1044e45e8f183438b52b1933fc9",
+  "classifications": [
+    {
+      "diffId": "b0a1149594138e7c29b223b5318424b9c239783c7e66a857bc3ed20ac350f8d3",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "font adds a command to install a debug certificate on debuggable rooted devices.",
+      "evidenceLines": [
+        "+install-debug-cert [cert file path]"
+      ]
+    },
+    {
+      "diffId": "2787e258d95e9b378437b1b1889a2dd647f29ea6579aebe1b89c96aff0d8420b",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "font adds update-fallbacks for changing fallback font family definitions.",
+      "evidenceLines": [
+        "+update-fallbacks [fallback family definition XML path]"
+      ]
+    }
+  ]
+}

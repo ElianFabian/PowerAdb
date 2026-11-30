@@ -1,0 +1,3 @@
+Usage: httpurl [--nethandle <nethandle>] [--mode explicit|process] [--family unspec|ipv4|ipv6] <argument>
+
+Learn nethandle values from 'dumpsys connectivity --short' or 'dumpsys connectivity --diag'

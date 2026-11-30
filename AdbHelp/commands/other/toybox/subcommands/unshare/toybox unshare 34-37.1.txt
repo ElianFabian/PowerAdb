@@ -1,0 +1,25 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: unshare [-imnpuUr] COMMAND...
+
+Create new container namespace(s) for this process and its children, allowing
+the new set of processes to have a different view of the system than the
+parent process.
+
+-a	Unshare all supported namespaces
+-f	Fork command in the background (--fork)
+-r	Become root (map current euid/egid to 0/0, implies -U) (--map-root-user)
+
+Available namespaces:
+-C	Control groups (--cgroup)
+-i	SysV IPC (message queues, semaphores, shared memory) (--ipc)
+-m	Mount/unmount tree (--mount)
+-n	Network address, sockets, routing, iptables (--net)
+-p	Process IDs and init (--pid)
+-u	Host and domain names (--uts)
+-U	UIDs, GIDs, capabilities (--user)
+
+Each namespace can take an optional argument, a persistent mountpoint usable
+by the nsenter command to add new processes to that the namespace. (Specify
+multiple namespaces to unshare separately, ala -c -i -m because -cim is -c
+with persistent mount "im".)

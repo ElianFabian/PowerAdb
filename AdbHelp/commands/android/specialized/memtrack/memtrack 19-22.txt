@@ -1,0 +1,8 @@
+Usage: memtrack [--verbose | --quiet] [--scan_delay TIME_SECS]
+  --scan_delay TIME_SECS
+    The amount of delay in seconds between scans.
+  --verbose
+    Print information about the scans to stdout only.
+  --quiet
+    Nothing will be printed to stdout.
+  All scan data is dumped to the android log using the tag MemTracker

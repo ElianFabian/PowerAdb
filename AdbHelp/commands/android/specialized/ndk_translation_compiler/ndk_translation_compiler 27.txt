@@ -1,0 +1,4 @@
+Usage: compiler [-i ir-file]
+                [-e elf-file] [-a elf-addr] [-A elf-addr-file]
+                [-o out-file]
+                [-v] [-d]

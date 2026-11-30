@@ -1,0 +1,15 @@
+{
+  "output": "usage: cmd notification SUBCMD [args]\r\n\r\nSUBCMDs:\r\n  allow_listener COMPONENT [user_id (current user if not specified)]\r\n  disallow_listener COMPONENT [user_id (current user if not specified)]\r\n  allow_assistant COMPONENT [user_id (current user if not specified)]\r\n  remove_assistant COMPONENT [user_id (current user if not specified)]\r\n  set_dnd [on|none (same as on)|priority|alarms|all|off (same as all)]\r\n  allow_dnd PACKAGE [user_id (current user if not specified)]\r\n  disallow_dnd PACKAGE [user_id (current user if not specified)]\r\n  reset_assistant_user_set [user_id (current user if not specified)]\r\n  get_approved_assistant [user_id (current user if not specified)]\r\n  post [--help | flags] TAG TEXT\r\n  set_bubbles PACKAGE PREFERENCE (0=none 1=all 2=selected) [user_id (current user if not specified)]\r\n  set_bubbles_channel PACKAGE CHANNEL_ID ALLOW [user_id (current user if not specified)]\r\n  list\r\n  get <notification-key>\r\n  snooze --for <msec> <notification-key>\r\n  unsnooze <notification-key>\r\n\r\n",
+  "localError": "",
+  "exitCode": 255,
+  "timedOut": false,
+  "incomplete": false,
+  "durationMs": 237,
+  "serialNumber": "emulator-5580",
+  "arguments": [
+    "shell",
+    "cmd",
+    "notification",
+    "help"
+  ]
+}

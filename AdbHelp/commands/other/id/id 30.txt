@@ -1,0 +1,9 @@
+usage: id [-GZgnru] [USER...]
+
+Print user and group ID.
+-G	Show all group IDs
+-Z	Show only security context
+-g	Show only the effective group ID
+-n	Print names instead of numeric IDs (to be used with -Ggu)
+-r	Show real ID instead of effective ID
+-u	Show only the effective user ID

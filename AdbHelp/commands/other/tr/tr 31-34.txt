@@ -1,0 +1,9 @@
+Toybox 0.8.9-android multicall binary (see toybox --help)
+
+usage: tr [-cds] SET1 [SET2]
+
+Translate, squeeze, or delete characters from stdin, writing to stdout
+
+-c/-C  Take complement of SET1
+-d     Delete input characters coded SET1
+-s     Squeeze multiple output characters of SET2 into one character

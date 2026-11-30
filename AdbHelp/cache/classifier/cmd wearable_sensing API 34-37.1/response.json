@@ -1,0 +1,23 @@
+{
+  "requestId": "34a53be10136efcf0cef10d6f83912a21f52ac706eefda0cef2493f65d80a9d8",
+  "classifications": [
+    {
+      "diffId": "a6d849206a6608b88cfbc65c19db064e8168eff997fc0ab67ad9471cd0a80336",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Wearable sensing adds a configurable data-request rate-limit window size.",
+      "evidenceLines": [
+        "+  set-data-request-rate-limit-window-size WINDOW_SIZE"
+      ]
+    },
+    {
+      "diffId": "0aa1bb3abbd8ea61cd839eed33099147858121a38c57fb4aa8c8eed68e9d6611",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Wearable sensing adds a per-user minimum service uptime setting with reset behavior.",
+      "evidenceLines": [
+        "+  set-minimum-required-uptime USER_ID [UPTIME_MS]"
+      ]
+    }
+  ]
+}

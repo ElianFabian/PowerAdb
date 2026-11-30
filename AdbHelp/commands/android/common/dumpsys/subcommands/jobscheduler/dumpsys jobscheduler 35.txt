@@ -1,0 +1,4 @@
+Job Scheduler (jobscheduler) dump options:
+  [-h] [package] ...
+    -h: print this help
+  [package] is an optional package name to limit the output to.

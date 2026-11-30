@@ -1,0 +1,8 @@
+showmap [-aqtv] [-f FILE] PID
+-a	addresses (show virtual memory map)
+-q	quiet (don't show error if map could not be read)
+-t	terse (show only items with private pages)
+-v	verbose (don't coalesce maps with the same name)
+-f	FILE (read from input from FILE instead of PID)
+-o	[raw][json][csv] Print output in the specified format.
+  	Default output format is raw text. All memory in KB.)

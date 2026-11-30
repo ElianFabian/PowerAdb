@@ -1,0 +1,12 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: id [-GgnruZ] [USER...]
+
+Print user and group ID.
+
+-G	Show all group IDs
+-g	Show only the effective group ID
+-n	Print names instead of numeric IDs (to be used with -Ggu)
+-r	Show real ID instead of effective ID
+-u	Show only the effective user ID
+-Z	Show only security context

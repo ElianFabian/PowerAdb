@@ -1,0 +1,7 @@
+Invalid Command!
+Description:
+  Invoke IDL APIs.
+Usage:
+  idlcli <idl> [arguments]
+Details:
+  <idl>        vibrator

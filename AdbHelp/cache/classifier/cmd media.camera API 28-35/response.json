@@ -1,0 +1,65 @@
+{
+  "requestId": "12c8744af6db3df444d8af8c550878ab9d930b8045dd279d4dbc2530645ba3b0",
+  "classifications": [
+    {
+      "diffId": "2f4efb3e78b87110807087b09360c955a85fa3a82b5532b7ef5ccb2ef7540f05",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds get-uid-state <PACKAGE> [--user USER_ID] gets the uid state; set-uid-state <PACKAGE> <active|idle> [--user USER_ID] overrides the uid state.",
+      "evidenceLines": [
+        "+  get-uid-state <PACKAGE> [--user USER_ID] gets the uid state",
+        "+  set-uid-state <PACKAGE> <active|idle> [--user USER_ID] overrides the uid state"
+      ]
+    },
+    {
+      "diffId": "b280476693f1de8e56114954200f2c340d5389a6bac96b9cec0ca7fc55149edd",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds set-rotate-and-crop <ROTATION> overrides the rotate-and-crop value for AUTO backcompat; Valid values 0=0 deg, 1=90 deg, 2=180 deg, 3=270 deg, 4=No override.",
+      "evidenceLines": [
+        "+  set-rotate-and-crop <ROTATION> overrides the rotate-and-crop value for AUTO backcompat",
+        "+      Valid values 0=0 deg, 1=90 deg, 2=180 deg, 3=270 deg, 4=No override"
+      ]
+    },
+    {
+      "diffId": "a8707bdf3ea6a15abd6f9cfac97bea332d9ffc36d983fc9216e568c4b6a5d4f4",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds set-image-dump-mask <MASK> specifies the formats to be saved to disk; Valid values 0=OFF, 1=ON for JPEG.",
+      "evidenceLines": [
+        "+  set-image-dump-mask <MASK> specifies the formats to be saved to disk",
+        "+      Valid values 0=OFF, 1=ON for JPEG"
+      ]
+    },
+    {
+      "diffId": "d83b175e3afc43ca08a328347515c99e454c132a1fefac29dd82dc90aa0b20de",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds set-stream-use-case-override <usecase1> <usecase2> ... override stream use cases; Use cases applied in descending resolutions. So usecase1 is assigned to the.",
+      "evidenceLines": [
+        "+  set-stream-use-case-override <usecase1> <usecase2> ... override stream use cases",
+        "+      Use cases applied in descending resolutions. So usecase1 is assigned to the"
+      ]
+    },
+    {
+      "diffId": "6d550d5b20a5419ab4b461435fa261b857db5120327a9275bdfc2bffc013f705",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds set-autoframing <VALUE> overrides the autoframing value for AUTO; Valid values 0=false, 1=true, 2=auto.",
+      "evidenceLines": [
+        "+  set-autoframing <VALUE> overrides the autoframing value for AUTO",
+        "+      Valid values 0=false, 1=true, 2=auto"
+      ]
+    },
+    {
+      "diffId": "402a6d3a24d4fcc0bfc1ea3920ec094e4994a4e282d254380fb2e65d589a61fc",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds set-watchdog <VALUE> enables or disables the camera service watchdog; Valid values 0=disable, 1=enable.",
+      "evidenceLines": [
+        "+  set-watchdog <VALUE> enables or disables the camera service watchdog",
+        "+      Valid values 0=disable, 1=enable"
+      ]
+    }
+  ]
+}

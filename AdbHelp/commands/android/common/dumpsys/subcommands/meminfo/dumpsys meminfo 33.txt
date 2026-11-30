@@ -1,0 +1,14 @@
+meminfo dump options: [-a] [-d] [-c] [-s] [--oom] [process]
+  -a: include all available information for each process.
+  -d: include dalvik details.
+  -c: dump in a compact machine-parseable representation.
+  -s: dump only summary of application memory usage.
+  -S: dump also SwapPss.
+  --oom: only show processes organized by oom adj.
+  --local: only collect details locally, don't call process.
+  --package: interpret process arg as package, dumping all
+             processes that have loaded that package.
+  --checkin: dump data for a checkin
+  --proto: dump data to proto
+If [process] is specified it can be the name or
+pid of a specific process to dump.

@@ -1,0 +1,8 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: kill [-l [SIGNAL] | -s SIGNAL | -SIGNAL] PID...
+
+Send signal to process(es).
+
+-l	List signal name(s) and number(s)
+-s	Send SIGNAL (default SIGTERM)

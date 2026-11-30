@@ -1,0 +1,5 @@
+usage: adb shell appops set <PACKAGE> <OP> <allow|ignore|deny|default> [--user <USER_ID>]
+  <PACKAGE> an Android package name.
+  <OP>      an AppOps operation.
+  <USER_ID> the user id under which the package is installed. If --user is not
+            specified, the current user is assumed.

@@ -1,0 +1,5 @@
+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)
+
+usage: insmod MODULE [MODULE_OPTIONS]
+
+Load the module named MODULE passing options if given.

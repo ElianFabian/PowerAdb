@@ -1,0 +1,6 @@
+wait:
+    lshal wait <interface/instance>
+        For a HAL that is on the device, wait for the HAL to start.
+        This will not start a HAL unless it is configured as a lazy HAL.
+        <interface>: Format is `android.hardware.foo@1.0::IFoo/default`.
+            If instance name is missing `default` is used.

@@ -1,0 +1,33 @@
+Toybox 0.8.9-android multicall binary (see toybox --help)
+
+usage: ls [-1ACFHLNRSUXZabcdfghilmnopqrstuwx] [--color[=auto]] [FILE...]
+
+List files
+
+what to show:
+-A  all files except . and ..      -a  all files including .hidden
+-b  escape nongraphic chars        -d  directory, not contents
+-F  append /dir *exe @sym |FIFO    -f  files (no sort/filter/format)
+-H  follow command line symlinks   -i  inode number
+-L  follow symlinks                -N  no escaping, even on tty
+-p  put '/' after dir names        -q  unprintable chars as '?'
+-R  recursively list in subdirs    -s  storage used (1024 byte units)
+-Z  security context
+
+output formats:
+-1  list one file per line         -C  columns (sorted vertically)
+-g  like -l but no owner           -h  human readable sizes
+-l  long (show full details)       -ll long with nanoseconds (--full-time)
+-m  comma separated                -n  long with numeric uid/gid
+-o  long without group column      -r  reverse order
+-w  set column width               -x  columns (horizontal sort)
+
+sort by:  (also --sort=longname,longname... ends with alphabetical)
+-c  ctime      -r  reverse    -S  size     -t  time    -u  atime    -U  none
+-X  extension  -!  dirfirst   -~  nocase
+
+--color  =always (default)  =auto (when stdout is tty) =never
+    exe=green  suid=red  suidfile=redback  stickydir=greenback
+    device=yellow  symlink=turquoise/red  dir=blue  socket=purple
+
+Long output uses -cu for display, use -ltc/-ltu to also sort by ctime/atime.

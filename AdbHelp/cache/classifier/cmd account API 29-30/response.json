@@ -1,0 +1,17 @@
+{
+  "requestId": "17d167ed4e11385f4f85cfe2749cba8c1a5364b4a6eb2563e33118d3fc55fb66",
+  "classifications": [
+    {
+      "diffId": "e153f7720e40af0547da57270d8287360a8ab0fd26611e0179f28c08e7cb4524",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "The help only adds that omitted --user selects the current user; both commands keep the same optional user operands.",
+      "evidenceLines": [
+        "-  set-bind-instant-service-allowed [--user <USER_ID>] true|false",
+        "+  set-bind-instant-service-allowed [--user <USER_ID> (current user if not specified)] true|false",
+        "-  get-bind-instant-service-allowed [--user <USER_ID>]",
+        "+  get-bind-instant-service-allowed [--user <USER_ID> (current user if not specified)]"
+      ]
+    }
+  ]
+}

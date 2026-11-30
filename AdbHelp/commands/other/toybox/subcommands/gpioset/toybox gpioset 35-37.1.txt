@@ -1,0 +1,8 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: gpioset [-l] CHIP LINE=VALUE...
+
+Set the lines on CHIP to the given values. Use gpiofind to convert line
+names to numbers.
+
+-l	Active low

@@ -1,0 +1,50 @@
+Usage: dex2oat [options]...
+  --dex-file=<dex-file>: specifies a .dex file to compile.
+      Example: --dex-file=/system/framework/core.jar
+  --zip-fd=<file-descriptor>: specifies a file descriptor of a zip file
+      containing a classes.dex file to compile.
+      Example: --zip-fd=5
+  --zip-location=<zip-location>: specifies a symbolic name for the file
+      corresponding to the file descriptor specified by --zip-fd.
+      Example: --zip-location=/system/app/Calculator.apk
+  --oat-file=<file.oat>: specifies the oat output destination via a filename.
+      Example: --oat-file=/system/framework/boot.oat
+  --oat-fd=<number>: specifies the oat output destination via a file descriptor.
+      Example: --oat-file=/system/framework/boot.oat
+  --oat-location=<oat-name>: specifies a symbolic name for the file corresponding
+      to the file descriptor specified by --oat-fd.
+      Example: --oat-location=/data/dalvik-cache/system@app@Calculator.apk.oat
+  --oat-symbols=<file.oat>: specifies the oat output destination with full symbols.
+      Example: --oat-symbols=/symbols/system/framework/boot.oat
+  --bitcode=<file.bc>: specifies the optional bitcode filename.
+      Example: --bitcode=/system/framework/boot.bc
+  --image=<file.art>: specifies the output image filename.
+      Example: --image=/system/framework/boot.art
+  --image-classes=<classname-file>: specifies classes to include in an image.
+      Example: --image=frameworks/base/preloaded-classes
+  --base=<hex-address>: specifies the base address when creating a boot image.
+      Example: --base=0x50000000
+  --boot-image=<file.art>: provide the image file for the boot class path.
+      Example: --boot-image=/system/framework/boot.art
+      Default: <host-prefix>/system/framework/boot.art
+  --host-prefix=<path>: used to translate host paths to target paths during
+      cross compilation.
+      Example: --host-prefix=out/target/product/crespo
+      Default: $ANDROID_PRODUCT_OUT
+  --android-root=<path>: used to locate libraries for portable linking.
+      Example: --android-root=out/host/linux-x86
+      Default: $ANDROID_ROOT
+  --instruction-set=(arm|mips|x86): compile for a particular instruction
+      set.
+      Example: --instruction-set=x86
+      Default: arm
+  --compiler-backend=(Quick|QuickGBC|Portable): select compiler backend
+      set.
+      Example: --instruction-set=Portable
+      Default: Quick
+  --host: used with Portable backend to link against host runtime libraries
+  --dump-timing: display a breakdown of where time was spent
+  --runtime-arg <argument>: used to specify various arguments for the runtime,
+      such as initial heap size, maximum heap size, and verbose output.
+      Use a separate --runtime-arg switch for each argument.
+      Example: --runtime-arg -Xms256m

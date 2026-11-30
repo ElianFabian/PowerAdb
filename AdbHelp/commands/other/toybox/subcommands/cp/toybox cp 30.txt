@@ -1,0 +1,30 @@
+usage: cp [--preserve=motcxa] [-adfHiLlnPpRrsTv] SOURCE... DEST
+
+Copy files from SOURCE to DEST.  If more than one SOURCE, DEST must
+be a directory.
+-v	Verbose
+-T	DEST always treated as file, max 2 arguments
+-s	Symlink instead of copy
+-r	Synonym for -R
+-R	Recurse into subdirectories (DEST must be a directory)
+-p	Preserve timestamps, ownership, and mode
+-P	Do not follow symlinks [default]
+-n	No clobber (don't overwrite DEST)
+-l	Hard link instead of copy
+-L	Follow all symlinks
+-i	Interactive, prompt before overwriting existing DEST
+-H	Follow symlinks listed on command line
+-f	Delete destination files we can't write to
+-F	Delete any existing destination file first (--remove-destination)
+-d	Don't dereference symlinks
+-D	Create leading dirs under DEST (--parents)
+-a	Same as -dpr
+--preserve takes either a comma separated list of attributes, or the first
+letter(s) of:
+
+        mode - permissions (ignore umask for rwx, copy suid and sticky bit)
+   ownership - user and group
+  timestamps - file creation, modification, and access times.
+     context - security context
+       xattr - extended attributes
+         all - all of the above

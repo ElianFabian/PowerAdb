@@ -1,0 +1,15 @@
+{
+  "requestId": "ba4ec5ba4bed7c3b2ce548829c516e812db54b0620cf940d7045241f95df6c69",
+  "classifications": [
+    {
+      "diffId": "9e9d4e1debbcccbe33433cedee5559731245567356d95412c2cbab4aa3db22ca",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds notification; Sends a Face re-enrollment notification.",
+      "evidenceLines": [
+        "+  notification",
+        "+     Sends a Face re-enrollment notification"
+      ]
+    }
+  ]
+}

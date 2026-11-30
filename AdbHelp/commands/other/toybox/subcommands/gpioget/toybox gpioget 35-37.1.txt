@@ -1,0 +1,8 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: gpioget [-l] CHIP LINE...
+
+Gets the values of the given lines on CHIP. Use gpiofind to convert line
+names to numbers.
+
+-l	Active low

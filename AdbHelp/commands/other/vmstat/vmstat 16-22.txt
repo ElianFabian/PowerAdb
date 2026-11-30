@@ -1,0 +1,7 @@
+Invalid argument "--help".
+Usage: vmstat [ -h ] [ -n iterations ] [ -d delay ] [ -r header_repeat ]
+    -n iterations     How many rows of data to print.
+    -d delay          How long to sleep between rows.
+    -r header_repeat  How many rows to print before repeating
+                      the header.  Zero means never repeat.
+    -h                Displays this help screen.

@@ -1,0 +1,11 @@
+Toybox 0.8.9-android multicall binary (see toybox --help)
+
+usage: watch [-teb] [-n SEC] PROG ARGS
+
+Run PROG every -n seconds, showing output. Hit q to quit.
+
+-n	Loop period in seconds (default 2)
+-t	Don't print header
+-e	Exit on error
+-b	Beep on command error
+-x	Exec command directly (vs "sh -c")

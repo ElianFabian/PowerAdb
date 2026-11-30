@@ -1,0 +1,7 @@
+usage: rm [-fiRr] FILE...
+
+Remove each argument from the filesystem.
+
+-f	force: remove without confirmation, no error if it doesn't exist
+-i	interactive: prompt for confirmation
+-rR	recursive: remove directory contents

@@ -1,0 +1,14 @@
+{
+  "requestId": "ee2cf6509fc363c4f672760d9a28e685d6b714edbe984e5687eb81cac152cea8",
+  "classifications": [
+    {
+      "diffId": "4c2bbb528a5ff2a1da612e6cf5d0bc455c621bacddea0130dcd3fd13d8cedea4",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "on_device_intelligence adds get-configurations to list the configured services and namespace.",
+      "evidenceLines": [
+        "+  get-configurations To get the names of services and device config namespace that are currently being used from the overlay config."
+      ]
+    }
+  ]
+}

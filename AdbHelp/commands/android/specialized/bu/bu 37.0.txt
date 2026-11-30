@@ -1,0 +1,29 @@
+Usage: bu <command> [options]
+
+Commands:
+  backup [-user USER_ID] [-apk|-noapk] [-obb|-noobb] [-shared|-noshared]
+         [-all] [-system|-nosystem] [-widgets|-nowidgets]
+         [-compress|-nocompress] [-keyvalue|-nokeyvalue] [PACKAGE...]
+    Write an archive of the device's data to stdout.
+    The package list is optional if -all or -shared is supplied.
+    Example: bu backup -all -apk > backup.ab
+
+  restore [-user USER_ID]
+    Restore device contents from stdin.
+    Example: bu restore < backup.ab
+
+Global options:
+  -user USER_ID: user ID for which to perform the operation (default - system user)
+
+Options for 'backup':
+  -apk/-noapk: do/don't back up .apk files (default -noapk)
+  -obb/-noobb: do/don't back up .obb files (default -noobb)
+  -shared|-noshared: do/don't back up shared storage (default -noshared)
+  -all: back up all installed applications
+  -system|-nosystem: include system apps in -all (default -system)
+  -widgets|-nowidgets: do/don't back up widget data (default: -nowidgets)
+  -compress|-nocompress: enable/disable compression of the backup data (default: -compress)
+  -keyvalue|-nokeyvalue: do/don't back up apps that are key/value based
+                         (default: -nokeyvalue)
+
+'restore' command does not take any package names or options other than -user.

@@ -1,0 +1,6 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: dos2unix [FILE...]
+
+Convert newline format from dos "\r\n" to unix "\n".
+If no files listed copy from stdin, "-" is a synonym for stdin.

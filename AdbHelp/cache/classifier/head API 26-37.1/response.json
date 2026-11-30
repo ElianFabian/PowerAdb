@@ -1,0 +1,76 @@
+{
+  "requestId": "4ee30fe181231fbe929f8e3dae045f13aa334ea507ffcd1cc085a1f9192a6ae7",
+  "classifications": [
+    {
+      "diffId": "616414de67399eb6cdee23cf9520c957aae345528ad3f223c740353662243a65",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds byte-count selection and controls for suppressing or forcing file headers.",
+      "evidenceLines": [
+        "+-c\tNumber of bytes to copy",
+        "+-q\tNever print headers",
+        "+-v\tAlways print headers"
+      ]
+    },
+    {
+      "diffId": "ac0bcdadbd096c2108d3a9064ba8a885d61c3bd7d234c7a409abef6da2697056",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only changes operand placeholder capitalization in the usage synopsis.",
+      "evidenceLines": [
+        "-usage: head [-n number] [file...]",
+        "+usage: head [-n NUM] [FILE...]"
+      ]
+    },
+    {
+      "diffId": "cfe0cb27be4e2c38d804695a542e4d62e45cc9a7c13fc74f5a3b0e2cb0b8ee56",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Adds only the Toybox multicall version banner.",
+      "evidenceLines": [
+        "+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "30dbb9f09805abc31e783a6d0f1d6c6cd405885f889fe471e89bc6fad6f52773",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only changes the Toybox banner version and wording.",
+      "evidenceLines": [
+        "-Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)",
+        "+Toybox 0.8.6-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "4c9dc412dc0383ccf14b8f38b5f0798c389412da0c56756e794b44a68834caa8",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only changes the Toybox multicall version banner.",
+      "evidenceLines": [
+        "-Toybox 0.8.6-android multicall binary (see toybox --help)",
+        "+Toybox 0.8.9-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "489ce8113d9ceabffbc1ce37371333597b0e2f127cc08366bfa9702d5a5bf9fc",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Adds the previously documented -c, -q, and -v options to the usage synopsis without changing their behavior.",
+      "evidenceLines": [
+        "-usage: head [-n NUM] [FILE...]",
+        "+usage: head [-cn NUM] [-qv] [FILE...]"
+      ]
+    },
+    {
+      "diffId": "7e310f182ebc538ef92f1104be030623cc432d9057072af1d166c63d87dc9b9f",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only changes the Toybox multicall version banner.",
+      "evidenceLines": [
+        "-Toybox 0.8.11-android multicall binary (see toybox --help)",
+        "+Toybox 0.8.13-android multicall binary (see toybox --help)"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

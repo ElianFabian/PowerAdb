@@ -1,0 +1,7 @@
+Vibrator commands:
+  help
+    Prints this help text.
+
+  vibrate duration [description]
+    Vibrates for duration milliseconds; ignored when device is on DND
+    (Do Not Disturb) mode.

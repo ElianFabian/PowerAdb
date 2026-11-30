@@ -1,0 +1,7 @@
+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)
+
+usage: fsync [-d] [FILE...]
+
+Synchronize a file's in-core state with storage device.
+
+-d	Avoid syncing metadata

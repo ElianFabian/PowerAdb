@@ -1,0 +1,7 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: uuencode [-m] [INFILE] ENCODE_FILENAME
+
+Uuencode stdin (or INFILE) to stdout, with ENCODE_FILENAME in the output.
+
+-m	Base64

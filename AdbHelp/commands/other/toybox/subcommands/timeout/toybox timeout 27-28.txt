@@ -1,0 +1,11 @@
+usage: timeout [-k LENGTH] [-s SIGNAL] LENGTH COMMAND...
+
+Run command line as a child process, sending child a signal if the
+command doesn't exit soon enough.
+
+Length can be a decimal fraction. An optional suffix can be "m"
+(minutes), "h" (hours), "d" (days), or "s" (seconds, the default).
+
+-s	Send specified signal (default TERM)
+-k	Send KILL signal if child still running this long after first signal
+-v	Verbose

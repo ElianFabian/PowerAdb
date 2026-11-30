@@ -1,0 +1,10 @@
+ContentSafetyShellCommand commands:
+  help
+    Print this help text.
+
+  set-temporary-services [ContentSafetyServiceComponentName] [ContentSafetySandBoxedServiceComponentName] [ContentSafetySettingsServiceComponentName] [DURATION]
+    Temporarily (for DURATION ms) changes the service implementations.
+    To reset, call without any arguments.
+  get-services To get the names of services that are currently being used.
+  set-service-enabled Sets the enabled state of the service..
+  clear-feature-enabled-map clears the cached featureEnabled map.

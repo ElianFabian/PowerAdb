@@ -1,0 +1,26 @@
+{
+  "requestId": "7a3bccb389db2f1c43f5dda9f3550e1d99d0cff09549320914a84380236d4d48",
+  "classifications": [
+    {
+      "diffId": "6f4fbbecc6e7ffca218e985c19cf1ebd2841b25e017c181eb401802fdd7aef8e",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The device-owner, profile-owner, and remove-active-admin forms remove the optional --name argument.",
+      "evidenceLines": [
+        "-  set-device-owner [ --user <USER_ID> | current *EXPERIMENTAL* ] [ --name <NAME> ] [ --device-owner-only ]<COMPONENT>",
+        "+  set-device-owner [ --user <USER_ID> | current *EXPERIMENTAL* ] [ --device-owner-only ]<COMPONENT>",
+        "-  set-profile-owner [ --user <USER_ID> | current ] [ --name <NAME> ] <COMPONENT>"
+      ]
+    },
+    {
+      "diffId": "2603932c96df0c5cd8e0be62695aec4a203afca7ca0fddab25d247055493039f",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The owner-setting operations gain an optional provisioning-context argument.",
+      "evidenceLines": [
+        "+  set-active-admin [ --user <USER_ID> | current ] [ --provisioning-context <PROVISIONING_CONTEXT>] <COMPONENT>",
+        "+  set-device-owner [ --user <USER_ID> | current *EXPERIMENTAL* ] [ --device-owner-only ] [ --provisioning-context <PROVISIONING_CONTEXT>] <COMPONENT>"
+      ]
+    }
+  ]
+}

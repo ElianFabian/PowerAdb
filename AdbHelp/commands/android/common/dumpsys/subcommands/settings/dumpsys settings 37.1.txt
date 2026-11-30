@@ -1,0 +1,4 @@
+Settings provider dump options:
+  [-h] [--proto]
+  -h: print this help.
+  --proto: dump as protobuf.

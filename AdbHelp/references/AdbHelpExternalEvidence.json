@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "command": "shell cmp",
+      "apiLevels": ["19", "22"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+/4ae741bb34b9fe397986663e108a5091ea9ee29e/toolbox/cmp.c"
+    },
+    {
+      "command": "shell mktemp",
+      "apiLevels": ["27", "30", "35"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/external/toybox/+/8d95074/main.c"
+    },
+    {
+      "command": "shell fallocate",
+      "apiLevels": ["27", "30", "35"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/external/toybox/+/8d95074/main.c"
+    },
+    {
+      "command": "shell fsck.f2fs",
+      "apiLevels": ["27", "30", "35"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/external/f2fs-tools/+/a9066a4e23ec95265941e69eed12a2c1306d1527/fsck/main.c#799"
+    },
+    {
+      "command": "shell hid",
+      "apiLevels": ["27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "36.1", "37.0", "37.1"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-14.0.0_r1/cmds/hid/src/com/android/commands/hid/Hid.java#38"
+    },
+    {
+      "command": "shell simpleperf_app_runner",
+      "apiLevels": ["29", "30", "31", "32", "33", "34", "35"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/system/sepolicy/+/refs/heads/android13-qpr3-c-s3-release/private/simpleperf_app_runner.te"
+    },
+    {
+      "command": "shell preopt2cachename",
+      "apiLevels": ["33"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/system/extras/+/refs/tags/android-13.0.0_r1/preopt2cachename/preopt2cachename.cpp"
+    },
+    {
+      "command": "shell bootstat",
+      "apiLevels": ["24", "31", "37.1"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core.git/+/bf4107b06399db14fca5bc3a0470617433ce5edb/bootstat/bootstat.cpp"
+    },
+    {
+      "command": "shell bugreportz",
+      "apiLevels": ["24", "31", "37.1"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/native/+/d65a388e1b426afb1a4e4c5dd9b47c605ed26b96%5E2..d65a388e1b426afb1a4e4c5dd9b47c605ed26b96/"
+    },
+    {
+      "command": "shell dexdiag",
+      "apiLevels": ["26", "27", "29"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/art/+/ef21fb5f2520c604a6d5659452488a93433ee85a/dexlayout/dexdiag.cc"
+    },
+    {
+      "command": "shell dexlist",
+      "apiLevels": ["24", "27", "29"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/art/+/002aca7141e7baf488b02f330b307f059c47a84d/dexlist/dexlist.cc"
+    },
+    {
+      "command": "shell lshal",
+      "apiLevels": ["26", "31", "37.1"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/native/+/dfdc1559f224c2ec81d3957ba7ce3e337abc67d6/cmds/lshal/Lshal.cpp"
+    },
+    {
+      "command": "shell unwind_symbols",
+      "apiLevels": ["29", "31", "34"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+/08ba9b1412f0bbf381b7069bf15e536ef5c4ba64/libunwindstack/tools/unwind_symbols.cpp"
+    },
+    {
+      "command": "shell dumpsys dropbox",
+      "apiLevels": ["24", "25"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/+/android-7.1.2_r36/services/core/java/com/android/server/DropBoxManagerService.java#484"
+    },
+    {
+      "command": "shell dumpsys window",
+      "apiLevels": ["35"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/+/cb9c2b77d3a7bc2d2920c93732782a6217666ba5/services/core/java/com/android/server/wm/WindowManagerService.java"
+    },
+    {
+      "command": "shell dumpsys package",
+      "apiLevels": ["35"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/services/core/java/com/android/server/pm/DumpHelper.java"
+    },
+    {
+      "command": "shell dumpsys meminfo",
+      "apiLevels": ["35"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/+/refs/heads/android15-release/services/core/java/com/android/server/am/ActivityManagerService.java"
+    },
+    {
+      "command": "shell route",
+      "apiLevels": ["22"],
+      "purpose": "FUNCTIONALITY_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/system/core/+show/android-5.1.1_r1/toolbox/route.c"
+    },
+    {
+      "command": "shell cmd accessibility",
+      "apiLevels": ["28","29","30","31","32","33","34","35","36","36.1"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/%2B/aml_sdk_331812000/services/accessibility/java/com/android/server/accessibility/AccessibilityShellCommand.java"
+    },
+    {
+      "command": "shell cmd account",
+      "apiLevels": ["28","29","30","31","32","33","34","35","36","36.1","37.0","37.1"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/%2B/ffd303312bb30bbbe5b8f5607bffe1895bd90ea8/services/core/java/com/android/server/accounts/AccountManagerServiceShellCommand.java"
+    },
+    {
+      "command": "shell cmd audio",
+      "apiLevels": ["33","34","35","36","36.1","37.0","37.1"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/%2B/refs/heads/android15-release/services/core/java/com/android/server/audio/AudioManagerShellCommand.java"
+    },
+    {
+      "command": "shell cmd input",
+      "apiLevels": ["24","25","26","27"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/base.git/+/android-cts-8.1_r7/services/core/java/com/android/server/input/InputManagerService.java"
+    },
+    {
+      "command": "shell cmd print",
+      "apiLevels": ["28","29","30","31","32","33","34","35","36","36.1","37.0","37.1"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/prebuilts/fullsdk/sources/android-30/%2B/refs/heads/androidx-room-release/com/android/server/print/PrintShellCommand.java"
+    },
+    {
+      "command": "shell cmd sensor_privacy",
+      "apiLevels": ["31","32","33","34","35","36","36.1","37.0","37.1"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/+/70154c60f62b/services/core/java/com/android/server/SensorPrivacyService.java"
+    },
+    {
+      "command": "shell cmd settings",
+      "apiLevels": ["26","27","28"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/prebuilts/fullsdk/sources/android-28/%2B/refs/heads/androidx-viewpager2-release/com/android/providers/settings/SettingsService.java#130"
+    },
+    {
+      "command": "shell cmd slice",
+      "apiLevels": ["28","29","30","31","32","33","34","35","36","36.1","37.0","37.1"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/+/bf470778925c/services/core/java/com/android/server/slice/SliceShellCommand.java"
+    },
+    {
+      "command": "shell cmd user",
+      "apiLevels": ["24","25","26","27","28"],
+      "purpose": "HELP_PROBE",
+      "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/%2B/android-8.1.0_r33/services/core/java/com/android/server/pm/UserManagerService.java#3346"
+    }
+  ]
+}

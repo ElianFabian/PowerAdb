@@ -1,0 +1,17 @@
+gsi_tool - command-line tool for installing GSI images.
+
+Usage:
+  gsi_tool <disable|install|wipe|status> [options]
+
+  disable      Disable the currently installed GSI.
+  enable       [-s, --single-boot]
+               [-d, --dsuslot slotname]
+               Enable a previously disabled GSI.
+  install      Install a new GSI. Specify the image size with
+               --gsi-size and the desired userdata size with
+               --userdata-size (the latter defaults to 8GiB)
+               --wipe (remove old gsi userdata first)
+  wipe         Completely remove a GSI and its associated data
+  wipe-data    Ensure the GSI's userdata will be formatted
+  cancel       Cancel the installation
+  status       Show status

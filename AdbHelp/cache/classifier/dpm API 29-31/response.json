@@ -1,0 +1,26 @@
+{
+  "requestId": "e39b5f43fc5da1e69335bb07e1698e51ee7d9bdc7e14540125831b2a6739ca2b",
+  "classifications": [
+    {
+      "diffId": "c9500b5949c793841e036989911945149aaf032d041227b747dd5616ea05697e",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The dpm help replaces grant-profile-owner-device-ids-access with mark-profile-owner-on-organization-owned-device, changing the documented operation name.",
+      "evidenceLines": [
+        "-usage: dpm grant-profile-owner-device-ids-access: [ --user <USER_ID> | current ] <COMPONENT>",
+        "+usage: dpm mark-profile-owner-on-organization-owned-device: [ --user <USER_ID> | current ] <COMPONENT>"
+      ]
+    },
+    {
+      "diffId": "a28f62786eefc469d5ab60d90a9080014b984873cc81af274b0f54848857647c",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The dpm help adds safety-operation inspection and simulation commands while retaining the existing owner-management operations.",
+      "evidenceLines": [
+        "+  is-operation-safe <OPERATION_ID>",
+        "+  is-operation-safe-by-reason <REASON_ID>",
+        "+  set-operation-safe <OPERATION_ID> <REASON_ID>"
+      ]
+    }
+  ]
+}

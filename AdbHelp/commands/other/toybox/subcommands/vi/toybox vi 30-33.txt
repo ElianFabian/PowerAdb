@@ -1,0 +1,6 @@
+Toybox 0.8.6-android multicall binary (see toybox --help)
+
+usage: vi [-s script] FILE
+-s script: run script file
+Visual text editor. Predates the existence of standardized cursor keys,
+so the controls are weird and historical.

@@ -1,0 +1,13 @@
+Usage: logwrapper [-a] [-d] [-k] BINARY [ARGS ...]
+
+Forks and executes BINARY ARGS, redirecting stdout and stderr to
+the Android logging system. Tag is set to BINARY, priority is
+always LOG_INFO.
+
+-a: Causes logwrapper to do abbreviated logging.
+    This logs up to the first 4K and last 4K of the command
+    being run, and logs the output when the command exits
+-d: Causes logwrapper to SIGSEGV when BINARY terminates
+    fault address is set to the status of wait()
+-k: Causes logwrapper to log to the kernel log instead of
+    the Android system log

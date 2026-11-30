@@ -1,0 +1,11 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: restorecon [-D] [-F] [-R] [-n] [-v] FILE...
+
+Restores the default security contexts for the given files.
+
+-D	Apply to /data/data too
+-F	Force reset
+-R	Recurse into directories
+-n	Don't make any changes; useful with -v to see what would change
+-v	Verbose

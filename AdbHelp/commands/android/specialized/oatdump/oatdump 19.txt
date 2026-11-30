@@ -1,0 +1,20 @@
+Usage: oatdump [options] ...
+    Example: oatdump --image=$ANDROID_PRODUCT_OUT/system/framework/boot.art --host-prefix=$ANDROID_PRODUCT_OUT
+    Example: adb shell oatdump --image=/system/framework/boot.art
+
+  --oat-file=<file.oat>: specifies an input oat filename.
+      Example: --oat-file=/system/framework/boot.oat
+
+  --image=<file.art>: specifies an input image filename.
+      Example: --image=/system/framework/boot.art
+
+  --boot-image=<file.art>: provide the image file for the boot class path.
+      Example: --boot-image=/system/framework/boot.art
+
+  --host-prefix may be used to translate host paths to target paths during
+      cross compilation.
+      Example: --host-prefix=out/target/product/crespo
+      Default: $ANDROID_PRODUCT_OUT
+
+  --output=<file> may be used to send the output to a file.
+      Example: --output=/tmp/oatdump.txt

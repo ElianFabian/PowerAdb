@@ -1,0 +1,29 @@
+{
+  "requestId": "81f4ecad99b75da7a5fd582d9b38d0f839e9e5797ef302097462ec9a55b839be",
+  "classifications": [
+    {
+      "diffId": "9e9a64684c9d15e23c9055b480396d16b1fff12d0b5790008c7e678859a8303f",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Input adds touchnavigation as a tap and swipe source and adds an optional swipe duration.",
+      "evidenceLines": [
+        "-       input [touchscreen|touchpad] tap <x> <y>",
+        "+       input [touchscreen|touchpad|touchnavigation] tap <x> <y>",
+        "-       input [touchscreen|touchpad] swipe <x1> <y1> <x2> <y2>",
+        "+       input [touchscreen|touchpad|touchnavigation] swipe <x1> <y1> <x2> <y2> [duration(ms)]"
+      ]
+    },
+    {
+      "diffId": "4adb319ab16f24d626aae67fd7e99b5055e1162446496790c17f84d9c5b9f715",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Input adds optional --doubletap, accepts CANCEL for motionevent, and adds keycombination.",
+      "evidenceLines": [
+        "-      keyevent [--longpress] <key code number or name> ... (Default: keyboard)",
+        "+      keyevent [--longpress|--doubletap] <key code number or name> ... (Default: keyboard)",
+        "-      motionevent <DOWN|UP|MOVE> <x> <y> (Default: touchscreen)",
+        "+      motionevent <DOWN|UP|MOVE|CANCEL> <x> <y> (Default: touchscreen)"
+      ]
+    }
+  ]
+}

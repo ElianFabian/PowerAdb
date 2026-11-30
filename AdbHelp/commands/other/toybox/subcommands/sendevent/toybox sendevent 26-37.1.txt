@@ -1,0 +1,5 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: sendevent DEVICE TYPE CODE VALUE
+
+Sends a Linux input event.

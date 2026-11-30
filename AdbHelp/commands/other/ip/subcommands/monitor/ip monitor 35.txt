@@ -1,0 +1,4 @@
+Usage: ip monitor [ all | LISTofOBJECTS ] [ FILE ] [ label ] [all-nsid] [dev DEVICE]
+LISTofOBJECTS := link | address | route | mroute | prefix |
+                 neigh | netconf | rule | nsid
+FILE := file FILENAME

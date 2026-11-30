@@ -1,0 +1,24 @@
+Usage: ip xfrm policy { add | update } dir DIR SELECTOR [ index INDEX ] [ ptype PTYPE ]
+        [ action ACTION ] [ priority PRIORITY ] [ flag FLAG-LIST ] [ LIMIT-LIST ] [ TMPL-LIST ] [mark MARK [mask MASK]]
+Usage: ip xfrm policy { delete | get } dir DIR [ SELECTOR | index INDEX ] [ ptype PTYPE ] [mark MARK [mask MASK]]
+Usage: ip xfrm policy { deleteall | list } [ dir DIR ] [ SELECTOR ]
+        [ index INDEX ] [ action ACTION ] [ priority PRIORITY ]  [ flag FLAG-LIST ]
+Usage: ip xfrm policy flush [ ptype PTYPE ]
+Usage: ip xfrm count
+PTYPE := [ main | sub ](default=main)
+DIR := [ in | out | fwd ]
+SELECTOR := src ADDR[/PLEN] dst ADDR[/PLEN] [ UPSPEC ] [ dev DEV ]
+UPSPEC := proto PROTO [ [ sport PORT ] [ dport PORT ] |
+                        [ type NUMBER ] [ code NUMBER ] ]
+ACTION := [ allow | block ](default=allow)
+FLAG-LIST := [ FLAG-LIST ] FLAG
+FLAG := [ localok ]
+LIMIT-LIST := [ LIMIT-LIST ] | [ limit LIMIT ]
+LIMIT := [ [time-soft|time-hard|time-use-soft|time-use-hard] SECONDS ] |
+         [ [byte-soft|byte-hard] SIZE ] | [ [packet-soft|packet-hard] NUMBER ]
+TMPL-LIST := [ TMPL-LIST ] | [ tmpl TMPL ]
+TMPL := ID [ mode MODE ] [ reqid REQID ] [ level LEVEL ]
+ID := [ src ADDR ] [ dst ADDR ] [ proto XFRM_PROTO ] [ spi SPI ]
+XFRM_PROTO := [ esp | ah | comp | route2 | hao ]
+MODE := [ transport | tunnel | beet ](default=transport)
+LEVEL := [ required | use ](default=required)

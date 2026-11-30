@@ -1,0 +1,13 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: hwclock [-rswtlu] [-f FILE]
+
+Get/set the hardware clock. Default is hwclock -ruf /dev/rtc0
+
+-f	Use specified device FILE instead of /dev/rtc0 (--rtc)
+-l	Hardware clock uses localtime (--localtime)
+-r	Show hardware clock time (--show)
+-s	Set system time from hardware clock (--hctosys)
+-t	Inform kernel of non-UTC clock's timezone so it returns UTC (--systz)
+-u	Hardware clock uses UTC (--utc)
+-w	Set hardware clock from system time (--systohc)

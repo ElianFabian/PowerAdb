@@ -1,0 +1,10 @@
+usage: cat [-etuv] [file...]
+
+Copy (concatenate) files to stdout.  If no files listed, copy from stdin.
+Filename "-" is a synonym for stdin.
+
+-e	Mark each newline with $
+-t	Show tabs as ^I
+-u	Copy one byte at a time (slow).
+-v	Display nonprinting characters as escape sequences. Use M-x for
+	high ascii characters (>127), and ^x for other nonprinting chars.

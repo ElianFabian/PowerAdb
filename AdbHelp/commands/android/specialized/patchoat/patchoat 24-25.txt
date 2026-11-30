@@ -1,0 +1,42 @@
+Usage: patchoat [options]...
+
+  --instruction-set=<isa>: Specifies the instruction set the patched code is
+      compiled for. Required if you use --input-oat-location
+
+  --input-oat-file=<file.oat>: Specifies the exact filename of the oat file to be
+      patched.
+
+  --input-oat-fd=<file-descriptor>: Specifies the file-descriptor of the oat file
+      to be patched.
+
+  --input-oat-location=<file.oat>: Specifies the 'location' to read the patched
+      oat file from. If used one must also supply the --instruction-set
+
+  --input-image-location=<file.art>: Specifies the 'location' of the image file to
+      be patched. If --instruction-set is not given it will use the instruction set
+      extracted from the --input-oat-file.
+
+  --output-oat-file=<file.oat>: Specifies the exact file to write the patched oat
+      file to.
+
+  --output-oat-fd=<file-descriptor>: Specifies the file-descriptor to write the
+      the patched oat file to.
+
+  --output-image-file=<file.art>: Specifies the exact file to write the patched
+      image file to.
+
+  --base-offset-delta=<delta>: Specify the amount to change the old base-offset by.
+      This value may be negative.
+
+  --patched-image-location=<file.art>: Relocate the oat file to be the same as the
+      image at the given location. If used one must also specify the
+      --instruction-set flag. It will search for this image in the same way that
+      is done when loading one.
+
+  --lock-output: Obtain a flock on output oat file before starting.
+
+  --no-lock-output: Do not attempt to obtain a flock on output oat file.
+
+  --dump-timings: dump out patch timing information
+
+  --no-dump-timings: do not dump out patch timing information

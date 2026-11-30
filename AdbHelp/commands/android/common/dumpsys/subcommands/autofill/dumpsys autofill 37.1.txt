@@ -1,0 +1,1 @@
+Usage: dumpsys autofill [--ui-only|--no-history]

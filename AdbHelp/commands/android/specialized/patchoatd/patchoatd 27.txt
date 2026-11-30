@@ -1,0 +1,17 @@
+Usage: patchoat [options]...
+
+  --instruction-set=<isa>: Specifies the instruction set the patched code is
+      compiled for (required).
+
+  --input-image-location=<file.art>: Specifies the 'location' of the image file to
+      be patched.
+
+  --output-image-file=<file.art>: Specifies the exact file to write the patched
+      image file to.
+
+  --base-offset-delta=<delta>: Specify the amount to change the old base-offset by.
+      This value may be negative.
+
+  --dump-timings: dump out patch timing information
+
+  --no-dump-timings: do not dump out patch timing information

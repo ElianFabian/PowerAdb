@@ -1,0 +1,95 @@
+{
+  "requestId": "ba3df4d1c8b0ba13b094cac9f2be56b341b26d62b1cdaf9469cb558710f9d8b9",
+  "classifications": [
+    {
+      "diffId": "ca3496d2dd530ff6b90cc3cf003482e7352d38ca3e7cd2c1eb38f4b3a261bc99",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds sms; SMS Commands..",
+      "evidenceLines": [
+        "+  sms",
+        "+    SMS Commands."
+      ]
+    },
+    {
+      "diffId": "cfd7ec019b6a4fcfb02a878c82a2beb2c1c70313ae3921a1954666ca2bd5d3f5",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes sms; data.",
+      "evidenceLines": [
+        "-  sms",
+        "+  data"
+      ]
+    },
+    {
+      "diffId": "c23d8d74497893f0f8ff65848fee9dafc89bfbe4ad7b816565f7f6e256b11ca0",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds uce; RCS User Capability Exchange Commands..",
+      "evidenceLines": [
+        "+  uce",
+        "+    RCS User Capability Exchange Commands."
+      ]
+    },
+    {
+      "diffId": "a5c30e4319ed36d901d59e7a40bab468bc62269e829aa14744534b518fc55929",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds radio; Radio Commands..",
+      "evidenceLines": [
+        "+  radio",
+        "+    Radio Commands."
+      ]
+    },
+    {
+      "diffId": "e186a130113c9af909bc8c55d29cb20f33ae788c9dba4bb26c18937e9f2ccf90",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds Satellite Commands:; set-satellite-service-package-name [-s SERVICE_PACKAGE_NAME].",
+      "evidenceLines": [
+        "+Satellite Commands:",
+        "+  set-satellite-service-package-name [-s SERVICE_PACKAGE_NAME]"
+      ]
+    },
+    {
+      "diffId": "f789dc2fcea2536eedd8fbdb32c4a94f492edbbbfd85aa5d010f8325986be74c",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds set-emergency-call-to-satellite-handover-type [-t HANDOVER_TYPE; -d DELAY_SECONDS] Override connectivity status in monitoring emergency.",
+      "evidenceLines": [
+        "+  set-emergency-call-to-satellite-handover-type [-t HANDOVER_TYPE",
+        "+    -d DELAY_SECONDS] Override connectivity status in monitoring emergency"
+      ]
+    },
+    {
+      "diffId": "136379d2392dee2a17a11a765ae4fa99f0da75c8258b24472afe3d015e1e3ae0",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds ims set-ims-service [-s SLOT_ID] [-u USER_ID] (-c | -d | -f) PACKAGE_NAME; -u: the user ID that the ImsService should be bound on. If no option.",
+      "evidenceLines": [
+        "+  ims set-ims-service [-s SLOT_ID] [-u USER_ID] (-c | -d | -f) PACKAGE_NAME",
+        "+      -u: the user ID that the ImsService should be bound on. If no option"
+      ]
+    },
+    {
+      "diffId": "0b70f9e2170f476cca6e102d28aa5191a2d5d8739a4d4b621069894faa9adf7d",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds RIL Commands:; send-ril-event stk-proactive-cmd [-s SLOT-ID] [-t TLV].",
+      "evidenceLines": [
+        "+RIL Commands:",
+        "+  send-ril-event stk-proactive-cmd [-s SLOT-ID] [-t TLV]"
+      ]
+    },
+    {
+      "diffId": "5d6dbc24abf0e865e494b186bebb4674da19240d36e8514c1f611e6b8ec7a5e7",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds get-phone-number <subId> <source>; Returns the phone number for the subId from the specific source..",
+      "evidenceLines": [
+        "+  get-phone-number <subId> <source>",
+        "+    Returns the phone number for the subId from the specific source."
+      ]
+    }
+  ]
+}

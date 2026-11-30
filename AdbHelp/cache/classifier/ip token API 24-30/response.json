@@ -1,0 +1,16 @@
+{
+  "requestId": "538bef1075767237c6196a0d6c46de55f93b37aa006ed1c40ff909ad3501bd3b",
+  "classifications": [
+    {
+      "diffId": "a3186ba29a436d07de78b57ef073082804ff4fdbaa4a8bc2abd00da635be8ebc",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented ip token command set adds del.",
+      "evidenceLines": [
+        "-Usage: ip token [ list | set | get ] [ TOKEN ] [ dev DEV ]",
+        "+Usage: ip token [ list | set | del | get ] [ TOKEN ] [ dev DEV ]"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

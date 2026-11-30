@@ -1,0 +1,9 @@
+usage: lsattr [-Radlv] [Files...]
+
+List file attributes on a Linux second extended file system.
+
+-R Recursively list attributes of directories and their contents.
+-a List all files in directories, including files that start with '.'.
+-d List directories like other files, rather than listing their contents.
+-l List long flag names.
+-v List the file's version/generation number.

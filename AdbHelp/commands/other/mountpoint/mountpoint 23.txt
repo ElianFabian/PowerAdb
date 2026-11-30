@@ -1,0 +1,6 @@
+usage: mountpoint [-q] [-d] directory
+       mountpoint [-q] [-x] device
+
+-q	Be quiet, return zero if directory is a mountpoint
+-d	Print major/minor device number of the directory
+-x	Print major/minor device number of the block device

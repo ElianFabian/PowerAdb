@@ -1,0 +1,10 @@
+Toybox 0.8.9-android multicall binary (see toybox --help)
+
+usage: mv [-finTv] [-t TARGET] SOURCE... [DEST]
+
+-f	Force copy by deleting destination file
+-i	Interactive, prompt before overwriting existing DEST
+-n	No clobber (don't overwrite DEST)
+-t	Move to TARGET dir (no DEST)
+-T	DEST always treated as file, max 2 arguments
+-v	Verbose

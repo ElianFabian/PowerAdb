@@ -1,0 +1,10 @@
+Recognized parameters:
+--all         show all records
+--clear       clear out saved records
+--heap        show heap usage (top 100)
+--help        display help
+--prefix X    process records for component X
+--since X     X < 0: records from -X seconds in the past
+              X = 0: ignore
+              X > 0: records from X seconds since Unix epoch
+--unreachable show unreachable memory (leaks)

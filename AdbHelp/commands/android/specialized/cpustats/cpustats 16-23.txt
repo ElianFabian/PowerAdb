@@ -1,0 +1,5 @@
+Usage cpustats [ -n iterations ] [ -d delay ] [ -c cpu ] [ -m ] [ -h ]
+    -n num  Updates to show before exiting.
+    -d num  Seconds to wait between updates.
+    -m      Display minimal output.
+    -h      Display this help screen.

@@ -1,0 +1,14 @@
+Usage: procrank [ -W ] [ -v | -r | -p | -u | -s | -h ]
+    -v  Sort by VSS.
+    -r  Sort by RSS.
+    -p  Sort by PSS.
+    -u  Sort by USS.
+    -s  Sort by swap.
+        (Default sort order is PSS.)
+    -R  Reverse sort order (default is descending).
+    -c  Only show cached (storage backed) pages
+    -C  Only show non-cached (ram/swap backed) pages
+    -k  Only show pages collapsed by KSM
+    -w  Display statistics for working set only.
+    -W  Reset working set of all processes.
+    -h  Display this help screen.

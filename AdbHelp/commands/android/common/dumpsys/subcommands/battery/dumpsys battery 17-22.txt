@@ -1,0 +1,3 @@
+Dump current battery state, or:
+  set [ac|usb|wireless|status|level|invalid] <value>
+  reset

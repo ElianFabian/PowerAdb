@@ -1,0 +1,39 @@
+{
+  "requestId": "543529c1a4979bbef22c8786d5a7e6e63b1d4f9ede32004c48c62f6c95064d32",
+  "classifications": [
+    {
+      "diffId": "65eaa50e270df0700d74b1570650f5e9a6ff63fc2c0b16ac6324dc021c540505",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Content adds the gettype subcommand to report a URI MIME type.",
+      "evidenceLines": [
+        "+",
+        "+usage: adb shell content gettype --uri <URI> [--user <USER_ID>]",
+        "+  Example:",
+        "+  # Show the mime-type of the URI"
+      ]
+    },
+    {
+      "diffId": "398eef2bcfe47a9a3063ddfc69695a92d5bbc31c0c944ddf291f63d864d0b2bc",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Content adds a write subcommand while revising the read example to use the ringtone cache URI.",
+      "evidenceLines": [
+        "-  # cat default ringtone to a file, then pull to host",
+        "-  adb shell 'content read --uri content://settings/system/ringtone > /mnt/sdcard/tmp.ogg' && adb pull /mnt/sdcard/tmp.ogg",
+        "+  adb shell 'content read --uri content://settings/system/ringtone_cache' > host.ogg",
+        "+"
+      ]
+    },
+    {
+      "diffId": "5a36914cf7964d11f4a41a1eeb09ac5e8f6193362c3af1be38058f72b45b20a1",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Content bindings add n as a supported null value type.",
+      "evidenceLines": [
+        "-  b - boolean, s - string, i - integer, l - long, f - float, d - double",
+        "+  b - boolean, s - string, i - integer, l - long, f - float, d - double, n - null"
+      ]
+    }
+  ]
+}

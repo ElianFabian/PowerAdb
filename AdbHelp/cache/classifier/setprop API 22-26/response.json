@@ -1,0 +1,25 @@
+{
+  "requestId": "b7054df85eb440503cd96bc498bd9f67848bf0f3abfb67541953bf5253bd4b77",
+  "classifications": [
+    {
+      "diffId": "03bdf820406a79bb58139842c6296e07ee1b573f2b826c742385e8a9f20d8e9b",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "The equivalent NAME/VALUE placeholders and additional description/diagnostic do not change setprop usage.",
+      "evidenceLines": [
+        "-usage: setprop <key> <value>",
+        "+usage: setprop NAME VALUE",
+        "+Sets an Android system property."
+      ]
+    },
+    {
+      "diffId": "99440e6fd36ff359c28e71f12349fc97baa9be6292081d18baaec6ad627a5ed5",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the no-argument diagnostic is removed; documented settings operations remain unchanged.",
+      "evidenceLines": [
+        "-setprop: Need 2 arguments"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "requestId": "f721ed1d3e07d3fcadc436bb4b2792ec8774668682b704b801167c5efce46492",
+  "classifications": [
+    {
+      "diffId": "14b1afec030416807375fc5f7a5b8c0e3fde9066410be2bacf6e426b89f96f88",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Netpolicy specifies boolean values and adds undefined as an accepted metered-network value.",
+      "evidenceLines": [
+        "-  list wifi-networks [BOOLEAN]",
+        "+  list wifi-networks [true|false]",
+        "-  set metered-network ID BOOLEAN",
+        "+  set metered-network ID [undefined|true|false]"
+      ]
+    },
+    {
+      "diffId": "3defb165a429bc821fea1ad5e6f4772e94e518d992cdf68453305879fbc4cd7e",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Netpolicy adds a command to set the data plan owner for a subscription.",
+      "evidenceLines": [
+        "+  set sub-plan-owner subId [packageName]",
+        "+    Sets the data plan owner package for subId."
+      ]
+    },
+    {
+      "diffId": "0b2f1a8757d481dd4d5a04a5b41aed3cbb3de9a37be6d146ec7d471ef26a7bd4",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Netpolicy adds commands to add and remove UIDs from the temporary app-idle whitelist.",
+      "evidenceLines": [
+        "+  add app-idle-whitelist UID",
+        "+    Adds a UID to the temporary app idle whitelist.",
+        "+  remove app-idle-whitelist UID",
+        "+    Removes a UID from the temporary app idle whitelist."
+      ]
+    }
+  ]
+}

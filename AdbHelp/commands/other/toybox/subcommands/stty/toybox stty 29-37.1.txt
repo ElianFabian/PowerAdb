@@ -1,0 +1,25 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: stty [-ag] [-F device] SETTING...
+
+Get/set terminal configuration.
+
+-F	Open device instead of stdin
+-a	Show all current settings (default differences from "sane")
+-g	Show all current settings usable as input to stty
+
+Special characters (syntax ^c or undef): intr quit erase kill eof eol eol2
+swtch start stop susp rprnt werase lnext discard
+
+Control/input/output/local settings as shown by -a, '-' prefix to disable
+
+Combo settings: cooked/raw, evenp/oddp/parity, nl, ek, sane
+
+N	set input and output speed (ispeed N or ospeed N for just one)
+cols N	set number of columns
+rows N	set number of rows
+line N	set line discipline
+min N	set minimum chars per read
+time N	set read timeout
+speed	show speed only
+size	show size only

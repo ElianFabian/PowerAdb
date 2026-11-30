@@ -1,0 +1,5 @@
+Usage: -b [<tid>]
+  -b dump backtrace to console, otherwise dump full tombstone file
+
+If tid specified, sends a request to debuggerd to dump that task.
+Otherwise, starts the debuggerd server.

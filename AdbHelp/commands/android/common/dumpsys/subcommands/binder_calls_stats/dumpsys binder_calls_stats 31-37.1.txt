@@ -1,0 +1,3 @@
+dumpsys binder_calls_stats options:
+  -a: Verbose
+  --work-source-uid <UID>: Dump binder calls from the UID

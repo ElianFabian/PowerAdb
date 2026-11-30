@@ -1,0 +1,1 @@
+usage: du [-H | -L | -P] [-a | -d depth | -s] [-cgkmrx] [file ...]

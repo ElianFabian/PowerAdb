@@ -1,0 +1,35 @@
+{
+  "requestId": "388c924ba8ed879b3d78a3507c23cce022769626a391027aa5e22c6a98dd5f49",
+  "classifications": [
+    {
+      "diffId": "301c4776cbd0c9d12e7e09b9c4976e5ffdc4a4545fb8f6bb729b039f69d203bf",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes downscale [0.3|0.35|0.4|0.45|0.5|0.55|0.6|0.65|0.7|0.75|0.8|0.85|0.9|disable] <PACKAGE_NAME>; downscale.",
+      "evidenceLines": [
+        "-  downscale [0.3|0.35|0.4|0.45|0.5|0.55|0.6|0.65|0.7|0.75|0.8|0.85|0.9|disable] <PACKAGE_NAME>",
+        "+  downscale"
+      ]
+    },
+    {
+      "diffId": "981c9b7728889f6559183e228ce69c2e8860f87a62d23067ccc4b44be204da0b",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes Deprecated. Please use set command.; Deprecated. Please use custom command..",
+      "evidenceLines": [
+        "-      Deprecated. Please use `set` command.",
+        "+      Deprecated. Please use `custom` command."
+      ]
+    },
+    {
+      "diffId": "1ebf2162a83f952c2428234fccd318a317213481eae3284812471410980fb12f",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes --fps [30|45|60|90|120|disable]: Set app to run at the specified fps,; --fps: Integer value to set app to run at the specified fps,.",
+      "evidenceLines": [
+        "-      --fps [30|45|60|90|120|disable]: Set app to run at the specified fps,",
+        "+      --fps: Integer value to set app to run at the specified fps,"
+      ]
+    }
+  ]
+}

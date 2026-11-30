@@ -1,0 +1,10 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: lsof [-lt] [-p PID1,PID2,...] [FILE...]
+
+List all open files belonging to all active processes, or processes using
+listed FILE(s).
+
+-l	list uids numerically
+-p	for given comma-separated pids only (default all pids)
+-t	terse (pid only) output

@@ -1,0 +1,13 @@
+Allowlist service (allowlist) commands:
+  help
+    Print this help text.
+  add-packages <ALLOWLIST_ID> <PACKAGE_NAME_1>:<CERT_DIGEST_HEX_1>,<PACKAGE_NAME_2>:<CERT_DIGEST_HEX_2>,...
+    Add a list of packages with their optional certificate digests in hex format to the shell allowlist for a given ID. Use a wildcard * to represent all packages.
+  add-package-multimap <ALLOWLIST_ID> <PACKAGE_NAME>:<CERT_DIGEST_HEX> <TARGET_APP_1>:<CERT_DEGEST_HEX_1>,<TARGET_APP_2>:<CERT_DEGEST_HEX_2>,...
+    Add a package with its certificate digest in hex format and a list of target apps with their optional certificate digests to the shell allowlist for a given ID. Use a wildcard * to represent all target apps.
+  remove-package <ALLOWLIST_ID> <PACKAGE_NAME>:<CERT_DIGEST>
+    Remove a package along with its associated target apps if any from the shell allowlist for a given ID.
+  clear-shell-allowlist <ALLOWLIST_ID>
+    Clear shell allowlist for a given allowlist ID.
+  list-shell-allowlist <ALLOWLIST_ID>
+    List shell allowlist for a given allowlist ID.

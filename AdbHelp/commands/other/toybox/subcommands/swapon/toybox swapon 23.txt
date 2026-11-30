@@ -1,0 +1,3 @@
+usage: swapon [-p priority] filename
+
+Enable swapping on a given device/file.

@@ -1,0 +1,74 @@
+{
+  "requestId": "1ccded5145fe915788408b023f2b268f9221899a64de34dba2adc6866491b311",
+  "classifications": [
+    {
+      "diffId": "3ed545ef6ed15d38b4c4a3f944486c68f497a39fff1b00eea34626bfdbd54373",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds enable-exclusive [--user USER_ID] [--category] PACKAGE; Enable overlay package PACKAGE and disable all other overlays for.",
+      "evidenceLines": [
+        "+  enable-exclusive [--user USER_ID] [--category] PACKAGE",
+        "+    Enable overlay package PACKAGE and disable all other overlays for"
+      ]
+    },
+    {
+      "diffId": "1fb7eca9eadc54a3e8071a1914535982b441b7e07e718cd5fbb1cda97f01b535",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes dump [--verbose] [--user USER_ID] [PACKAGE [PACKAGE [...]]]; dump [--verbose] [--user USER_ID] [[FIELD] PACKAGE].",
+      "evidenceLines": [
+        "-  dump [--verbose] [--user USER_ID] [PACKAGE [PACKAGE [...]]]",
+        "+  dump [--verbose] [--user USER_ID] [[FIELD] PACKAGE]"
+      ]
+    },
+    {
+      "diffId": "8404a3a4824aa32fec9e022484c5f468a5df4adf944fa46b7f6d45c06a4aa5b5",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds lookup [--verbose] PACKAGE-TO-LOAD PACKAGE:TYPE/NAME; Load a package and print the value of a given resource.",
+      "evidenceLines": [
+        "+  lookup [--verbose] PACKAGE-TO-LOAD PACKAGE:TYPE/NAME",
+        "+    Load a package and print the value of a given resource"
+      ]
+    },
+    {
+      "diffId": "49a25273809f2ae61de835ddb3e620ddc706e22cfab0a48b7f5c6e1120b06b19",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes dump [--verbose] [--user USER_ID] [[FIELD] PACKAGE]; dump [--verbose] [--user USER_ID] [[FIELD] PACKAGE[:NAME]].",
+      "evidenceLines": [
+        "-  dump [--verbose] [--user USER_ID] [[FIELD] PACKAGE]",
+        "+  dump [--verbose] [--user USER_ID] [[FIELD] PACKAGE[:NAME]]"
+      ]
+    },
+    {
+      "diffId": "5cd66ceb00a1849ed565af17e0adc152c5fd776a40a066316a3e4753afb9f78f",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes --name NAME PACKAGE:TYPE/NAME ENCODED-TYPE-ID ENCODED-VALUE; --name NAME [--file FILE].",
+      "evidenceLines": [
+        "-            --name NAME PACKAGE:TYPE/NAME ENCODED-TYPE-ID ENCODED-VALUE",
+        "+            --name NAME [--file FILE]"
+      ]
+    },
+    {
+      "diffId": "852888c2dfb5bf9772bfc41c156f5be797321675e2990c90734b65617bb8a8b2",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes PACKAGE:TYPE/NAME ENCODED-TYPE-ID/TYPE-NAME ENCODED-VALUE; PACKAGE:TYPE/NAME ENCODED-TYPE-ID|TYPE-NAME ENCODED-VALUE.",
+      "evidenceLines": [
+        "-            PACKAGE:TYPE/NAME ENCODED-TYPE-ID/TYPE-NAME ENCODED-VALUE",
+        "+            PACKAGE:TYPE/NAME ENCODED-TYPE-ID|TYPE-NAME ENCODED-VALUE"
+      ]
+    },
+    {
+      "diffId": "1590267ed6a3bad88880ce27286f5cbd0af9a228eb838c98ba4f6f23496d7a0e",
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "needsReview": false,
+      "evidence": "The documented interface removes fabricate [--user USER_ID] [--target-name OVERLAYABLE] --target PACKAGE.",
+      "evidenceLines": [
+        "-  fabricate [--user USER_ID] [--target-name OVERLAYABLE] --target PACKAGE"
+      ]
+    }
+  ]
+}

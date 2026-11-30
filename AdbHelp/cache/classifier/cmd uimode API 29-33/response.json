@@ -1,0 +1,35 @@
+{
+  "requestId": "531955c36fc2bd4644a00e01d9a90d1ae3cf5fe895360dba513f1790eae777e5",
+  "classifications": [
+    {
+      "diffId": "5f871a92f991c022be345cc2817a21c7ae987591126dbdc3b742c6b23494cc09",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds night [yes|no|auto|custom]; time [start|end] <ISO time>.",
+      "evidenceLines": [
+        "+  night [yes|no|auto|custom]",
+        "+  time [start|end] <ISO time>"
+      ]
+    },
+    {
+      "diffId": "0188990a3ee7500a47e9d9cc7c6cb1f7fc3197fbd4f197fe1b2846c96c24acc8",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds car [yes|no]; Set or read car mode..",
+      "evidenceLines": [
+        "+  car [yes|no]",
+        "+    Set or read car mode."
+      ]
+    },
+    {
+      "diffId": "a34bc2f7e56aedc4931f63a43570ae9572a1e45957d5c1219127411119bd97f0",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes night [yes|no|auto|custom]; night [yes|no|auto|custom_schedule|custom_bedtime].",
+      "evidenceLines": [
+        "-  night [yes|no|auto|custom]",
+        "+  night [yes|no|auto|custom_schedule|custom_bedtime]"
+      ]
+    }
+  ]
+}

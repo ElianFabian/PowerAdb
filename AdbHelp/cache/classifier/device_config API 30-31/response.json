@@ -1,0 +1,15 @@
+{
+  "requestId": "c68d0feb6882823190aac87759b437b7ac71d1e09901786a41c2870a069c1748",
+  "classifications": [
+    {
+      "diffId": "2141737720adc4caac455bcb38658b24508420c7c1d43f903bc8a221f3eb8c95",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds test controls for disabling and checking device-config synchronization.",
+      "evidenceLines": [
+        "+  set_sync_disabled_for_tests SYNC_DISABLED_MODE",
+        "+  is_sync_disabled_for_tests"
+      ]
+    }
+  ]
+}

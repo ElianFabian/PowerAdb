@@ -1,0 +1,7 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: partprobe DEVICE...
+
+Tell the kernel about partition table changes
+
+Ask the kernel to re-read the partition table on the specified devices.

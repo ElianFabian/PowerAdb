@@ -1,0 +1,26 @@
+{
+  "requestId": "72b879b79250911d0bed7f410aa4311db43269f3c7c45e9a001b498353aa6403",
+  "classifications": [
+    {
+      "diffId": "fb8a7402647ddafb54d68ae5286a4df2ef2c082d0f598ac4216e2cd07f1f2894",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The compile --reset behavior is redefined, changing which compilation steps occur, and compile also gains additional controls and developer-verification operations.",
+      "evidenceLines": [
+        "-         installed without cloud dexopt artifacts (SDM files).",
+        "+         installed, but without any compilation. Clears current profiles and"
+      ]
+    },
+    {
+      "diffId": "8a1b5faf2387f2d16228b1a25482320c1f54c3603099c4d464bc2b0ae02baf28",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The install dependency-suppression option is removed while speedbumps and dexopt-artifact verification are added.",
+      "evidenceLines": [
+        "-      --disable-auto-install-dependencies: if set, any missing shared",
+        "+      speedbumps: Requires a speedbump to launch the package",
+        "+    verify-dexopt-artifacts"
+      ]
+    }
+  ]
+}

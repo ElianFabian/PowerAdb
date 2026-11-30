@@ -1,0 +1,12 @@
+avbctl - command-line tool for AVB.
+
+Usage:
+  avbctl [--force] COMMAND
+
+Commands:
+  avbctl get-verity           - Prints whether verity is enabled in current slot.
+  avbctl disable-verity       - Disable verity in current slot.
+  avbctl enable-verity        - Enable verity in current slot.
+  avbctl get-verification     - Prints whether verification is enabled in current slot.
+  avbctl disable-verification - Disable verification in current slot.
+  avbctl enable-verification  - Enable verification in current slot.

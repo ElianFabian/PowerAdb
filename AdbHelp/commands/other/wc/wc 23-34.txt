@@ -1,0 +1,14 @@
+Toybox 0.8.9-android multicall binary (see toybox --help)
+
+usage: wc -lwcm [FILE...]
+
+Count lines, words, and characters in input.
+
+-l	Show lines
+-w	Show words
+-c	Show bytes
+-m	Show characters
+
+By default outputs lines, words, bytes, and filename for each
+argument (or from stdin if none). Displays only either bytes
+or characters.

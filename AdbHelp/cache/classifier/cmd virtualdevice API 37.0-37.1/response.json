@@ -1,0 +1,15 @@
+{
+  "requestId": "65bcbebf5bcecf82dcb5f3699cb18f17841108082f6b7feab329a080dc8be5c3",
+  "classifications": [
+    {
+      "diffId": "844db312043a0220d20e6e77c63d54e40e096cbb50a82d709feae3fba112774a",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds create-display [--always-unlocked] DEVICE_ID; --always-unlocked: Creates an always unlocked display..",
+      "evidenceLines": [
+        "+  create-display [--always-unlocked] DEVICE_ID",
+        "+      --always-unlocked: Creates an always unlocked display."
+      ]
+    }
+  ]
+}

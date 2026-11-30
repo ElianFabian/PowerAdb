@@ -1,0 +1,4 @@
+Usage: simpleperf_app_runner package_name [options] [simpleperf cmd simpleperf_cmd_args]
+Options:
+--user uid        profile app process run by uid
+--show-app-type   show if the app is debuggable or profileable

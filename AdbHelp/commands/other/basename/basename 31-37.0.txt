@@ -1,0 +1,8 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: basename [-a] [-s SUFFIX] NAME... | NAME [SUFFIX]
+
+Return non-directory portion of a pathname removing suffix.
+
+-a		All arguments are names
+-s SUFFIX	Remove suffix (implies -a)

@@ -1,0 +1,15 @@
+{
+  "requestId": "f16ecb4a520e5f85ad4fbe5bdc82ab64f512384d8a88462ab8ae4ef94d2ad993",
+  "classifications": [
+    {
+      "diffId": "d8431d53c4881acba0f3cb006e160c9b970fd590f46ddce842621e9ca6ffb619",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "The display description clarifies that the ID is physical while retaining the same default display ID.",
+      "evidenceLines": [
+        "-   -d: specify the display id to capture, default 0.",
+        "+   -d: specify the physical display ID to capture (default: 0)"
+      ]
+    }
+  ]
+}

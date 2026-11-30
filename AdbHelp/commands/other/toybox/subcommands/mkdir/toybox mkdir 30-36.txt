@@ -1,0 +1,9 @@
+Toybox 0.8.12-android multicall binary (see toybox --help)
+
+usage: mkdir [-vp] [-m MODE] [DIR...]
+
+Create one or more directories.
+
+-m	Set permissions of directory to mode
+-p	Make parent directories as needed
+-v	Verbose

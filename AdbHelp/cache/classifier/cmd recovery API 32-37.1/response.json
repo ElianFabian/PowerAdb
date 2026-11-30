@@ -1,0 +1,36 @@
+{
+  "requestId": "8d619c55442eecb029fb75a2c71319b5b7416ee86e6f3d561eb8089504368e61",
+  "classifications": [
+    {
+      "diffId": "539e8a1260c9cafdf9a9ec95fcd40fda58816c748ae92faab02da51200e98acb",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Recovery changes LSKF operations from token operands to package names and adds a capture-status query.",
+      "evidenceLines": [
+        "-  request-lskf <token>",
+        "+  request-lskf <package_name>",
+        "-  reboot-and-apply <token> <reason>",
+        "+  is-lskf-captured <package_name>"
+      ]
+    },
+    {
+      "diffId": "be80c666dcd04c8c2e1cb8507b10fc41a628f09743a043193b200bdee4c83478",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Recovery adds wipe with an explicit filesystem type operand.",
+      "evidenceLines": [
+        "+  wipe <new filesystem type ext4/f2fs>"
+      ]
+    },
+    {
+      "diffId": "7c669ad5e73c990d23d963922993e31d87821572e00bc8791c36f479709148f1",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Recovery changes clear-lskf to require a package name.",
+      "evidenceLines": [
+        "-  clear-lskf",
+        "+  clear-lskf <package_name>"
+      ]
+    }
+  ]
+}

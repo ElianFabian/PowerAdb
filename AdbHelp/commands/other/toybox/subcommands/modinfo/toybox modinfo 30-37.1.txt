@@ -1,0 +1,10 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: modinfo [-0] [-b basedir] [-k kernel] [-F field] [module|file...]
+
+Display module fields for modules specified by name or .ko path.
+
+-F  Only show the given field
+-0  Separate fields with NUL rather than newline
+-b  Use <basedir> as root for /lib/modules/
+-k  Look in given directory under /lib/modules/

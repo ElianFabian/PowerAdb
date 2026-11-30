@@ -1,0 +1,9 @@
+usage: head [-n number] [file...]
+
+Copy first lines from files to stdout. If no files listed, copy from
+stdin. Filename "-" is a synonym for stdin.
+
+-n	Number of lines to copy
+-c	Number of bytes to copy
+-q	Never print headers
+-v	Always print headers

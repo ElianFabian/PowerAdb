@@ -1,0 +1,233 @@
+[
+  {
+    "api": 19,
+    "arguments": [
+      "shell",
+      "getenforce"
+    ],
+    "output": "Disabled\r\r\n",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 19,
+    "arguments": [
+      "shell",
+      "getenforce",
+      "--help"
+    ],
+    "output": "Disabled\r\r\n",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 24,
+    "arguments": [
+      "shell",
+      "getenforce"
+    ],
+    "output": "Enforcing\r\n",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 24,
+    "arguments": [
+      "shell",
+      "getenforce",
+      "--help"
+    ],
+    "output": "usage: getenforce\r\n\r\nShows whether SELinux is disabled, enforcing, or permissive.\r\n\r\n",
+    "exitCode": 0,
+    "expectedHelp": true
+  },
+  {
+    "api": 19,
+    "arguments": [
+      "shell",
+      "uptime"
+    ],
+    "output": "up time: 00:00:28, idle time: 00:01:24, sleep time: 00:00:00\r\r\n",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 19,
+    "arguments": [
+      "shell",
+      "uptime",
+      "--help"
+    ],
+    "output": "up time: 00:00:28, idle time: 00:01:24, sleep time: 00:00:00\r\r\n",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 19,
+    "arguments": [
+      "shell",
+      "echo"
+    ],
+    "output": "\r\r\n",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 19,
+    "arguments": [
+      "shell",
+      "echo",
+      "--help"
+    ],
+    "output": "--help\r\r\n",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 19,
+    "arguments": [
+      "shell",
+      "realpath"
+    ],
+    "output": "/system/bin/sh: realpath: syntax error\r\r\n",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 19,
+    "arguments": [
+      "shell",
+      "realpath",
+      "--help"
+    ],
+    "output": "//--help\r\r\n",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 24,
+    "arguments": [
+      "shell",
+      "realpath"
+    ],
+    "output": "/system/bin/sh: realpath: syntax error\r\n",
+    "exitCode": 1,
+    "expectedHelp": false
+  },
+  {
+    "api": 24,
+    "arguments": [
+      "shell",
+      "realpath",
+      "--help"
+    ],
+    "output": "//--help\r\n",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 35,
+    "arguments": [
+      "shell",
+      "realpath"
+    ],
+    "output": "realpath: Needs 1 argument (see \"realpath --help\")\r\n",
+    "exitCode": 1,
+    "expectedHelp": false
+  },
+  {
+    "api": 35,
+    "arguments": [
+      "shell",
+      "realpath",
+      "--help"
+    ],
+    "output": "Toybox 0.8.11-android multicall binary (see toybox --help)\r\n\r\nusage: realpath [-LPemqsz] [--relative-base DIR] [-R DIR] FILE...\r\n\r\nDisplay the canonical absolute pathname\r\n\r\n-R Show ../path relative to DIR (--relative-to)\r\n-L Logical path (resolve .. before symlinks)\r\n-P Physical path (default)\r\n-e Canonical path to existing entry (fail if missing)\r\n-m Ignore missing entries, show where it would be\r\n-q Quiet (no error messages)\r\n-s Don't expand symlinks\r\n-z NUL instead of newline\r\n--relative-base  If path under DIR trim off prefix\r\n",
+    "exitCode": 0,
+    "expectedHelp": true
+  },
+  {
+    "api": 19,
+    "arguments": [
+      "shell",
+      "false"
+    ],
+    "output": "",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 19,
+    "arguments": [
+      "shell",
+      "false",
+      "--help"
+    ],
+    "output": "",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 24,
+    "arguments": [
+      "shell",
+      "false"
+    ],
+    "output": "",
+    "exitCode": 1,
+    "expectedHelp": false
+  },
+  {
+    "api": 24,
+    "arguments": [
+      "shell",
+      "false",
+      "--help"
+    ],
+    "output": "",
+    "exitCode": 1,
+    "expectedHelp": false
+  },
+  {
+    "api": 24,
+    "arguments": [
+      "shell",
+      "test"
+    ],
+    "output": "",
+    "exitCode": 1,
+    "expectedHelp": false
+  },
+  {
+    "api": 24,
+    "arguments": [
+      "shell",
+      "test",
+      "--help"
+    ],
+    "output": "",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 19,
+    "arguments": [
+      "shell",
+      "lsmod"
+    ],
+    "output": "",
+    "exitCode": 0,
+    "expectedHelp": false
+  },
+  {
+    "api": 19,
+    "arguments": [
+      "shell",
+      "lsmod",
+      "--help"
+    ],
+    "output": "",
+    "exitCode": 0,
+    "expectedHelp": false
+  }
+]

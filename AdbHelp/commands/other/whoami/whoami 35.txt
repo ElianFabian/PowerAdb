@@ -1,0 +1,5 @@
+Toybox 0.8.11-android multicall binary (see toybox --help)
+
+usage: logname
+
+Print the current user name.

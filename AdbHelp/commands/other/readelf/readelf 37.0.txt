@@ -1,0 +1,19 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: readelf [-AadehlnSs] [-p SECTION] [-x SECTION] [file...]
+
+Displays information about ELF files.
+
+-A	Show architecture-specific info
+-a	Equivalent to -AdhlnSs
+-d	Show dynamic section
+-e	Headers (equivalent to -hlS)
+-h	Show ELF header
+-l	Show program headers
+-n	Show notes
+-p S	Dump strings found in named/numbered section
+-S	Show section headers
+-s	Show symbol tables (.dynsym and .symtab)
+-x S	Hex dump of named/numbered section
+
+--dyn-syms	Show just .dynsym symbol table

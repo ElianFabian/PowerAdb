@@ -1,0 +1,11 @@
+usage: incident OPTIONS [SECTION...]
+
+Takes an incident report.
+
+OPTIONS
+  -b           (default) print the report to stdout (in proto format)
+  -d           send the report into dropbox
+  -l           list available sections
+  -p           privacy spec, LOCAL, EXPLICIT or AUTOMATIC
+
+  SECTION     the field numbers of the incident report fields to include

@@ -1,0 +1,50 @@
+{
+  "requestId": "ad8ffb53788f9b61e5d99f8414e7a2509803d0785c126f1471d368bb27b29c0d",
+  "classifications": [
+    {
+      "diffId": "a0c480e05f9e8fe1fa1f9adeb954968a8600bb2e6611f275cdee6687188bff01",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Time zone detector adds automatic and geolocation detection controls and support queries while retaining the suggestion operations.",
+      "evidenceLines": [
+        "-  suggest_telephony_time_zone",
+        "-    --suggestion <telephony suggestion opts>",
+        "-  suggest_manual_time_zone",
+        "-    --suggestion <manual suggestion opts>"
+      ]
+    },
+    {
+      "diffId": "6b31e01e43f46a711de99333279144310733c8aea674c462e6bfd15aef590da9",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Time zone detector adds telephony fallback, metrics, and detection configuration commands.",
+      "evidenceLines": [
+        "+  enable_telephony_fallback",
+        "+    Signals that telephony time zone detection fall back can be used if geolocation detection is supported and enabled. This is a temporary state until geolocation detection becomes \"certain\". To have an effect this requires that the telephony fallback feature is supported on the device, see below for for device_config flags.",
+        "+",
+        "+  dump_metrics"
+      ]
+    },
+    {
+      "diffId": "706331373574b3abef6660413d22fa09f72c34ffe7db5ce136d97789a6d523d8",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Time zone detector replaces the geolocation suggestion interface with location algorithm events and adds time-state operations and options.",
+      "evidenceLines": [
+        "-    Signals that telephony time zone detection fall back can be used if geolocation detection is supported and enabled. This is a temporary state until geolocation detection becomes \"certain\". To have an effect this requires that the telephony fallback feature is supported on the device, see below for for device_config flags.",
+        "-",
+        "-  suggest_geo_location_time_zone <geolocation suggestion opts>",
+        "+    Signals that telephony time zone detection fall back can be used if geolocation detection is supported and enabled."
+      ]
+    },
+    {
+      "diffId": "8e8f87ee8ae0162a31f20ceed863e2a5a9fceaea30de0612566ec17393630552",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "The added note only explains that TelephonySignal data cannot be configured from the command line.",
+      "evidenceLines": [
+        "+Note: TelephonySignal data is not directly configurable via command line."
+      ]
+    }
+  ]
+}

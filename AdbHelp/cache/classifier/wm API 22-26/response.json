@@ -1,0 +1,25 @@
+{
+  "requestId": "40a8b8b14d27692a37830f0db9b5bd2c5e4f01b1016b3cf246175238a3631772",
+  "classifications": [
+    {
+      "diffId": "cb81aa707b4c8559e22e14c172e61132ff20c460b4aecde4a5c62b6e3e163483",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "wm adds dp-based size values and scaling and screen-capture subcommands.",
+      "evidenceLines": [
+        "+       wm size [reset|WxH|WdpxHdp]",
+        "+       wm scaling [off|auto]",
+        "+       wm screen-capture [userId] [true|false]"
+      ]
+    },
+    {
+      "diffId": "fcba454bc503e6b154fd34a833a1c0ca544ea169b6e714ee45728639d8a3c91c",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "wm adds the surface-trace subcommand for logging surface commands.",
+      "evidenceLines": [
+        "+wm surface-trace: log surface commands to stdout in a binary format."
+      ]
+    }
+  ]
+}

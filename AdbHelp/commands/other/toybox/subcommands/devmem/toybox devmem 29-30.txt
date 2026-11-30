@@ -1,0 +1,5 @@
+usage: devmem ADDR [WIDTH [DATA]]
+
+Read/write physical address via /dev/mem.
+
+WIDTH is 1, 2, 4, or 8 bytes (default 4).

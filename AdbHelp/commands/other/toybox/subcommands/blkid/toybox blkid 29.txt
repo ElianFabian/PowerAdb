@@ -1,0 +1,6 @@
+usage: blkid [-UL] DEV...
+
+Print type, label and UUID of filesystem on a block device or image.
+
+-U	Show UUID only (or device with that UUID)
+-L	Show LABEL only (or device with that LABEL)

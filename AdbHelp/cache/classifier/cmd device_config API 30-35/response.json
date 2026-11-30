@@ -1,0 +1,41 @@
+{
+  "requestId": "cbaf9f1a78ab5c49165697414ea099aa550bce538275fe53e9c8b1ac1510c136",
+  "classifications": [
+    {
+      "diffId": "82a268cf9a0f4c720eb6fea5799ea445168d63e4514400345a308212409e5e50",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Device config adds commands to set and inspect sync-disabled-for-tests modes.",
+      "evidenceLines": [
+        "+  set_sync_disabled_for_tests SYNC_DISABLED_MODE",
+        "+      Modifies bulk property setting behavior for tests. When in one of the disabled modes this ensures that config isn't overwritten.",
+        "+      SYNC_DISABLED_MODE is one of:",
+        "+        none: Sync is not disabled. A reboot may be required to restart syncing."
+      ]
+    },
+    {
+      "diffId": "79e5c487ca41dd45a26a1b2375ab61ef1ee398ec0a7f69f3006db0939d920a68",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Device config renames is_sync_disabled_for_tests to get_sync_disabled_for_tests and changes the reported value from boolean to a mode.",
+      "evidenceLines": [
+        "-  is_sync_disabled_for_tests",
+        "-      Prints 'true' if sync is disabled, 'false' otherwise.",
+        "+  get_sync_disabled_for_tests",
+        "+      Prints one of the SYNC_DISABLED_MODE values, see set_sync_disabled_for_tests"
+      ]
+    },
+    {
+      "diffId": "b32be169da4e2f35bdae076ddc08f6636833b7c08fd3a4ae2a6086c21861946b",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Device config adds local override and namespace listing commands.",
+      "evidenceLines": [
+        "+  override NAMESPACE KEY VALUE",
+        "+      Set flag NAMESPACE/KEY to the given VALUE, and ignores server-updates for",
+        "+      this flag. This can still be called even if there is no underlying value set.",
+        "+  clear_override NAMESPACE KEY"
+      ]
+    }
+  ]
+}

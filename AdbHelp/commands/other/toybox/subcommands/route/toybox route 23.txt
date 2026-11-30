@@ -1,0 +1,7 @@
+usage: route -neA inet{6} / [{add|del}]
+
+Display/Edit kernel routing tables.
+
+-n  Don't resolve names
+-e  Display other/more information
+-A  inet{6} Select Address Family

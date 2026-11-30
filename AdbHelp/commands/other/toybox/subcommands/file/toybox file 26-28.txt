@@ -1,0 +1,6 @@
+usage: file [-hL] [file...]
+
+Examine the given files and describe their content types.
+
+-h	don't follow symlinks (default)
+-L	follow symlinks

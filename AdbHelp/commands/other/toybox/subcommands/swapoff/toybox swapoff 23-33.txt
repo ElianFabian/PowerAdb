@@ -1,0 +1,5 @@
+Toybox 0.8.6-android multicall binary (see toybox --help)
+
+usage: swapoff swapregion
+
+Disable swapping on a given swapregion.

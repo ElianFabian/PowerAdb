@@ -1,0 +1,16 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: blkdiscard [-szf] [-o OFFSET] [-l LENGTH] DEVICE
+
+Discard device sectors (permanetly deleting data). Free space can improve
+flash performance and lifetime by wear leveling and collating data.
+(Some filesystem/driver combinations can do this automatically.)
+
+-o	Start at OFFSET (--offset, default 0)
+-l	LENGTH to discard (--length, default all)
+-s	Overwrite discarded data (--secure)
+-z	Zero-fill rather than discard (--zeroout)
+-f	Disable check for mounted filesystem (--force)
+
+OFFSET and LENGTH must be aligned to the device sector size. Default
+without -o/-l discards the entire device. (You have been warned.)

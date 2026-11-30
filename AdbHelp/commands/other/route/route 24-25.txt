@@ -1,0 +1,9 @@
+usage: route [-ne] [-A inet[6]] / [add|del]
+
+Display/Edit kernel routing tables.
+
+-n	no name lookups
+-e	display other/more information
+-A	inet{6} Select Address Family
+
+reject mod dyn reinstate metric netmask gw mss window irtt dev

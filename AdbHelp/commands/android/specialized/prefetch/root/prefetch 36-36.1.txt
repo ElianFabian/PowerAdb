@@ -1,0 +1,11 @@
+Usage: prefetch <command> [<args>]
+
+prefetch-rs
+
+Options:
+  --help            display usage information
+
+Commands:
+  record            Records prefect data.
+  replay            Prefetch data from the recorded file.
+  dump              dump records file in given format

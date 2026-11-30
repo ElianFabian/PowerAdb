@@ -1,0 +1,10 @@
+Usage: procrank [ -W ] [ -v | -r | -p | -u | -h ]
+    -v  Sort by VSS.
+    -r  Sort by RSS.
+    -p  Sort by PSS.
+    -u  Sort by USS.
+        (Default sort order is PSS.)
+    -R  Reverse sort order (default is descending).
+    -w  Display statistics for working set only.
+    -W  Reset working set of all processes.
+    -h  Display this help screen.

@@ -1,0 +1,22 @@
+usage: netcat [-tu] [-lL COMMAND...] [-wpq #] [-s addr] {IPADDR PORTNUM|-f FILENAME}
+
+-L	listen for multiple incoming connections (server mode)
+-W	SECONDS timeout for idle connection
+-f	use FILENAME (ala /dev/ttyS0) instead of network
+-l	listen for one incoming connection
+-p	local port number
+-q	quit SECONDS after EOF on stdin, even if stdout hasn't closed yet
+-s	local source address
+-t	allocate tty (must come before -l or -L)
+-w	SECONDS timeout to establish connection
+
+Use "stty 115200 -F /dev/ttyS0 && stty raw -echo -ctlecho" with
+netcat -f to connect to a serial port.
+
+The command line after -l or -L is executed (as a child process) to handle
+each incoming connection. If blank -l waits for a connection and forwards
+it to stdin/stdout. If no -p specified, -l prints port it bound to and
+backgrounds itself (returning immediately).
+
+For a quick-and-dirty server, try something like:
+netcat -s 127.0.0.1 -p 1234 -tL /bin/bash -l

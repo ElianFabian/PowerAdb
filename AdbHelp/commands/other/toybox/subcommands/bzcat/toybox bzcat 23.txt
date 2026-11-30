@@ -1,0 +1,3 @@
+usage: bzcat [filename...]
+
+Decompress listed files to stdout. Use stdin if no files listed.

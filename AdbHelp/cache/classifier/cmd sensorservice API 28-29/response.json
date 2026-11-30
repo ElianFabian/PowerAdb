@@ -1,0 +1,15 @@
+{
+  "requestId": "d2df4f385228d3d3fcf9a6c0f266699fe7201c350774436c1f476c350ea8cc90",
+  "classifications": [
+    {
+      "diffId": "8ff066ed862b5560704b505a4f04a72a158a7ba5a8967f273c618dca669d8b8a",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds get-uid-state <PACKAGE> [--user USER_ID] gets the uid state; set-uid-state <PACKAGE> <active|idle> [--user USER_ID] overrides the uid state.",
+      "evidenceLines": [
+        "+  get-uid-state <PACKAGE> [--user USER_ID] gets the uid state",
+        "+  set-uid-state <PACKAGE> <active|idle> [--user USER_ID] overrides the uid state"
+      ]
+    }
+  ]
+}

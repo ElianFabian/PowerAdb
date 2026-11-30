@@ -1,0 +1,25 @@
+{
+  "requestId": "41e5522f586a1f3a2f6b4b9325cd1512f6fddd4cdf2a99f6eba1faccd0a5c6c1",
+  "classifications": [
+    {
+      "diffId": "3042167fa6d627e5fbd6f334f136d571bc5c387cde6ffd4424670d38fff5a9f1",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "log gains an optional -b buffer selector with documented buffer names.",
+      "evidenceLines": [
+        "+usage: log [-b BUFFER] [-p PRI] [-t TAG] [MESSAGE...]",
+        "+-b\tUse the given log buffer instead of \"main\":"
+      ]
+    },
+    {
+      "diffId": "19b5f761692b0a1aad5e9055c9032e31fbdc1e39a7a1327aa9bdfdd5711d3f06",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox version banner changes; log usage and behavior are unchanged.",
+      "evidenceLines": [
+        "-Toybox 0.8.12-android multicall binary (see toybox --help)",
+        "+Toybox 0.8.13-android multicall binary (see toybox --help)"
+      ]
+    }
+  ]
+}

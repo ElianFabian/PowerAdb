@@ -1,0 +1,82 @@
+  Window Manager Shell commands:
+    compatui
+      restartDialogEnabled [0|false|1|true]
+        Enable/Disable the restart education dialog for Size Compat Mode
+      reachabilityEducationEnabled [0|false|1|true]
+        Enable/Disable the restart education dialog for letterbox reachability
+        Disable the restart education dialog for letterbox reachability
+    desktopmode
+       moveTaskToDesk <taskId|0> <deskId>
+        Move a task with given id to the given desk and activate it. TaskId 0 means focused task on the default display.
+       moveToNextDisplay <taskId>
+        Move a task with given id to next display.
+       createDesk <displayId>
+        Creates a desk on the given display.
+       activateDesk <deskId>
+        Activates the given desk.
+       removeDesk <deskId>
+        Removes the given desk and all of its windows.
+       removeAllDesks
+        Removes all the desks and their windows across all displays
+       moveTaskToFront <taskId>
+        Moves a task in front of its siblings.
+       moveTaskOutOfDesk <taskId>
+        Moves the given desktop task out of the desk into fullscreen mode.
+       canCreateDesk <displayId>
+        Whether creating a new desk in the given display is allowed.
+       getActivateDeskId <displayId>
+        Print the id of the active desk in the given display.
+    dump
+      Dump all Window Manager Shell internal state
+    letterbox
+  backgroundColor color"
+       Color of letterbox which is to be used when letterbox background
+       type is 'solid-color'. See Color#parseColor for allowed color
+       formats (#RRGGBB and some colors by name, e.g. magenta or olive).
+  backgroundColorResource resource_name"
+       Color resource name of letterbox background which is used when
+       background type is 'solid-color'. Parameter is a color resource
+       name, for example, @android:color/system_accent2_50.
+  backgroundColorReset"
+       Resets the background color to the default value."
+  cornerRadius"
+       Corners radius (in pixels) for activities in the letterbox mode."
+       If cornerRadius < 0, it will be ignored and corners of the"
+       activity won't be rounded."
+  cornerRadiusReset"
+       Resets the rounded corners radius to the default value."
+    multi-instance
+      list
+         Lists all the packages that support the multiinstance property
+    protolog
+      status
+        Get current ProtoLog status.
+      start
+        Start proto logging.
+      stop
+        Stop proto logging and flush to file.
+      enable [group...]
+        Enable proto logging for given groups.
+      disable [group...]
+        Disable proto logging for given groups.
+      enable-text [group...]
+        Enable logcat logging for given groups.
+      disable-text [group...]
+        Disable logcat logging for given groups.
+      save-for-bugreport
+        Flush proto logging to file, only if it's enabled.
+    recents
+      clearAll
+        Clears all visible recent tasks.
+    splitscreen
+      moveToSideStage <taskId> <SideStagePosition>
+        Move a task with given id in split-screen mode.
+      setSideStagePosition <SideStagePosition>
+        Sets the position of the side-stage.
+      switchSplitPosition
+        Reverses the split.
+    exitSplitScreen <taskId>
+        Exits split screen and leaves the provided split task on top.
+    transitions
+    help
+        Print this help text.

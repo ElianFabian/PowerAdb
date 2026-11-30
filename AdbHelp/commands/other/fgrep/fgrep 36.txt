@@ -1,0 +1,32 @@
+Toybox 0.8.12-android multicall binary (see toybox --help)
+
+usage: grep [-abcEFHhIiLlnoqrsvwxZz] [-ABC NUM] [-m MAX] [-e REGEX]... [-MS PATTERN]... [-f REGFILE]... [FILE]...
+
+Show lines matching regular expressions. If no -e, first argument is
+regular expression to match. With no files (or "-" filename) read stdin.
+Returns 0 if matched, 1 if no match found, 2 for command errors.
+
+-e  Regex(es) to match.       -f  File(s) of regexes to match (1 per line).
+
+file search:
+-r  Recurse into subdirs     -R  Recurse following symlinks
+-M  Match files (--include)  -S  Skip files (--exclude)
+-I  Ignore binary files      --exclude-dir=PATTERN  Skip directories
+
+match type:
+-A  Show NUM lines after     -B  Show NUM lines before match
+-C  NUM lines context (A+B)  -E  extended regex syntax
+-F  fixed (literal match)    -a  always text (not binary)
+-i  case insensitive         -m  match MAX many lines
+-v  invert match             -w  whole word (implies -E)
+-x  whole line               -z  input NUL terminated
+
+display modes: (default: matched line)
+-L  filenames with no match  -Z  output is NUL terminated
+-c  count of matching lines  -l  filenames with a match
+-o  only matching part       -q  quiet (errors only)
+-s  silent (no error msg)
+
+output prefix (default: filename if checking more than 1 file)
+-H  force filename           -b  byte offset of match
+-h  hide filename            -n  line number of match

@@ -1,0 +1,11 @@
+Grammatical inflection manager (grammatical_inflection) shell commands:
+  help
+      Print this help text.
+  set-system-grammatical-gender [--user <USER_ID>] [--grammaticalGender <GRAMMATICAL_GENDER>]
+      Set the system grammatical gender for system.
+      --user <USER_ID>: apply for the given user, the current user is used when unspecified.
+      --grammaticalGender <GRAMMATICAL_GENDER>: The terms of address the user preferred in system, not specified (0) is used when unspecified.
+                 eg. 0 = not_specified, 1 = neuter, 2 = feminine, 3 = masculine.
+  get-system-grammatical-gender [--user <USER_ID>]
+      Get the system grammatical gender for system.
+      --user <USER_ID>: apply for the given user, the current user is used when unspecified.

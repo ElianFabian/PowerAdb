@@ -1,0 +1,5 @@
+usage: add-property-tag [flags] tag-to-add
+flags: -f /dir/file.prop (default /system/build.prop)
+       -p prop.name (default ro.build.fingerprint)
+       -r (if set, remove the tag rather than adding it)
+       -n (if set, add and increment a number after the tag)

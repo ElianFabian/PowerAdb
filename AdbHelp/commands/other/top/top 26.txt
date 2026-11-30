@@ -1,0 +1,9 @@
+usage: top [-H] [-k FIELD,] [-o FIELD,] [-s SORT]
+
+Show process activity in real time.
+
+-H	Show threads
+-k	Fallback sort FIELDS (default -S,-%CPU,-ETIME,-PID)
+-o	Show FIELDS (def PID,USER,PR,NI,VIRT,RES,SHR,S,%CPU,%MEM,TIME+,CMDLINE)
+-O	Add FIELDS (replacing PR,NI,VIRT,RES,SHR,S from default)
+-s	Sort by field number (1-X, default 9)

@@ -1,0 +1,239 @@
+# AdbHelp Architecture & Knowledge Base
+
+## Current generation work as of November 2026
+
+getprop policy: its rule declares `noHelpWhenSwitchesExhausted` for --help and -h. Recognized properties prove functionality even when sampled; both switches must complete without help before the parent becomes VALID_NO_HELP. Preserve GETPROP_SWITCHES_EXHAUSTED and checked-switch evidence in metadata. Unknown errors, timeouts, or missing property evidence do not qualify. Actual help always takes precedence. API 19 now has a verified zero-byte getprop document; API 24/35 help is retained. Other results were revalidated from saved captures rather than queried again.
+
+Current sampled-discovery validation is [SAMPLED_DISCOVERY_REVIEW.md](SAMPLED_DISCOVERY_REVIEW.md): 123 cases, 103 nonempty help documents, 17 zero-byte documents, and three unresolved results. All 98 baseline help documents were retained; five newly covered cases added help (service on three APIs and svc power/usb on API 19). A warm API 24 run reused 36 complete cases and two pending-case decisions with zero new help queries. The final native passes had no timeouts. Short SQLite/tcpdump streaming banners now stop before reaching 1000 characters, while finite short tables reach EOF. LIST provenance matches capture role as well as arguments, preventing bare samples from being mistaken for full inventories. Validation covers 171 captures, 120 documents, all 728 pending evidence records, and 164 regression checks on PowerShell 5.1/7. Historical pilot counts below describe their earlier scope.
+
+Language requirement: write project documentation, code identifiers, comments, and diagnostic messages in English. Preserve native command output and evidence verbatim. The generation specification and both pilot reviews have been translated to English.
+
+Sampled discovery is now implemented: prepend/deduplicate bare invocation for selected commands, including generic profiles for explicitly selected unconfigured binaries. The operational exclusion registry preserves reviewed help queries and does not invent switches for excluded unconfigured commands. Cache all evaluated help invocations in `metadata/discovery-api-<api>.json`, keyed by API/build/arguments/rules/generator/patterns/time and size settings, with immutable capture references. Reuse complete command results by default; `-SkipExisting:$false` still permits probe-cache reuse, while `-RefreshDiscovery` forces fresh discovery. Do not infer no help from an inconclusive prefix.
+
+The executor now drains both streams incrementally with a combined 1 MiB retained-byte budget, 1000-character bare samples, closed stdin, and timeout. Positive samples continue the same process; full help still undergoes final diagnostic review. Negative/binary sample stops remain incomplete/unresolved and can be cached as decisions, not accepted empty documents. Timeouts and transient execution failures are not reusable; deterministic size-limit decisions remain incomplete but may be reused. Record stop reason, sample decision, byte count, and binary prefix evidence. API 35 DEX logger wrappers need the configured `dexdump: [` syntax pattern to recognize help within a short prefix. `Get-AdbGenerationSummary` and per-run JSON/console tables distinguish selected cases, actual help, unavailable/no-help/unresolved outcomes, and both cache layers. See GENERATION_SPEC sections 3.1, 4.1, and 17.
+
+Expanded pilot: 30 additional commands on API 19/24/35, with per-run JSONL probe logs and emulator stdout/stderr logs. See [GENERATION_EXPANDED_PILOT_REVIEW.md](GENERATION_EXPANDED_PILOT_REVIEW.md). API 24 was already open in Android Studio; explicit `-ExistingSerial` verifies its name/API/build and leaves it running. Only owned API 19/35 instances are closed. Final generation has 72 help documents, 17 zero-byte documents and one unresolved case (`ls` API 19). `top -h` is runtime graph mode on API 35; only `--help` is configured there. Bare probes are explicitly permitted for selected commands that require operands. Android logger prefixes on DEX help are recorded normalization steps, and missing operands are separated without claiming accepted help switches. `ps`/`df` table headers without rows are insufficient evidence. Preserve `+` and the literal `[` in inventories. `NOT_FOUND` includes the shell's ambiguous inaccessible-or-not-found response: API 35 `tcpdump` is listed but cannot be invoked by this shell. No discovered children were executed in this expansion.
+
+Persistence correction: confirmed terminal no-help states (`VALID_NO_HELP`, `MISSING_IMPLEMENTATION`, `NOT_FOUND`) write zero-byte documents and record their paths and empty-content hashes. Unknown results and execution failures retain captures without a normalized document. A real local-process timeout regression checks bounded return; concurrent stdout/stderr draining prevents pipe-buffer deadlock. This was verified offline without starting emulators.
+
+[GENERATION_SPEC.md](GENERATION_SPEC.md) is the current generation specification and overrides conflicting generation rules below. Probes are configured per command, `svc` discovers children from its help, help may coexist with diagnostics, and unknown or failed results must not imply `VALID_NO_HELP`. Only children with evidence of their own help mechanism belong in discovery review. Bare `<command>`/`SUBCMD` placeholders and ordinary action verbs are not sufficient.
+
+The implementation uses `AdbHelp.Generation.psm1`, `AdbGenerationRules.json`, per-API observations in `metadata/api-<api>.json` and a derived `metadata/subcommand-review.json`. It does not use the consolidated `AdbHelpMetadata.json` described in the historical sections. `Export-RawAdbData.ps1` plans by default and requires `-Execute` for device work. The authorized reduced pilot ran on November 12, 2026: 28 cases on APIs 19, 24 and 35 produced 26 help documents after correcting the classification of the short no-argument `cmd` help. See [GENERATION_PILOT_REVIEW.md](GENERATION_PILOT_REVIEW.md) for results and remaining candidate review. The processing phase has not been migrated to this schema.
+
+Live-pilot corrections: normalize legacy CR CR LF in both help and lists; retain partial `ls` inventories with permission diagnostics; distinguish unsupported help arguments from missing implementations; parse colon-delimited list-switch descriptions; use entry indentation in multiline help; keep discovery incompleteness independent of parent availability; include a module/script fingerprint in cache validation; wait for owned emulator ports to be released between AVDs. The actual API 35 image exposes four `svc` children, differing from the historical seven-child reference. Preserve build provenance and pending interface names containing slashes. Do not replace observed lists with historical expectations.
+
+Command-specific `helpPatterns` now live in `AdbGenerationRules.json`, next to the allowed help probes and extractor identifiers. The no-argument `cmd: no service specified; use -l ...` output is help even though its exit code is 20. Preserve the full line and an empty help switch. The review index schema and the distinction between review decisions and independently verified child help are documented in section 10 of `GENERATION_SPEC.md`.
+
+The earlier `Get-AdbSubcommandsFromHelp` and `Get-AdbCommandSwitches` already required global child help (such as `svc help <child>`) or an explicit child help flag (such as `post [--help]`). The deterministic generator now preserves that restriction, adding configured child-help templates for inventory families. `helpEvidence` records `GLOBAL_HELP`, `INLINE_HELP` or `CONFIGURED_CHILD_HELP`; the pending index requires `helpEligible: true`. Known no-help/missing-implementation children are excluded. Inventories and discovery diagnostics remain available separately. The corrected pilot queue has 728 relevant candidates; no `input`, `content`, ordinary `package` actions or unconfigured `dumpsys` services are pending. No device run was needed for this correction.
+
+> [!IMPORTANT]
+> **Mandatory AI Agent Protocol**:
+> 1. **Read First**: Any AI agent working on the `AdbHelp` pipeline **MUST read this document at the start of a session** to understand established architectural decisions, JSON schemas, naming conventions, and CLI parsing heuristics.
+> 2. **Continuous Maintenance**: Whenever an agent implements architectural updates, discovers new CLI edge cases, resolves bugs, or adjusts parsing rules, the agent **MUST update this document** to keep it current.
+> 3. **Strict Compliance**: All code modifications in `Export-RawAdbData.ps1`, `Process-AdbHelpData.ps1`, and `AdbHelpMetadata.json` must strictly adhere to the patterns documented here (e.g. Single Source of Truth, space delimiters only, safe probing order, error header cleaning, and PowerShell 5.1 array wrapping).
+
+---
+
+## 1. System Overview & The Two-Script Architecture
+
+PowerAdb generates and maintains an authoritative offline documentation library of Android Debug Bridge (`adb`) and shell commands across Android API levels **16 through 37.1** (Android 4.1 through Android 16.0+).
+
+```mermaid
+graph LR
+    AVD[Android Virtual Devices<br/>APIs 16 - 37.1] -->|Export-RawAdbData.ps1| RAW[.raw-adb-help/<api>/<br/>Raw outputs & lists]
+    RAW -->|Process-AdbHelpData.ps1| REF[commands/shell/<br/>Reference Docs by Version Range]
+    RAW <-->|Fast-path & Discovery| META[(AdbHelpMetadata.json<br/>Single Source of Truth)]
+    REF <-->|Ranges & Switches| META
+```
+
+### The Division of Labor
+1. **`Export-RawAdbData.ps1` (Extractor & Prober)**:
+   - Boots AVDs sequentially (`Phone_API_16` through `Pixel_10_Pro_API_37.1`).
+   - Discovers binary files (`/system/bin`, `/system/xbin`), `svc` subcommands, `toybox` applets, and `cmd` services.
+   - Probes help switches safely and captures raw stdout/stderr into `.raw-adb-help/<api>/...`.
+   - Fast-paths execution if `HelpSwitch` is already defined in metadata.
+   - Cleans raw help output of Bionic warnings, option rejection banners, and whitespace.
+
+2. **`Process-AdbHelpData.ps1` (Document Processor & Builder)**:
+   - Reads raw files across all API levels.
+   - Computes `git diff -U0` between consecutive API levels.
+   - Evaluates diff significance using Ollama AI (`qwen2.5:14b`, deterministic temperature 0.0):
+     - `SAME-*` (typo fix, reordering, whitespace) $\rightarrow$ Merged into one continuous API range.
+     - `DIFFERENT-*` (feature added/removed/updated) $\rightarrow$ Split into separate API ranges.
+   - Emits reference files (`<command> <minApi>-<maxApi>.txt`) into `AdbHelp/commands/shell/` and `AdbHelp/commands/emu/`.
+   - Populates and updates version `Ranges` in `AdbHelp/AdbHelpMetadata.json`.
+
+---
+
+## 2. Single Source of Truth: `AdbHelpMetadata.json`
+
+- **Location**: `AdbHelp/AdbHelpMetadata.json` at the root of `AdbHelp/` (tracked in Git).
+- **All fragmented config files are abolished**: No `AdbCommands.json`, `AdbCmdCommands.json`, or `AdbHelpAiCache.json`.
+- **Hierarchical Schema**:
+  - Root domains: `"shell"`, `"emu"`, `"specs"`.
+  - Node properties:
+    - `"HelpSwitch"`: Default/discovered help flag (e.g. `"--help"`, `"-h"`, `"help"`, `""`).
+    - `"ListSwitch"`: Inventory listing flag for multi-call tools (e.g. `"-l"` for `cmd` & `dumpsys`, `""` for `toybox` & `svc`).
+    - `"DiscoveryType"`: `"DIRECT_LIST"`, `"DOC_PARSED"`, or `"SINGLE"`.
+    - `"Ranges"`: Map of version range keys (e.g. `"23-27"`, `"28-34"`) containing metadata (`MinApi`, `MaxApi`, `Status`, `HasHelp`, `FileName`).
+    - `"Subcommands"`: Nested dictionary of subcommands that have their own help pages.
+
+---
+
+## 3. Command Discovery Archetypes (`DiscoveryType`)
+
+Android commands belong to three distinct discovery patterns:
+
+| Type | Description | Examples | Discovery Strategy |
+| :--- | :--- | :--- | :--- |
+| **`DIRECT_LIST`** | Multi-call tool with dedicated switch to enumerate all services/applets. | `cmd` (`-l`), `dumpsys` (`-l`), `toybox` (`""`) | Execute `$cmd $ListSwitch`, split output directly by newlines/spaces. No AI guessing needed. |
+| **`DOC_PARSED`** | Commands with subcommands declared in help prose. | `svc` (`power, data, wifi...`), `cmd notification` (`post...`) | Use AI (`Get-SubcommandsWithAI`) to extract subcommands that support independent help flags. |
+| **`SINGLE`** | Standalone commands with self-contained documentation. | `am`, `getprop`, `setprop`, `log`, `logcat`, `sleep` | Save parent doc only. Never generate empty `Subcommands` nodes. |
+
+---
+
+## 4. Subcommand Management & Anti-Bloat Rules
+
+1. **Only subcommands with dedicated help documents are preserved in `Subcommands`**:
+   - Monolithic tools like `am` have dozens of positional actions (`start`, `kill`, `broadcast`, `force-stop`). These are documented in `am.txt` and do not have separate help pages.
+   - **Do NOT scrape positional verbs into `Subcommands`**.
+2. **Reserved Keyword Blacklist**:
+   - CLI keywords (`help`, `usage`, `options`, `flags`, `commands`) are strictly blocked from being recorded as subcommands, even if an AI model or text parser suggests them.
+3. **API Evolution Awareness**:
+   - Subcommands can be introduced in newer Android API levels (e.g., `cmd notification post` added in API 26+).
+   - In `DIRECT_LIST`, running the listing switch per-device automatically discovers services added in each API.
+   - In `DOC_PARSED`, diff-triggered AI evaluations detect when a new `--help`-enabled subcommand appears in an API range, registering it with an accurate starting API range (e.g., `"26-34"`).
+
+---
+
+## 5. File Naming Standard: Space Delimiters Only
+
+- **Rule**: Command components and version ranges are delimited strictly by **single spaces**, NEVER underscores `_`.
+  - **Correct**: `cmd notification post 26-34.txt`, `svc power 23-27.txt`, `am 23-25.txt`
+  - **Forbidden**: `cmd_notification_post 26-34.txt`, `svc_power 23-27.txt`
+- **Reason**: Many Android services and binaries legitimately contain underscores (e.g., `settings_global`, `media_session`, `window_tracing`). Using underscores to concatenate command words creates severe parsing ambiguity.
+
+---
+
+## 6. CLI Option Error Cleaning & Safe Probing
+
+### Probing Priority: `--help` $\rightarrow$ `-h` $\rightarrow$ `help` $\rightarrow$ `""`
+- `""` (empty argument) **must always be tested last** to avoid accidental triggering of destructive actions (e.g. `reboot`, `kill`).
+- **Clean Output Preference**:
+  - Some commands (e.g., `log`, `logcat`) dump their usage banner when fed an invalid option, but precede it with an error message:
+    - `log: invalid option -- -`
+    - `Unrecognized Option h`
+  - Probing logic prioritizes candidate switches that return clean help without option rejection errors (e.g., `log ""` and `logcat "--help"`).
+
+### Automated Error Header Stripping
+Both `Clean-RawHelpText` (in `Export-RawAdbData.ps1`) and `Normalize-HelpText` (in `Process-AdbHelpData.ps1`) strip option rejection banners before saving:
+- Pattern: `(?mi)^\s*(?:[a-zA-Z0-9_\-\./]+:\s+)?(?:invalid option|unrecognized option|illegal option|unknown option|unknown command|bad option)\b.*(?:\r?\n)?`
+- Bionic linker warnings (`WARNING: linker:...`) and unsupported binder operations (`[ERROR] Unsupported operation:...`) are also automatically purged.
+
+---
+
+## 7. Windows PowerShell 5.1 Quirks & Best Practices
+
+1. **Pipeline Scalar `.Count` Bug**:
+   - In PowerShell 5.1, `Where-Object` on a single-item result yields a scalar object whose `.Count` property evaluates to `$null`.
+   - **Mandatory Practice**: Always wrap pipeline outputs in `@(...)` before evaluating `.Count`:
+     ```powershell
+     # Correct
+     @($collection | Where-Object { ... }).Count -gt 0
+     
+     # Broken in PS 5.1
+     ($collection | Where-Object { ... }).Count -gt 0
+     ```
+2. **UTF-8 Console Encoding**:
+   - Both scripts explicitly configure:
+     ```powershell
+     $OutputEncoding = [System.Text.Encoding]::UTF8
+     [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+     ```
+3. **Optimistic Concurrency & Safe File Edits**:
+   - Never use external shell tools (`sed`, `cat`, `echo >`) that bypass IDE buffer synchronization. Always use structured IDE tools or PowerShell file APIs with UTF-8 encoding.
+4. **PowerShell CLI Array Argument Flattening (`-File` comma string)**:
+   - When launching PowerShell scripts via `powershell.exe -File script.ps1 -CommandFilter "am","getprop"`, PowerShell does NOT pass an array; it passes the literal comma-delimited string `"am,getprop"`.
+   - **Mandatory Practice**: Both scripts normalize `$CommandFilter` immediately after the param block:
+     ```powershell
+     if ($CommandFilter.Count -gt 0) {
+         $CommandFilter = @($CommandFilter | ForEach-Object { $_ -split ',' } | ForEach-Object { $_.Trim() } | Where-Object { -not [string]::IsNullOrWhiteSpace($_) })
+     }
+     ```
+
+---
+
+## 8. Command Help Docs vs Device Data Queries
+
+Android shell commands are cleanly categorized into two distinct workflows:
+1. **Command Syntax / Help Document**:
+   - Usage and argument documentation for binaries and applets.
+   - Documented in `.raw-adb-help/<api>/shell/<cmd>/<cmd>.txt` and processed into `commands/shell/<cmd>/<cmd> <range>.txt`.
+   - Examples: `getprop 23-27.txt`, `settings 23-25.txt`.
+   - Tracked in `AdbHelpMetadata.json` under `shell.<cmd>.Ranges`.
+2. **Device Data Queries & State Dumps (`AdbDeviceDataQueries.json`)**:
+   - Manually managed queries capturing live device inventories and system state snapshots.
+   - Configured in `AdbHelp/AdbDeviceDataQueries.json`:
+     ```json
+     {
+       "queries": [
+         { "command": "shell getprop", "minApi": 16, "maxApi": "latest" },
+         { "command": "shell settings list system", "minApi": 23, "maxApi": "latest" },
+         { "command": "shell pm list packages", "minApi": 16, "maxApi": "latest" },
+         { "command": "shell dumpsys", "minApi": 16, "maxApi": "latest" },
+         { "command": "shell dumpsys package", "minApi": 16, "maxApi": "latest" }
+       ]
+     }
+     ```
+   - **Storage Structure**: Saved strictly under `.raw-adb-help/<api>/device data/<type>/<primaryCmd>/<cmd arguments>.txt`.
+     - Examples: `.raw-adb-help/34/device data/shell/getprop/getprop.txt`, `.raw-adb-help/34/device data/shell/settings/settings list system.txt`.
+   - **Top-Level Isolation**: No `exec-out`, `props`, or `settings` folders exist at the root of `.raw-adb-help/<api>/`. Only `shell/` and `device data/` are created.
+   - **`maxApi: "latest"`**: Supports the keyword `"latest"` to dynamically evaluate up to the highest available API level without hardcoding version numbers.
+
+---
+
+## 9. 4-Stage Output Validation & Sanitization Pipeline
+
+Every command or binary probed across Android API levels undergoes a strict 4-stage pipeline:
+
+1. **Doc Verification (`Test-IsHelpDoc`)**:
+   - Determines whether output is genuine usage/help documentation vs runtime state, system logs, or kernel buffers (e.g. `dmesg`, `uptime`, `date`, `getprop`, `logcat`, `ps`, `top`, `df`).
+   - Uses generalized regex matching (e.g., `\b[a-zA-Z0-9_\-\s]+(?:manager|service|applet|utility|tool)\s*(?:\([a-zA-Z0-9_\-\s\.]+\))?\s+commands:`) to catch service and manager help headers dynamically across all API levels without hardcoding specific names.
+   - **If NOT a Doc**: The raw file is saved **empty** (`""`), `HelpSwitch` is set to `""` in `AdbHelpMetadata.json`, `HasHelp = $false`, and command status is classified as `VALID_NO_HELP`. No subcommand probe is performed.
+2. **Heuristic Error Inspection & AI Sanitization (`Test-HasCliError`)**:
+   - If the output **IS a doc**, heuristics sample the head (first 1,000 characters) and tail (last 1,000 characters) for option rejections (`invalid option --help`), Bionic linker warnings, or crash traces (`Illegal instruction`, `Segmentation fault`).
+   - If an error is detected:
+     - Ollama AI (`Analyze-CliDocWithAI`) inspects the head/tail to suggest switch corrections (e.g. `--help` $\rightarrow$ `-h`).
+     - If corrected, the script re-probes immediately with the new switch.
+     - `Clean-RawHelpText` strips leading and trailing error banners to sanitize the saved output.
+3. **Subcommand Heuristics & AI Extraction (`Test-HasSubcommands`)**:
+   - If output is a clean doc with no errors, heuristics check for subcommand sections (`Available commands:`, `commands:`, `subcommands:`, syntax mentions).
+   - If positive, Ollama AI (`Get-SubcommandsWithAI`) extracts discovered subcommands with help (`[{"name": "...", "hasHelp": true}]`) and schedules nested help extraction.
+4. **Commands with External Subcommands (`DiscoveryType: DIRECT_LIST`)**:
+   - For commands whose subcommands are not in the main help doc (e.g. `cmd -l`, `dumpsys -l`, `toybox`, `service list`), metadata tracks `ListSwitch`.
+   - The script invokes `$cmd $ListSwitch` to capture the complete inventory list, parses the items, and probes each subcommand individually.
+
+---
+
+## 10. AI-Driven CLI Error Sanitization & Switch Correction (`Analyze-CliDocWithAI`)
+
+- **Dual Head/Tail Sampling (1,000 chars each)**:
+  - `Analyze-CliDocWithAI` samples the first 1,000 characters and last 1,000 characters of raw command output to inspect for error banners, incorrect help switches (e.g. `INCORRECT_SWITCH`), fatal errors (`FATAL_ERROR`), or non-help state dumps (`NOT_A_HELP_DOC`).
+- **Resilient Fallback & Loop Protection**:
+  - If Ollama times out or fails to parse JSON, the pipeline falls back gracefully to standard raw text without crashing AVD export.
+  - Tested switches are tracked to prevent infinite re-probing loops.
+
+---
+
+## 11. Common Run Commands
+
+```powershell
+# Export target commands across specific API levels (e.g. APIs 23-27)
+powershell.exe -ExecutionPolicy Bypass -File .\AdbHelp\Export-RawAdbData.ps1 -MinApi 23 -MaxApi 27 -CommandFilter "am","getprop","setprop","settings","toybox","svc","logcat"
+
+# Process target raw outputs into versioned reference docs
+powershell.exe -ExecutionPolicy Bypass -File .\AdbHelp\Process-AdbHelpData.ps1 -CommandFilter "am","getprop","setprop","settings","toybox","svc","logcat" -Verbose
+
+# Audit reference files against baseline manifest
+powershell.exe -ExecutionPolicy Bypass -File .\AdbHelp\Process-AdbHelpData.ps1 -SaveBaseline
+```

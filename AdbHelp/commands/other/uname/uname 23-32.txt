@@ -1,0 +1,12 @@
+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)
+
+usage: uname [-asnrvm]
+
+Print system information.
+
+-s	System name
+-n	Network (domain) name
+-r	Kernel Release number
+-v	Kernel Version
+-m	Machine (hardware) name
+-a	All of the above

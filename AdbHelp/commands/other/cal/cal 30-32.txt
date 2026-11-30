@@ -1,0 +1,10 @@
+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)
+
+usage: cal [[MONTH] YEAR]
+
+Print a calendar.
+
+With one argument, prints all months of the specified year.
+With two arguments, prints calendar for month and year.
+
+-h	Don't highlight today

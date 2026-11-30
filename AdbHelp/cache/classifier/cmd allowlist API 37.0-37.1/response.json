@@ -1,0 +1,17 @@
+{
+  "requestId": "25e0e1e63794c730e8cff56289802c62b3cfc0e328b4744c5de5e5f3dfcf6555",
+  "classifications": [
+    {
+      "diffId": "f8030c6596e93eef1e492b2b99294934695b315445a4729fddd91992a0da985b",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Allowlist add and remove operations now document colon-separated certificate histories, preserving the one-digest form.",
+      "evidenceLines": [
+        "-  add-packages <ALLOWLIST_ID> <PACKAGE_NAME_1>:<CERT_DIGEST_HEX_1>,<PACKAGE_NAME_2>:<CERT_DIGEST_HEX_2>,...",
+        "-    Add a list of packages with their optional certificate digests in hex format to the shell allowlist for a given ID. Use a wildcard * to represent all packages.",
+        "-  add-package-multimap <ALLOWLIST_ID> <PACKAGE_NAME>:<CERT_DIGEST_HEX> <TARGET_APP_1>:<CERT_DEGEST_HEX_1>,<TARGET_APP_2>:<CERT_DEGEST_HEX_2>,...",
+        "-    Add a package with its certificate digest in hex format and a list of target apps with their optional certificate digests to the shell allowlist for a given ID. Use a wildcard * to represent all target apps."
+      ]
+    }
+  ]
+}

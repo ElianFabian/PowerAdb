@@ -1,0 +1,15 @@
+usage: showslab [options]
+
+options:
+  -s S   specify sort criteria S
+  -h     display this help
+
+Valid sort criteria:
+  a: number of Active objects
+  c: Cache size
+  l: number of sLabs
+  n: Name
+  o: number of Objects
+  p: objects Per slab
+  s: object Size
+  u: cache Utilization

@@ -1,0 +1,17 @@
+{
+  "requestId": "8a1ef08b6cb4b9cd361dd63229772678842624081bea1d21800b47bd9ca99a8e",
+  "classifications": [
+    {
+      "diffId": "02bcbe95f05df18a629d17842ac0d4e664aeba5b9039bad7cde43cda71264761",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The package manager help is restructured and documents many added operations, including list/query commands, compilation, and uninstalling system updates; the prior help also stated list commands had moved to cmd package.",
+      "evidenceLines": [
+        "-NOTE: 'pm list' commands have moved! Run 'adb shell cmd package'",
+        "+  list features",
+        "+  compile [-m MODE | -r REASON] [-f] [-c] [--split SPLIT_NAME]",
+        "+  uninstall-system-updates"
+      ]
+    }
+  ]
+}

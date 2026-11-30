@@ -1,0 +1,56 @@
+{
+  "requestId": "a9959469ba358ef9201c32c28a25e55a49d2dfe426f52d8f1939645010949886",
+  "classifications": [
+    {
+      "diffId": "5ae9e753155085d7ce2fd7bb0e05bab0b57b557d5a6640bd486845fba14e4079",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "stayon adds wireless as an accepted power-source value.",
+      "evidenceLines": [
+        "-usage: svc power stayon [true|false|usb|ac]",
+        "+usage: svc power stayon [true|false|usb|ac|wireless]"
+      ]
+    },
+    {
+      "diffId": "00b0dfa70be6675ebac1a04074f65b56e41f73361d51b500172d3cf49c212678",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "svc power adds reboot and shutdown operations.",
+      "evidenceLines": [
+        "+       svc power reboot [reason]",
+        "+       svc power shutdown"
+      ]
+    },
+    {
+      "diffId": "05172e9401c6aff92cf00329bc4b26cb24718eea41233f00df2103efc99ba59b",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "svc power adds forcesuspend with an optional delay operand.",
+      "evidenceLines": [
+        "+       svc power forcesuspend [t]",
+        "+         Force the system into suspend, ignoring all wakelocks."
+      ]
+    },
+    {
+      "diffId": "f2e8bd60a87f8df537c9d69b68bab2122dd71ffda06c7b8e7511d76de2bc97bb",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "stayon adds dock as an accepted power-source value.",
+      "evidenceLines": [
+        "-usage: svc power stayon [true|false|usb|ac|wireless]",
+        "+usage: svc power stayon [true|false|usb|ac|wireless|dock]"
+      ]
+    },
+    {
+      "diffId": "93f192f3ab8f7f87139477ab7802346e7875cdd08993a9fae80cd31afb68a1e9",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The reboot syntax now requires --no-wait before the optional reason.",
+      "evidenceLines": [
+        "-       svc power reboot [reason]",
+        "+       svc power reboot --no-wait [reason]"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

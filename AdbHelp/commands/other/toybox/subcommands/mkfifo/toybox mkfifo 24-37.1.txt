@@ -1,0 +1,7 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: mkfifo [-Z CONTEXT] [NAME...]
+
+Create FIFOs (named pipes).
+
+-Z	Security context

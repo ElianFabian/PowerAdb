@@ -1,0 +1,15 @@
+{
+  "requestId": "02857dc0176043a1180531a9a79ab2177ac6fdac30755f3a85d5f812d32b630c",
+  "classifications": [
+    {
+      "diffId": "ead750b846fcb306f9cb254b4f0b5d8b743c5da1912a070a292b7e8b7383dd7a",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only removes a final period from the -w description; the option behavior is unchanged.",
+      "evidenceLines": [
+        "+-w\tPad to equal width with leading zeroes"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

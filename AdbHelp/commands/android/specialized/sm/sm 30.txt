@@ -1,0 +1,24 @@
+usage: sm list-disks [adoptable]
+       sm list-volumes [public|private|emulated|stub|all]
+       sm has-adoptable
+       sm get-primary-storage-uuid
+       sm set-force-adoptable [on|off|default]
+       sm set-virtual-disk [true|false]
+
+       sm partition DISK [public|private|mixed] [ratio]
+       sm mount VOLUME
+       sm unmount VOLUME
+       sm format VOLUME
+       sm benchmark VOLUME
+       sm idle-maint [run|abort]
+       sm fstrim
+
+       sm forget [UUID|all]
+
+       sm set-emulate-fbe [true|false]
+
+       sm set-isolated-storage [on|off|default]
+
+       sm start-checkpoint <num-retries>
+
+       sm supports-checkpoint

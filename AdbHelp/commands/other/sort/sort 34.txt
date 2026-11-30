@@ -1,0 +1,31 @@
+Toybox 0.8.9-android multicall binary (see toybox --help)
+
+usage: sort [-Mbcdfginrsuz] [FILE...] [-k#[,#[x]] [-t X]] [-o FILE]
+
+Sort all lines of text from input files (or stdin) to stdout.
+-C	Check whether input is sorted
+-M	Month sort (jan, feb, etc)
+-V	Version numbers (name-1.234-rc6.5b.tgz)
+-b	Ignore leading blanks (or trailing blanks in second part of key)
+-c	Warn if input is unsorted
+-d	Dictionary order (use alphanumeric and whitespace chars only)
+-f	Force uppercase (case insensitive sort)
+-g	General numeric sort (double precision with nan and inf)
+-i	Ignore nonprinting characters
+-k	Sort by "key" (see below)
+-n	Numeric order (instead of alphabetical)
+-o	Output to FILE instead of stdout
+-r	Reverse
+-s	Skip fallback sort (only sort with keys)
+-t	Use a key separator other than whitespace
+-u	Unique lines only
+-x	Hexadecimal numerical sort
+-z	Zero (null) terminated lines
+
+Sorting by key looks at a subset of the words on each line. -k2 uses the
+second word to the end of the line, -k2,2 looks at only the second word,
+-k2,4 looks from the start of the second to the end of the fourth word.
+-k2.4,5 starts from the fourth character of the second word, to the end
+of the fifth word. Specifying multiple keys uses the later keys as tie
+breakers, in order. A type specifier appended to a sort key (such as -2,2n)
+applies only to sorting that key.

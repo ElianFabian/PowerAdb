@@ -1,0 +1,14 @@
+{
+  "requestId": "8eb76ab7101b3b605e8903a428b9f1de2da5b3301e9a9b2081e9aad2ecc9949d",
+  "classifications": [
+    {
+      "diffId": "a51f9a6fd921625feafc54c794ff5226f5d0b858728c4e4f93233fcc518c3047",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The window manager help adds dismiss-keyguard.",
+      "evidenceLines": [
+        "+wm dismiss-keyguard: dismiss the keyguard, prompting the user for auth if necessary."
+      ]
+    }
+  ]
+}

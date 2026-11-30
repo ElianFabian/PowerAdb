@@ -1,0 +1,7 @@
+usage: lspci [-ekm]
+
+List PCI devices.
+
+-e	Print all 6 digits in class
+-k	Print kernel driver
+-m	Machine parseable format

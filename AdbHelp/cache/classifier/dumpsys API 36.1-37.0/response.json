@@ -1,0 +1,15 @@
+{
+  "requestId": "f4899fa097850ef3b4807c3c5eeadf57d2b52891d908b8425420b0c99189e788",
+  "classifications": [
+    {
+      "diffId": "795bb4a405ad4e0f98c2bafe93f8d24260b0a4b301cb6ee8d8be009c8ef02702",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "dumpsys gains an optional -w switch to wait indefinitely for a service to be ready before dumping.",
+      "evidenceLines": [
+        "+       dumpsys [-t TIMEOUT] [--priority LEVEL] [--clients] [--dump] [--pid] [--thread] [--help | -l | --skip SERVICES | [-w] SERVICE [ARGS]]",
+        "+         -w: wait for service indefinitely to be ready before dumping"
+      ]
+    }
+  ]
+}

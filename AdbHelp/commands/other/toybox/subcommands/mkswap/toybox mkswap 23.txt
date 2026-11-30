@@ -1,0 +1,3 @@
+usage: mkswap DEVICE
+
+Sets up a Linux swap area on a device or file.

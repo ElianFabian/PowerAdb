@@ -1,0 +1,7 @@
+tcpdump version 3.9.8
+libpcap version 0.9.8
+Usage: tcpdump [-aAdDeflLnNOpqRStuUvxX] [-c count] [ -C file_size ]
+		[ -E algo:secret ] [ -F file ] [ -i interface ] [ -M secret ]
+		[ -r file ] [ -s snaplen ] [ -T type ] [ -w file ]
+		[ -W filecount ] [ -y datalinktype ] [ -Z user ]
+		[ expression ]

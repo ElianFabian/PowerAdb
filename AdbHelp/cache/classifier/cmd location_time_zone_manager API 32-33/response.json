@@ -1,0 +1,15 @@
+{
+  "requestId": "63665f93effcc9e19f810dd27cb3ebeb131d17cfd6e1e427175ba5703855a85f",
+  "classifications": [
+    {
+      "diffId": "5cfa2345561cc442dd27ff3a6311f364d39e98b9bdf71ae5ce488e6cbff4fa83",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The documented interface changes record_provider_states (true|false); start_with_test_providers <primary package name|@null> <secondary package name|@null> <record states>.",
+      "evidenceLines": [
+        "-  record_provider_states (true|false)",
+        "+  start_with_test_providers <primary package name|@null> <secondary package name|@null> <record states>"
+      ]
+    }
+  ]
+}

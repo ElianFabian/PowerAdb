@@ -1,0 +1,55 @@
+{
+  "requestId": "558f8d7b79e5ddfb9f88b0471131a66684ec58499e414dee0dd1070ee4814f2c",
+  "classifications": [
+    {
+      "diffId": "2ba97a874ed559e2af0373ffd726a0c1750588256748857ae333f768132042b9",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox version banner is added; the realpath usage and description are unchanged.",
+      "evidenceLines": [
+        "+Toybox 0.8.4-android multicall binary: https://landley.net/toybox (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "8a7138ec76d65a10a2e10c125744cdf637eb742fc8d6bbb7bed30d170ca7a718",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The help now documents realpath-specific options in place of the shared readlink usage, including removal of -f and new -s behavior; the observation confirms the earlier heading came from a shared alias.",
+      "evidenceLines": [
+        "-usage: readlink FILE...",
+        "+usage: realpath [-LPemqsz] [--relative-base DIR] [-R DIR] FILE...",
+        "--f\tFull path (fail if directory missing)"
+      ]
+    },
+    {
+      "diffId": "f812e4677afc16bc73b8fd0193d937c1200d7a649c5cb0dc2e7e34a51a0799be",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox version banner changes; the realpath usage line is identical.",
+      "evidenceLines": [
+        "-Toybox 0.8.9-android multicall binary (see toybox --help)",
+        "+Toybox 0.8.11-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "9f8836c8a8d71d90202d58950d209254967ac71dd5dea126aa7b5023c8f7f814",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox version banner changes; the realpath usage line is identical.",
+      "evidenceLines": [
+        "-Toybox 0.8.11-android multicall binary (see toybox --help)",
+        "+Toybox 0.8.12-android multicall binary (see toybox --help)"
+      ]
+    },
+    {
+      "diffId": "578a4a6147650e7a9e65ddd0db5f4f0d19d2f6aea046f74cdb0f1711f1f74dcf",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "Only the Toybox version banner changes; the realpath usage line is identical.",
+      "evidenceLines": [
+        "-Toybox 0.8.12-android multicall binary (see toybox --help)",
+        "+Toybox 0.8.13-android multicall binary (see toybox --help)"
+      ]
+    }
+  ]
+}

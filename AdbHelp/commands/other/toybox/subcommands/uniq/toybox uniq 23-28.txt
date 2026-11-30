@@ -1,0 +1,12 @@
+usage: uniq [-cduiz] [-w maxchars] [-f fields] [-s char] [input_file [output_file]]
+
+Report or filter out repeated lines in a file
+
+-c	show counts before each line
+-d	show only lines that are repeated
+-u	show only lines that are unique
+-i	ignore case when comparing lines
+-z	lines end with \0 not \n
+-w	compare maximum X chars per line
+-f	ignore first X fields
+-s	ignore first X chars

@@ -1,0 +1,6 @@
+Toybox 0.8.6-android multicall binary (see toybox --help)
+
+usage: nbd-client [-ns] HOST PORT DEVICE
+
+-n	Do not fork into background
+-s	nbd swap support (lock server into memory)

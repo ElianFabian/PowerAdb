@@ -1,0 +1,8 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: fsfreeze {-f | -u} MOUNTPOINT
+
+Freeze or unfreeze a filesystem.
+
+-f	Freeze
+-u	Unfreeze

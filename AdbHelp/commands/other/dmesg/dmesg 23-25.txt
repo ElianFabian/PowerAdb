@@ -1,0 +1,9 @@
+usage: dmesg [-c] [-r|-t] [-n LEVEL] [-s SIZE]
+
+Print or control the kernel ring buffer.
+
+-c	Clear the ring buffer after printing
+-n	Set kernel logging LEVEL (1-9)
+-r	Raw output (with <level markers>)
+-s	Show the last SIZE many bytes
+-t	Don't print kernel's timestamps

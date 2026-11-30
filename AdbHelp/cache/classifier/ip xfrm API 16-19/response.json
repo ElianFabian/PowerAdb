@@ -1,0 +1,18 @@
+{
+  "requestId": "4733d485ebf4db3196d0117386db51e2686a4fd222e9f562de67ac79628f20f2",
+  "classifications": [
+    {
+      "diffId": "b542f2b803450e5c2a23b64e1e3553ea3826bedefce5004482d7a460bac2b7e9",
+      "label": "SAME-MISCELLANEOUS",
+      "needsReview": false,
+      "evidence": "The XFRM_OBJECT placeholder is renamed XFRM-OBJECT and braces around its unchanged state/policy/monitor choices are removed.",
+      "evidenceLines": [
+        "-Usage: ip xfrm XFRM_OBJECT { COMMAND | help }",
+        "+Usage: ip xfrm XFRM-OBJECT { COMMAND | help }",
+        "-where  XFRM_OBJECT := { state | policy | monitor }",
+        "+where  XFRM-OBJECT := state | policy | monitor"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

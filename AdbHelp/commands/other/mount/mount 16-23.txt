@@ -1,0 +1,1 @@
+Usage: mount [-r] [-w] [-o options] [-t type] device directory

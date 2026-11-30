@@ -1,0 +1,8 @@
+usage: time [-pv] COMMAND [ARGS...]
+
+Run command line and report real, user, and system time elapsed in seconds.
+(real = clock on the wall, user = cpu used by command's code,
+system = cpu used by OS on behalf of command.)
+
+-p	POSIX format output (default)
+-v	Verbose

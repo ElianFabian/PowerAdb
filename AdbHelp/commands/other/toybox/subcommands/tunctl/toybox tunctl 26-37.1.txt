@@ -1,0 +1,10 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: tunctl [-dtT] [-u USER] NAME
+
+Create and delete tun/tap virtual ethernet devices.
+
+-T	Use tap (ethernet frames) instead of tun (ip packets)
+-d	Delete tun/tap device
+-t	Create tun/tap device
+-u	Set owner (user who can read/write device without root access)

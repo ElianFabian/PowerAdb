@@ -1,0 +1,25 @@
+{
+  "requestId": "a95ff7b6d3f4b02e742f7eab0f90e468ae1176233d3ba0324184faccd4b4dc34",
+  "classifications": [
+    {
+      "diffId": "1a55f52a6dc7e4b3c3de38517189ff3346953d381a0122cca415a6655bc6ef02",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds show/list/lst/help operations and the multi_queue option while retaining add and del.",
+      "evidenceLines": [
+        "+Usage: ip tuntap { add | del | show | list | lst | help } [ dev PHYS_DEV ]",
+        "+          [ one_queue ] [ pi ] [ vnet_hdr ] [ multi_queue ]"
+      ]
+    },
+    {
+      "diffId": "96360ee3207298aaf7055fd6b22be61b72d3535bc2607517f8e4fd8d47c70619",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The tuntap options add name NAME.",
+      "evidenceLines": [
+        "+          [ one_queue ] [ pi ] [ vnet_hdr ] [ multi_queue ] [ name NAME ]"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

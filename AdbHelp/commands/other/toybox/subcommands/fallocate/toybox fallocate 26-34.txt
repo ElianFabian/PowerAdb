@@ -1,0 +1,5 @@
+Toybox 0.8.9-android multicall binary (see toybox --help)
+
+usage: fallocate [-l size] [-o offset] file
+
+Tell the filesystem to allocate space for a file.

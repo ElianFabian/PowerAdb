@@ -1,0 +1,15 @@
+usage: xargs [-ptxr0] [-s NUM] [-n NUM] [-L NUM] [-E STR] COMMAND...
+
+Run command line one or more times, appending arguments from stdin.
+
+If command exits with 255, don't launch another even if arguments remain.
+
+-s	Size in bytes per command line
+-n	Max number of arguments per command
+-0	Each argument is NULL terminated, no whitespace or quote processing
+#-p	Prompt for y/n from tty before running each command
+#-t	Trace, print command line to stderr
+#-x	Exit if can't fit everything in one command
+#-r	Don't run command with empty input
+#-L	Max number of lines of input per command
+-E	stop at line matching string

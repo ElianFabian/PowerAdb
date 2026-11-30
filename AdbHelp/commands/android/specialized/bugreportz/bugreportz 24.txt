@@ -1,0 +1,4 @@
+usage: bugreportz [-h | -v]
+  -h: to display this help message
+  -v: to display the version
+  or no arguments to generate a zipped bugreport

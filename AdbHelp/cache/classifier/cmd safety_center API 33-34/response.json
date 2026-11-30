@@ -1,0 +1,15 @@
+{
+  "requestId": "b05be07d8ea1b4ae0285a29fd2d81471e5c569e61e982f7109961b221956dd9c",
+  "classifications": [
+    {
+      "diffId": "ef4b7bd002b6ca38dd12f083d56249aa193dcf1125649fe5a9cf93723e8126ef",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Safety center adds PERIODIC as an accepted fetch reason.",
+      "evidenceLines": [
+        "-    REASON is one of PAGE_OPEN, BUTTON_CLICK, REBOOT, LOCALE_CHANGE, SAFETY_CENTER_ENABLED, OTHER; determines whether sources fetch fresh data (default OTHER)",
+        "+    REASON is one of PAGE_OPEN, BUTTON_CLICK, REBOOT, LOCALE_CHANGE, SAFETY_CENTER_ENABLED, OTHER, PERIODIC; determines whether sources fetch fresh data (default OTHER)"
+      ]
+    }
+  ]
+}

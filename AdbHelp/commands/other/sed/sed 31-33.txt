@@ -1,0 +1,93 @@
+Toybox 0.8.6-android multicall binary (see toybox --help)
+
+usage: sed [-inrszE] [-e SCRIPT]...|SCRIPT [-f SCRIPT_FILE]... [FILE...]
+
+Stream editor. Apply editing SCRIPTs to lines of input.
+
+-e	Add SCRIPT to list
+-f	Add contents of SCRIPT_FILE to list
+-i	Edit each file in place (-iEXT keeps backup file with extension EXT)
+-n	No default output (use the p command to output matched lines)
+-r	Use extended regular expression syntax
+-E	POSIX alias for -r
+-s	Treat input files separately (implied by -i)
+-z	Use \0 rather than \n as input line separator
+
+A SCRIPT is one or more COMMANDs separated by newlines or semicolons.
+All -e SCRIPTs are combined as if separated by newlines, followed by all -f
+SCRIPT_FILEs. If no -e or -f then first argument is the SCRIPT.
+
+COMMANDs apply to every line unless prefixed with an ADDRESS of the form:
+
+  [ADDRESS[,ADDRESS]][!]COMMAND
+
+ADDRESS is a line number (starting at 1), a /REGULAR EXPRESSION/, or $ for
+last line (-s or -i makes it last line of each file). One address matches one
+line, ADDRESS,ADDRESS matches from first to second inclusive. Two regexes can
+match multiple ranges. ADDRESS,+N ends N lines later. ! inverts the match.
+
+REGULAR EXPRESSIONS start and end with the same character (anything but
+backslash or newline). To use the delimiter in the regex escape it with a
+backslash, and printf escapes (\abcefnrtv and octal, hex, and unicode) work.
+An empty regex repeats the previous one. ADDRESS regexes require any
+first delimiter except / to be \escaped to distinguish it from COMMANDs.
+
+Sed reads each line of input, processes it, and writes it out or discards it
+before reading the next. Sed can remember one additional line in a separate
+buffer (the h, H, g, G, and x commands), and can read the next line of input
+early (the n and N commands), but otherwise operates on individual lines.
+
+Each COMMAND starts with a single character. Commands with no arguments are:
+
+  !  Run this command when the ADDRESS _didn't_ match.
+  {  Start new command block, continuing until a corresponding "}".
+     Command blocks nest and can have ADDRESSes applying to the whole block.
+  }  End command block (this COMMAND cannot have an address)
+  d  Delete this line and move on to the next one
+     (ignores remaining COMMANDs)
+  D  Delete one line of input and restart command SCRIPT (same as "d"
+     unless you've glued lines together with "N" or similar)
+  g  Get remembered line (overwriting current line)
+  G  Get remembered line (appending to current line)
+  h  Remember this line (overwriting remembered line)
+  H  Remember this line (appending to remembered line, if any)
+  l  Print line escaping \abfrtv (but not \n), octal escape other nonprintng
+     chars, wrap lines to terminal width with \, append $ to end of line.
+  n  Print default output and read next line over current line (quit at EOF)
+  N  Append \n and next line of input to this line. Quit at EOF without
+     default output. Advances line counter for ADDRESS and "=".
+  p  Print this line
+  P  Print this line up to first newline (from "N")
+  q  Quit (print default output, no more commands processed or lines read)
+  x  Exchange this line with remembered line (overwrite in both directions)
+  =  Print the current line number (plus newline)
+  #  Comment, ignores rest of this line of SCRIPT (until newline)
+
+Commands that take an argument:
+
+  : LABEL    Target for jump commands
+  a TEXT     Append text to output before reading next line
+  b LABEL    Branch, jumps to :LABEL (with no LABEL to end of SCRIPT)
+  c TEXT     Delete matching ADDRESS range and output TEXT instead
+  i TEXT     Insert text (output immediately)
+  r FILE     Append contents of FILE to output before reading next line.
+  s/S/R/F    Search for regex S replace match with R using flags F. Delimiter
+             is anything but \n or \, escape with \ to use in S or R. Printf
+             escapes work. Unescaped & in R becomes full matched text, \1
+             through \9 = parenthetical subexpression from S. \ at end of
+             line appends next line of SCRIPT. The flags in F are:
+             [0-9]    A number N, substitute only Nth match
+             g        Global, substitute all matches
+             i/I      Ignore case when matching
+             p        Print resulting line when match found and replaced
+             w [file] Write (append) line to file when match replaced
+  t LABEL    Test, jump if s/// command matched this line since last test
+  T LABEL    Test false, jump to :LABEL only if no s/// found a match
+  w FILE     Write (append) line to file
+  y/old/new/ Change each character in 'old' to corresponding character
+             in 'new' (with standard backslash escapes, delimiter can be
+             any repeated character except \ or \n)
+
+The TEXT arguments (to a c i) may end with an unescaped "\" to append
+the next line (leading whitespace is not skipped), and treat ";" as a
+literal character (use "\;" instead).

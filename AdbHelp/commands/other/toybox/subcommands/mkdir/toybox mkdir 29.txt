@@ -1,0 +1,7 @@
+usage: mkdir [-vp] [-m mode] [dirname...]
+
+Create one or more directories.
+
+-m	Set permissions of directory to mode
+-p	Make parent directories as needed
+-v	Verbose

@@ -1,0 +1,1 @@
+Usage: ip mroute show [ PREFIX ] [ from PREFIX ] [ iif DEVICE ]

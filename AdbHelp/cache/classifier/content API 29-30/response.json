@@ -1,0 +1,15 @@
+{
+  "requestId": "f14e0b83ac573b9ccfda2103d824ac1a4080913797426ce66617096d92f6c142",
+  "classifications": [
+    {
+      "diffId": "a9ccd752216454cfc09aa6fc356617246373f03e45faf5e91d713dc107c13a3e",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Insert, update, delete, and query gain an optional repeated --extra binding argument.",
+      "evidenceLines": [
+        "-usage: adb shell content insert --uri <URI> [--user <USER_ID>] --bind <BINDING> [--bind <BINDING>...]",
+        "+usage: adb shell content insert --uri <URI> [--user <USER_ID>] --bind <BINDING> [--bind <BINDING>...] [--extra <BINDING>...]"
+      ]
+    }
+  ]
+}

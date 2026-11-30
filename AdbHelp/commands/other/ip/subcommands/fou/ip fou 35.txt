@@ -1,0 +1,5 @@
+Usage: ip fou add port PORT { ipproto PROTO  | gue } [ -6 ]
+       ip fou del port PORT [ -6 ]
+
+Where: PROTO { ipproto-name | 1..255 }
+       PORT { 1..65535 }

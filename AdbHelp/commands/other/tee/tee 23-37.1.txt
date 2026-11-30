@@ -1,0 +1,9 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: tee [-ai] [FILE...]
+
+Copy stdin to each listed file, and also to stdout.
+Filename "-" is a synonym for stdout.
+
+-a	Append to files
+-i	Ignore SIGINT

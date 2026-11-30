@@ -1,0 +1,9 @@
+Toybox 0.8.9-android multicall binary (see toybox --help)
+
+usage: env [-i] [-u NAME] [NAME=VALUE...] [COMMAND...]
+
+Set the environment for command invocation, or list environment variables.
+
+-i	Clear existing environment
+-u NAME	Remove NAME from the environment
+-0	Use null instead of newline in output

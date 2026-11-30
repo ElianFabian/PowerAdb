@@ -1,0 +1,7 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: renice [-gpu] -n INCREMENT ID...
+
+-g	Group ids
+-p	Process ids (default)
+-u	User ids

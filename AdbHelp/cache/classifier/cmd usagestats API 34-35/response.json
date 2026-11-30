@@ -1,0 +1,16 @@
+{
+  "requestId": "ac7d59598ab1809d53e71592bf931b7edec1a489476646d64841947fcf431ded",
+  "classifications": [
+    {
+      "diffId": "62b5d7a220bce07f5722db1e25de4c0533e3640665015f969e0c347bb7bf7d08",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The existing package operation now clears only last-used timestamps, and a new operation deletes all usage stats for that package.",
+      "evidenceLines": [
+        "-    Clears any existing usage data for the given package.",
+        "+    Clears the last used timestamps for the given package.",
+        "+delete-package-data PACKAGE_NAME [-u | --user USER_ID]"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+usage: switch_root [-c /dev/console] NEW_ROOT NEW_INIT...
+
+Use from PID 1 under initramfs to free initramfs, chroot to NEW_ROOT,
+and exec NEW_INIT.
+
+-c	Redirect console to device in NEW_ROOT
+-h	Hang instead of exiting on failure (avoids kernel panic)

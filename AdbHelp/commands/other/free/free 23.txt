@@ -1,0 +1,5 @@
+usage: free [-bkmgt]
+
+Display the total, free and used amount of physical memory and swap space.
+
+-bkmgt	Output units (default is bytes)

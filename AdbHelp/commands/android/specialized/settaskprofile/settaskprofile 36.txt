@@ -1,0 +1,6 @@
+Usage: settaskprofile <tid> <profile> [... profileN]
+    tid      Thread ID to apply the profiles to.
+    profile  Name of the profile to apply.
+Applies listed profiles to the thread with specified ID.
+Profiles are applied in the order specified in the command line.
+If applying a profile fails, remaining profiles are ignored.

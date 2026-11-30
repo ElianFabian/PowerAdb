@@ -1,0 +1,11 @@
+Usage: rfkill COMMAND [DEVICE]
+
+Enable/disable wireless devices.
+
+Commands:
+list [DEVICE]   List current state
+block DEVICE    Disable device
+unblock DEVICE  Enable device
+
+DEVICE is an index number, or one of:
+all, wlan(wifi), bluetooth, uwb(ultrawideband), wimax, wwan, gps, fm.

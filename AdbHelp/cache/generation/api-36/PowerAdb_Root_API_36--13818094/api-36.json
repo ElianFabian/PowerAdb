@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 2,
+  "apiLevel": "36",
+  "commands": {
+    "aflags": {
+      "status": "EXECUTION_FAILED",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "PowerAdb_Root_API_36",
+      "serialNumber": "emulator-5580",
+      "buildFingerprint": "Android/sdk_phone64_x86_64/emu64x:16/BE2A.250530.026.D1/13818094:userdebug/test-keys",
+      "rulesHash": "f7dcd40a731797f680babda0d4a96fa125f88e5d8038fd00700f5a6da57693ce",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-27T16:11:35.3338767Z",
+      "captures": [
+        {
+          "path": "captures/aflags/2026-11-27T16-11-35.3338767Z/attempt-0.json",
+          "hash": "b8f31c4c763896345e05abb0d502881faafdf3e36ff54dcd7b6fb8f69a974d7d"
+        }
+      ],
+      "document": null,
+      "documentHash": null,
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "requiresRoot": true,
+      "rootHelp": {
+        "uid": 0,
+        "helpSwitch": "--help",
+        "document": "privileged/captures/aflags/2026-11-27T16-11-35.3338767Z/help.txt",
+        "documentHash": "7051f243516b97e2f84f4e7745184b7d10f69c7b2939d3bdb73231b97655ad96",
+        "capture": {
+          "path": "captures/aflags/2026-11-27T16-11-35.3338767Z/root-help.json",
+          "hash": "09fb53939a2a572de17de9ad21054f5e3a1415b2bbedd5d57f4f3af6cc9ff179"
+        },
+        "deniedCapture": {
+          "path": "captures/aflags/2026-11-27T16-11-35.3338767Z/attempt-0.json",
+          "hash": "b8f31c4c763896345e05abb0d502881faafdf3e36ff54dcd7b6fb8f69a974d7d"
+        }
+      },
+      "revalidation": {
+        "kind": "OFFLINE_REPLAY",
+        "verifiedAt": "2026-11-28T12:52:01.8829449Z"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/build/+/refs/tags/android-16.0.0_r1/tools/aconfig/aflags/src/main.rs#329"
+        },
+        {
+          "role": "ENTRY_POINT",
+          "url": "https://android.googlesource.com/platform/build/+/refs/tags/android-16.0.0_r1/tools/aconfig/aflags/Android.bp#31"
+        }
+      ]
+    },
+    "incident_helper": {
+      "status": "EXECUTION_FAILED",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "PowerAdb_Root_API_36",
+      "serialNumber": "emulator-5568",
+      "buildFingerprint": "Android/sdk_phone64_x86_64/emu64x:16/BE2A.250530.026.D1/13818094:userdebug/test-keys",
+      "rulesHash": "4f84e04c7a8823e8d9fb94f67cf8b3d07629ad08913e4191c05a7282055b76ed",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T14:05:51.5325994Z",
+      "captures": [
+        {
+          "path": "captures/incident_helper/2026-11-28T14-05-51.5325994Z/attempt-0.json",
+          "hash": "b75ded8bbd91e44779d9bdbdabae70dd9dfd37caf3b5d72109f316e260b4c3ae"
+        }
+      ],
+      "document": null,
+      "documentHash": null,
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "Use the explicit -h branch. A bare invocation enters section selection for the incident parser.",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "listingEvidence": {
+        "directory": "/system/bin",
+        "capturePath": "inventories/f81faec0f854684ee09520929fbf8f9de356ae292702db1c99201385ae45c2dc.json",
+        "captureHash": "f81faec0f854684ee09520929fbf8f9de356ae292702db1c99201385ae45c2dc"
+      },
+      "requiresRoot": true,
+      "rootHelp": {
+        "uid": 0,
+        "helpSwitch": "-h",
+        "document": "privileged/captures/incident_helper/2026-11-28T14-05-51.5325994Z/help.txt",
+        "documentHash": "7227cf58bcd514f01fe1cd717e1526e440f63ee51b9efff9e6381a8df31c1441",
+        "capture": {
+          "path": "captures/incident_helper/2026-11-28T14-05-51.5325994Z/root-help.json",
+          "hash": "3bb4552ad97288e0b2d6e0a67a7a37480cab6216593fa508c415379b127c79cf"
+        },
+        "deniedCapture": {
+          "path": "captures/incident_helper/2026-11-28T14-05-51.5325994Z/attempt-0.json",
+          "hash": "b75ded8bbd91e44779d9bdbdabae70dd9dfd37caf3b5d72109f316e260b4c3ae"
+        },
+        "helpChannel": "STDOUT"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-16.0.0_r1/cmds/incident_helper/src/main.cpp#84"
+        }
+      ]
+    },
+    "kcmdlinectrl": {
+      "status": "EXECUTION_FAILED",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "PowerAdb_Root_API_36",
+      "serialNumber": "emulator-5568",
+      "buildFingerprint": "Android/sdk_phone64_x86_64/emu64x:16/BE2A.250530.026.D1/13818094:userdebug/test-keys",
+      "rulesHash": "9c9c30a958abec9d747bebc5a5962594cb9be7f35349687d6745892ead6da05c",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T14:05:54.5093796Z",
+      "captures": [
+        {
+          "path": "captures/kcmdlinectrl/2026-11-28T14-05-54.5093796Z/attempt-0.json",
+          "hash": "fd53b925d66e0e855e23a6114a2fde52fafcb79777219bf24ba43180c05289db"
+        }
+      ],
+      "document": null,
+      "documentHash": null,
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "listingEvidence": {
+        "directory": "/system/bin",
+        "capturePath": "inventories/f81faec0f854684ee09520929fbf8f9de356ae292702db1c99201385ae45c2dc.json",
+        "captureHash": "f81faec0f854684ee09520929fbf8f9de356ae292702db1c99201385ae45c2dc"
+      },
+      "requiresRoot": true,
+      "rootHelp": {
+        "uid": 0,
+        "helpSwitch": "",
+        "document": "privileged/captures/kcmdlinectrl/2026-11-28T14-05-54.5093796Z/help.txt",
+        "documentHash": "1dcca82ae793992ee62217a89232f6fa5a5ad301e4f8c77d836261b56bcd99fe",
+        "capture": {
+          "path": "captures/kcmdlinectrl/2026-11-28T14-05-54.5093796Z/root-help.json",
+          "hash": "87bf976bc9b9c76d0336e4fb7cfd119958237a48420a78461ed3fa231cde1abf"
+        },
+        "deniedCapture": {
+          "path": "captures/kcmdlinectrl/2026-11-28T14-05-54.5093796Z/attempt-0.json",
+          "hash": "fd53b925d66e0e855e23a6114a2fde52fafcb79777219bf24ba43180c05289db"
+        },
+        "helpChannel": "STDERR"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/extras/+/refs/tags/android-16.0.0_r1/kcmdlinectrl/kcmdlinectrl.cc#126"
+        }
+      ]
+    },
+    "mtectrl": {
+      "status": "EXECUTION_FAILED",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "PowerAdb_Root_API_36",
+      "serialNumber": "emulator-5568",
+      "buildFingerprint": "Android/sdk_phone64_x86_64/emu64x:16/BE2A.250530.026.D1/13818094:userdebug/test-keys",
+      "rulesHash": "7c2f91fbbf6ca778115013129985329e88d60127abfb49f7a5558a153e61b2b8",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T14:05:58.0426802Z",
+      "captures": [
+        {
+          "path": "captures/mtectrl/2026-11-28T14-05-58.0426802Z/attempt-0.json",
+          "hash": "b58a70f4e50a9618c0bbca279086ee7b5af4d1f9e28ac381a494f6564c2b0157"
+        }
+      ],
+      "document": null,
+      "documentHash": null,
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "listingEvidence": {
+        "directory": "/system/bin",
+        "capturePath": "inventories/f81faec0f854684ee09520929fbf8f9de356ae292702db1c99201385ae45c2dc.json",
+        "captureHash": "f81faec0f854684ee09520929fbf8f9de356ae292702db1c99201385ae45c2dc"
+      },
+      "requiresRoot": true,
+      "rootHelp": {
+        "uid": 0,
+        "helpSwitch": "",
+        "document": "privileged/captures/mtectrl/2026-11-28T14-05-58.0426802Z/help.txt",
+        "documentHash": "f5cf27cd4fc4a8551a264f2dcb83948612fce686b7025c9e10eab4c4b5dffd6d",
+        "capture": {
+          "path": "captures/mtectrl/2026-11-28T14-05-58.0426802Z/root-help.json",
+          "hash": "991c18efd206873357fe0d741797d509a2c24cd24dabff862f15f84080459949"
+        },
+        "deniedCapture": {
+          "path": "captures/mtectrl/2026-11-28T14-05-58.0426802Z/attempt-0.json",
+          "hash": "b58a70f4e50a9618c0bbca279086ee7b5af4d1f9e28ac381a494f6564c2b0157"
+        },
+        "helpChannel": "STDERR"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/extras/+/refs/tags/android-16.0.0_r1/mtectrl/mtectrl.cc#261"
+        }
+      ]
+    },
+    "prefetch": {
+      "status": "EXECUTION_FAILED",
+      "hasHelp": false,
+      "helpSwitch": null,
+      "switchAccepted": null,
+      "selectedAttempt": 0,
+      "avdName": "PowerAdb_Root_API_36",
+      "serialNumber": "emulator-5568",
+      "buildFingerprint": "Android/sdk_phone64_x86_64/emu64x:16/BE2A.250530.026.D1/13818094:userdebug/test-keys",
+      "rulesHash": "051a5006279402faa04cb99698b9043be22adda62c2d270f52759c028334566f",
+      "generatorHash": "8d12935154d1ddeee4e7d28906915a7be01736e945c17ddad85f4a73849375ee",
+      "generatedAt": "2026-11-28T14:06:01.6821827Z",
+      "captures": [
+        {
+          "path": "captures/prefetch/2026-11-28T14-06-01.6821827Z/attempt-0.json",
+          "hash": "a91a22ec89d099e0910479d524d0f1ef27653729d5d5e382efb6163ee3507864"
+        }
+      ],
+      "document": null,
+      "documentHash": null,
+      "discovery": {
+        "listedNameCount": 0,
+        "unparsedCount": 0
+      },
+      "bareDiscovery": {
+        "enabled": false,
+        "exclusionReason": "",
+        "cacheHits": 0
+      },
+      "noHelpEvidence": null,
+      "noOutputEvidence": null,
+      "candidates": [],
+      "listingEvidence": {
+        "directory": "/system/bin",
+        "capturePath": "inventories/f81faec0f854684ee09520929fbf8f9de356ae292702db1c99201385ae45c2dc.json",
+        "captureHash": "f81faec0f854684ee09520929fbf8f9de356ae292702db1c99201385ae45c2dc"
+      },
+      "requiresRoot": true,
+      "rootHelp": {
+        "uid": 0,
+        "helpSwitch": "--help",
+        "document": "privileged/captures/prefetch/2026-11-28T14-06-01.6821827Z/help.txt",
+        "documentHash": "27973e28e65a29a626705bdec902998b051c8c2e5ad7429f14be3bb3e247d834",
+        "capture": {
+          "path": "captures/prefetch/2026-11-28T14-06-01.6821827Z/root-help.json",
+          "hash": "6c306752d5d8a562f0236e116702be4fe738b199188e1e7716d447482912a6b5"
+        },
+        "deniedCapture": {
+          "path": "captures/prefetch/2026-11-28T14-06-01.6821827Z/attempt-0.json",
+          "hash": "a91a22ec89d099e0910479d524d0f1ef27653729d5d5e382efb6163ee3507864"
+        },
+        "helpChannel": "STDOUT"
+      },
+      "implementationSources": [
+        {
+          "role": "IMPLEMENTATION",
+          "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-16.0.0_r1/init/libprefetch/prefetch/src/args/args_argh.rs#242"
+        }
+      ]
+    }
+  }
+}

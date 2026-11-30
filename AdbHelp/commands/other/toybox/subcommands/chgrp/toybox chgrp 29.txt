@@ -1,0 +1,11 @@
+usage: chgrp/chown [-RHLP] [-fvh] group file...
+
+Change group of one or more files.
+
+-f	Suppress most error messages
+-h	Change symlinks instead of what they point to
+-R	Recurse into subdirectories (implies -h)
+-H	With -R change target of symlink, follow command line symlinks
+-L	With -R change target of symlink, follow all symlinks
+-P	With -R change symlink, do not follow symlinks (default)
+-v	Verbose

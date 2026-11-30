@@ -1,0 +1,1 @@
+Usage: dumpsys permissionmgr [--app-id <APP_ID>] [--package <PACKAGE_NAME>]

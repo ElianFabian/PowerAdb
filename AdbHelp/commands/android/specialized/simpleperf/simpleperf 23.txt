@@ -1,0 +1,7 @@
+Usage: simpleperf [--help] subcommand [args_for_subcommand]
+
+dump                dump perf record file
+help                print help information for simpleperf
+list                list all available perf events
+record              record sampling info in perf.data
+stat                gather performance counter information

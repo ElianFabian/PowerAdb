@@ -1,0 +1,42 @@
+{
+  "requestId": "b84143f300578ace72a7c05c97bed4d0daa5476a73a07d6bbeb91ceb2ef801a5",
+  "classifications": [
+    {
+      "diffId": "a9b512d01dfcce32f9280876ede712cf490bc55d933b8edb6e08719729faa956",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "set and get now accept a UID operand in addition to a package.",
+      "evidenceLines": [
+        "-  set [--user <USER_ID>] <PACKAGE> <OP> <MODE>",
+        "+  set [--user <USER_ID>] <PACKAGE | UID> <OP> <MODE>"
+      ]
+    },
+    {
+      "diffId": "a094893b236ffc26e816bf67b8d0868cae801821b684741a22ef5e8d61983e36",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds start and stop operations for an application operation.",
+      "evidenceLines": [
+        "+  start [--user <USER_ID>] <PACKAGE | UID> <OP>"
+      ]
+    },
+    {
+      "diffId": "9883ee0d24bf73f76b5708d7e3e77f8b9f3488809bbbfcd5f90a73d3e0a33f8e",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The set syntax adds an explicit --uid package interpretation.",
+      "evidenceLines": [
+        "+  set [--user <USER_ID>] <[--uid] PACKAGE | UID> <OP> <MODE>"
+      ]
+    },
+    {
+      "diffId": "247b36e25aa81b311eeffcb9a5ed8e17d31007c79dbed1b1cb57354a49a302ab",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds an optional attribution tag operand to start, stop, and get.",
+      "evidenceLines": [
+        "+  start [--user <USER_ID>] [--attribution <ATTRIBUTION_TAG>] <PACKAGE | UID> <OP>"
+      ]
+    }
+  ]
+}

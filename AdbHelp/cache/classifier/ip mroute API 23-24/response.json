@@ -1,0 +1,17 @@
+{
+  "requestId": "afa1020bd85edfc26d5ded156b9cc327202254f2e6cf9be529a42332aeab10cf",
+  "classifications": [
+    {
+      "diffId": "dbc1e6d30fccc63ef53af65599629c390ac1fb07cb7f17109ba84bc658c3aee9",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Adds an optional table selector and accepted table identifiers to mroute show.",
+      "evidenceLines": [
+        "+                      [ table TABLE_ID ]",
+        "+TABLE_ID := [ local | main | default | all | NUMBER ]",
+        "+Usage: ip mroute show [ [ to ] PREFIX ] [ from PREFIX ] [ iif DEVICE ]"
+      ]
+    }
+  ],
+  "subcommandsWithHelp": []
+}

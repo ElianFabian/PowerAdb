@@ -1,0 +1,9 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: iconv [-f FROM] [-t TO] [FILE...]
+
+Convert character encoding of files.
+
+-c	Omit invalid chars
+-f	Convert from (default UTF-8)
+-t	Convert to   (default UTF-8)

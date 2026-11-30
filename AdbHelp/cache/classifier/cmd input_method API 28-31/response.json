@@ -1,0 +1,25 @@
+{
+  "requestId": "6c8d2c0a493f10770ccbab5ade71e13b5849e6dcb4a5981aec096dd52bb31091",
+  "classifications": [
+    {
+      "diffId": "fcea69d2dccda870ae93a13ed7be97cd6bf52a92e62d21c2c74d9bed7a3b0148",
+      "label": "DIFFERENT-FEATURE_REMOVED",
+      "needsReview": false,
+      "evidence": "The documented interface removes set-bind-instant-service-allowed true|false; Set whether binding to services provided by instant apps is allowed..",
+      "evidenceLines": [
+        "-  set-bind-instant-service-allowed true|false",
+        "-    Set whether binding to services provided by instant apps is allowed."
+      ]
+    },
+    {
+      "diffId": "e4c420b3923a8c5d1f6ddbb6c1021f371b437025788005648f1f941052aaeb9d",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds tracing <command>; start: Start tracing..",
+      "evidenceLines": [
+        "+  tracing <command>",
+        "+    start: Start tracing."
+      ]
+    }
+  ]
+}

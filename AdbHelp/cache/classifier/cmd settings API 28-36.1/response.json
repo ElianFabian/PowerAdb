@@ -1,0 +1,37 @@
+{
+  "requestId": "b9a73c92232506b16fc16a0136fee9b83130c9c1706bffb678e24d790308affb",
+  "classifications": [
+    {
+      "diffId": "6ee0a413a10876d654c289d01d7c0264221e4bf262dc5cddcf011f6dff480b89",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "delete and list gain an optional user selector.",
+      "evidenceLines": [
+        "+  delete [--user <USER_ID> | current] NAMESPACE KEY",
+        "+  list [--user <USER_ID> | current] NAMESPACE"
+      ]
+    },
+    {
+      "diffId": "85a7c7e27000c957abb751daacbdc068e81afa67b168498102b95d4ce44fd4b4",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "put gains the overrideableByRestore value, allowing BackupManager to override the setting during restore.",
+      "evidenceLines": [
+        "+  put [--user <USER_ID> | current] NAMESPACE KEY VALUE [TAG] [default] [overrideableByRestore]",
+        "+      {overrideableByRestore} to let the value be overridden by BackupManager on restore operations"
+      ]
+    },
+    {
+      "diffId": "f8daa336d54ab58d669c9f11599675444eb4d215730ac9facae4c6b8e40135c9",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "get, put, delete, and reset gain an optional deviceId selector.",
+      "evidenceLines": [
+        "+  get [--user <USER_ID> | current] [--deviceId <DEVICE_ID> | 0] NAMESPACE KEY",
+        "+  put [--user <USER_ID> | current] [--deviceId <DEVICE_ID> | 0] NAMESPACE KEY VALUE [TAG] [default] [overrideableByRestore]",
+        "+  delete [--user <USER_ID> | current] [--deviceId <DEVICE_ID> | 0] NAMESPACE KEY",
+        "+  reset [--user <USER_ID> | current] [--deviceId <DEVICE_ID> | 0] NAMESPACE {PACKAGE_NAME | RESET_MODE}"
+      ]
+    }
+  ]
+}

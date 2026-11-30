@@ -1,0 +1,15 @@
+usage: incident OPTIONS [SECTION...]
+
+Takes an incident report.
+
+OPTIONS
+  -l           list available sections
+  -p           privacy spec, LOCAL, EXPLICIT or AUTOMATIC. Default AUTOMATIC.
+
+and one of these destinations:
+  -b           (default) print the report to stdout (in proto format)
+  -d           send the report into dropbox
+  -r REASON    human readable description of why the report is taken.
+  -s PKG/CLS   send broadcast to the broadcast receiver.
+
+  SECTION     the field numbers of the incident report fields to include

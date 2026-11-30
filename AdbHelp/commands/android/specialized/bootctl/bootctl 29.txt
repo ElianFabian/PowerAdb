@@ -1,0 +1,17 @@
+bootctl - command-line wrapper for the boot HAL.
+
+Usage:
+  bootctl COMMAND
+
+Commands:
+  bootctl hal-info                       - Show info about boot_control HAL used.
+  bootctl get-number-slots               - Prints number of slots.
+  bootctl get-current-slot               - Prints currently running SLOT.
+  bootctl mark-boot-successful           - Mark current slot as GOOD.
+  bootctl set-active-boot-slot SLOT      - On next boot, load and execute SLOT.
+  bootctl set-slot-as-unbootable SLOT    - Mark SLOT as invalid.
+  bootctl is-slot-bootable SLOT          - Returns 0 only if SLOT is bootable.
+  bootctl is-slot-marked-successful SLOT - Returns 0 only if SLOT is marked GOOD.
+  bootctl get-suffix SLOT                - Prints suffix for SLOT.
+
+SLOT parameter is the zero-based slot-number.

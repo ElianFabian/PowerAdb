@@ -1,0 +1,86 @@
+[
+  {
+    "apiLevel": "24",
+    "arguments": [
+      "shell",
+      "cmd"
+    ],
+    "capture": {
+      "output": "cmd: no service specified; use -l to list all services\r\n",
+      "localError": "",
+      "exitCode": 20,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 115,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "cmd"
+      ]
+    }
+  },
+  {
+    "apiLevel": "24",
+    "arguments": [
+      "shell",
+      "cmd",
+      "-l"
+    ],
+    "capture": {
+      "output": "Currently running services:\r\n  DockObserver\r\n  SurfaceFlinger\r\n  accessibility\r\n  account\r\n  activity\r\n  alarm\r\n  android.hardware.fingerprint.IFingerprintDaemon\r\n  android.security.keystore\r\n  appops\r\n  appwidget\r\n  assetatlas\r\n  audio\r\n  backup\r\n  battery\r\n  batteryproperties\r\n  batterystats\r\n  carrier_config\r\n  clipboard\r\n  commontime_management\r\n  connectivity\r\n  connectivity_metrics_logger\r\n  consumer_ir\r\n  content\r\n  contexthub_service\r\n  country_detector\r\n  cpuinfo\r\n  dbinfo\r\n  device_policy\r\n  deviceidle\r\n  devicestoragemonitor\r\n  diskstats\r\n  display\r\n  dns_listener\r\n  dreams\r\n  drm.drmManager\r\n  dropbox\r\n  fingerprint\r\n  gfxinfo\r\n  gpu\r\n  graphicsstats\r\n  hardware_properties\r\n  imms\r\n  input\r\n  input_method\r\n  iphonesubinfo\r\n  isms\r\n  isub\r\n  jobscheduler\r\n  launcherapps\r\n  location\r\n  lock_settings\r\n  media.audio_flinger\r\n  media.audio_policy\r\n  media.camera\r\n  media.camera.proxy\r\n  media.codec\r\n  media.drm\r\n  media.extractor\r\n  media.player\r\n  media.radio\r\n  media.resource_manager\r\n  media.sound_trigger_hw\r\n  media_projection\r\n  media_router\r\n  media_session\r\n  meminfo\r\n  midi\r\n  mount\r\n  netpolicy\r\n  netstats\r\n  network_management\r\n  network_score\r\n  network_time_update_service\r\n  notification\r\n  otadexopt\r\n  package\r\n  permission\r\n  phone\r\n  pinner\r\n  power\r\n  print\r\n  processinfo\r\n  procstats\r\n  recovery\r\n  restrictions\r\n  rttmanager\r\n  samplingprofiler\r\n  scheduling_policy\r\n  search\r\n  sensorservice\r\n  serial\r\n  servicediscovery\r\n  shortcut\r\n  simphonebook\r\n  soundtrigger\r\n  statusbar\r\n  telecom\r\n  telephony.registry\r\n  textservices\r\n  trust\r\n  uimode\r\n  updatelock\r\n  usagestats\r\n  usb\r\n  user\r\n  vibrator\r\n  voiceinteraction\r\n  vrmanager\r\n  wallpaper\r\n  webviewupdate\r\n  wifi\r\n  wifip2p\r\n  wifiscanner\r\n  window\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 71,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "cmd",
+        "-l"
+      ]
+    }
+  },
+  {
+    "apiLevel": "35",
+    "arguments": [
+      "shell",
+      "cmd"
+    ],
+    "capture": {
+      "output": "cmd: No service specified; use -l to list all running services. Use -w to start and wait for a service.\r\n",
+      "localError": "",
+      "exitCode": 20,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 140,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "cmd"
+      ]
+    }
+  },
+  {
+    "apiLevel": "35",
+    "arguments": [
+      "shell",
+      "cmd",
+      "-l"
+    ],
+    "capture": {
+      "output": "Currently running services:\r\n  DockObserver\r\n  SurfaceFlinger\r\n  SurfaceFlingerAIDL\r\n  accessibility\r\n  account\r\n  activity\r\n  activity_task\r\n  adb\r\n  adservices_manager\r\n  alarm\r\n  ambient_context\r\n  android.frameworks.cameraservice.service.ICameraService/default\r\n  android.frameworks.location.altitude.IAltitudeService/default\r\n  android.frameworks.sensorservice.ISensorManager/default\r\n  android.frameworks.stats.IStats/default\r\n  android.frameworks.vibrator.IVibratorControlService/default\r\n  android.hardware.authsecret.IAuthSecret/default\r\n  android.hardware.biometrics.face.IFace/virtual\r\n  android.hardware.biometrics.fingerprint.IFingerprint/default\r\n  android.hardware.bluetooth.IBluetoothHci/default\r\n  android.hardware.bluetooth.audio.IBluetoothAudioProviderFactory/default\r\n  android.hardware.camera.provider.ICameraProvider/internal/0\r\n  android.hardware.camera.provider.ICameraProvider/internal/1\r\n  android.hardware.cas.IMediaCasService/default\r\n  android.hardware.contexthub.IContextHub/default\r\n  android.hardware.drm.IDrmFactory/widevine\r\n  android.hardware.gnss.IGnss/default\r\n  android.hardware.graphics.composer3.IComposer/default\r\n  android.hardware.health.IHealth/default\r\n  android.hardware.identity.IIdentityCredentialStore/default\r\n  android.hardware.light.ILights/default\r\n  android.hardware.media.c2.IComponentStore/software\r\n  android.hardware.neuralnetworks.IDevice/nnapi-sample_all\r\n  android.hardware.neuralnetworks.IDevice/nnapi-sample_quant\r\n  android.hardware.neuralnetworks.IDevice/nnapi-sample_sl_shim\r\n  android.hardware.power.IPower/default\r\n  android.hardware.power.stats.IPowerStats/default\r\n  android.hardware.radio.config.IRadioConfig/default\r\n  android.hardware.radio.data.IRadioData/slot1\r\n  android.hardware.radio.ims.IRadioIms/slot1\r\n  android.hardware.radio.ims.media.IImsMedia/default\r\n  android.hardware.radio.messaging.IRadioMessaging/slot1\r\n  android.hardware.radio.modem.IRadioModem/slot1\r\n  android.hardware.radio.network.IRadioNetwork/slot1\r\n  android.hardware.radio.sim.IRadioSim/slot1\r\n  android.hardware.radio.voice.IRadioVoice/slot1\r\n  android.hardware.rebootescrow.IRebootEscrow/default\r\n  android.hardware.security.keymint.IRemotelyProvisionedComponent/default\r\n  android.hardware.sensors.ISensors/default\r\n  android.hardware.usb.IUsb/default\r\n  android.hardware.vibrator.IVibrator/default\r\n  android.hardware.vibrator.IVibratorManager/default\r\n  android.hardware.wifi.IWifi/default\r\n  android.hardware.wifi.supplicant.ISupplicant/default\r\n  android.security.apc\r\n  android.security.authorization\r\n  android.security.compat\r\n  android.security.identity\r\n  android.security.legacykeystore\r\n  android.security.maintenance\r\n  android.security.metrics\r\n  android.system.keystore2.IKeystoreService/default\r\n  android.system.net.netd.INetd/default\r\n  android.system.suspend.ISystemSuspend/default\r\n  app_binding\r\n  app_hibernation\r\n  app_integrity\r\n  app_prediction\r\n  app_search\r\n  appops\r\n  appwidget\r\n  attestation_verification\r\n  audio\r\n  auth\r\n  autofill\r\n  background_install_control\r\n  backup\r\n  battery\r\n  batteryproperties\r\n  batterystats\r\n  binder_calls_stats\r\n  biometric\r\n  blob_store\r\n  bluetooth_manager\r\n  bugreport\r\n  cacheinfo\r\n  carrier_config\r\n  clipboard\r\n  color_display\r\n  companiondevice\r\n  connectivity\r\n  connectivity_native\r\n  connmetrics\r\n  content\r\n  content_capture\r\n  content_suggestions\r\n  contextual_search\r\n  country_detector\r\n  cpuinfo\r\n  credential\r\n  crossprofileapps\r\n  dataloader_manager\r\n  dbinfo\r\n  device_config\r\n  device_identifiers\r\n  device_lock\r\n  device_policy\r\n  device_state\r\n  deviceidle\r\n  devicestoragemonitor\r\n  diskstats\r\n  display\r\n  domain_verification\r\n  dreams\r\n  drm.drmManager\r\n  dropbox\r\n  dynamic_system\r\n  ecm_enhanced_confirmation\r\n  emergency_affordance\r\n  external_vibrator_service\r\n  face\r\n  feature_flags\r\n  file_integrity\r\n  fingerprint\r\n  font\r\n  game\r\n  gfxinfo\r\n  gpu\r\n  grammatical_inflection\r\n  graphicsstats\r\n  hardware_properties\r\n  healthconnect\r\n  idmap\r\n  imms\r\n  incidentcompanion\r\n  incremental\r\n  input\r\n  input_method\r\n  inputflinger\r\n  ions\r\n  iphonesubinfo\r\n  ipsec\r\n  isms\r\n  isub\r\n  jobscheduler\r\n  launcherapps\r\n  legacy_permission\r\n  lights\r\n  locale\r\n  location\r\n  location_time_zone_manager\r\n  lock_settings\r\n  logcat\r\n  looper_stats\r\n  manager\r\n  media.audio_flinger\r\n  media.audio_policy\r\n  media.camera\r\n  media.camera.proxy\r\n  media.extractor\r\n  media.metrics\r\n  media.player\r\n  media.resource_manager\r\n  media.resource_observer\r\n  media_communication\r\n  media_metrics\r\n  media_projection\r\n  media_resource_monitor\r\n  media_router\r\n  media_session\r\n  meminfo\r\n  memtrack.proxy\r\n  midi\r\n  mount\r\n  music_recognition\r\n  nearby\r\n  netd_listener\r\n  netpolicy\r\n  netstats\r\n  network_management\r\n  network_score\r\n  network_stack\r\n  network_time_update_service\r\n  network_watchlist\r\n  notification\r\n  on_device_intelligence\r\n  ondevicepersonalization_system_service\r\n  otadexopt\r\n  overlay\r\n  pac_proxy\r\n  package\r\n  package_native\r\n  people\r\n  performance_hint\r\n  permission\r\n  permission_checker\r\n  permissionmgr\r\n  phone\r\n  pinner\r\n  platform_compat\r\n  platform_compat_native\r\n  power\r\n  powerstats\r\n  print\r\n  processinfo\r\n  procstats\r\n  profiling_service\r\n  reboot_readiness\r\n  recovery\r\n  remote_provisioning\r\n  resources\r\n  restrictions\r\n  role\r\n  rollback\r\n  runtime\r\n  safety_center\r\n  scheduling_policy\r\n  sdk_sandbox\r\n  search\r\n  search_ui\r\n  sec_key_att_app_id_provider\r\n  secure_element\r\n  security_state\r\n  sensitive_content_protection_service\r\n  sensor_privacy\r\n  sensorservice\r\n  serial\r\n  servicediscovery\r\n  settings\r\n  shortcut\r\n  simphonebook\r\n  slice\r\n  smartspace\r\n  soundtrigger\r\n  soundtrigger_middleware\r\n  speech_recognition\r\n  stats\r\n  statsbootstrap\r\n  statscompanion\r\n  statsmanager\r\n  statusbar\r\n  storaged\r\n  storaged_pri\r\n  storagestats\r\n  system_config\r\n  system_server_dumper\r\n  system_update\r\n  telecom\r\n  telephony.registry\r\n  telephony_ims\r\n  testharness\r\n  tethering\r\n  textclassification\r\n  textservices\r\n  texttospeech\r\n  thermalservice\r\n  time_detector\r\n  time_zone_detector\r\n  tracing.proxy\r\n  translation\r\n  transparency\r\n  trust\r\n  uimode\r\n  updatelock\r\n  uri_grants\r\n  usagestats\r\n  usb\r\n  user\r\n  vcn_management\r\n  vibrator_manager\r\n  virtualdevice\r\n  virtualdevice_native\r\n  voiceinteraction\r\n  vpn_management\r\n  wallpaper\r\n  wallpaper_effects_generation\r\n  wearable_sensing\r\n  webviewupdate\r\n  wifi\r\n  wifinl80211\r\n  wifip2p\r\n  wifiscanner\r\n  window\r\n",
+      "localError": "",
+      "exitCode": 0,
+      "timedOut": false,
+      "incomplete": false,
+      "durationMs": 226,
+      "serialNumber": "emulator-5580",
+      "arguments": [
+        "shell",
+        "cmd",
+        "-l"
+      ]
+    }
+  }
+]

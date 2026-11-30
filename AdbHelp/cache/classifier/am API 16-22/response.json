@@ -1,0 +1,59 @@
+{
+  "requestId": "fbdfc3ed852cea1f8d3808eae84bddb4576999421ecf2c6f5c075b850f019fc4",
+  "classifications": [
+    {
+      "diffId": "a5fb504fea2b9eb8c454df2764bdf21db00dc2826dbff20f529a0254d329f6a6",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The help adds user targeting and display controls while replacing the generic dumpheap flags placeholder with the specific -n option.",
+      "evidenceLines": [
+        "-       am dumpheap [flags] <PROCESS> <FILE>",
+        "+       am dumpheap [--user <USER_ID> current] [-n] <PROCESS> <FILE>",
+        "+       am display-density [reset|DENSITY]"
+      ]
+    },
+    {
+      "diffId": "0fc968e0533e38eebbfce6d68076b3f37b7fc010e50a34e530145984d1d11058",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The hang operation and receiver permission are added while display-size and display-density are removed from the documented command set.",
+      "evidenceLines": [
+        "-       am display-size [reset|WxH]",
+        "-       am display-density [reset|DENSITY]",
+        "+       am hang [--allow-restart]"
+      ]
+    },
+    {
+      "diffId": "76aa532b9405ce2ede666da189aafb6c17be6d9256cbfeb039c1d2e44ade0133",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds stopservice, restart, idle-maintenance, and stack-management commands without removing the existing services.",
+      "evidenceLines": [
+        "+       am stopservice [--user <USER_ID> | current] <INTENT>",
+        "+       am restart",
+        "+       am stack create <TASK_ID> <RELATIVE_STACK_BOX_ID> <POSITION> <WEIGHT>"
+      ]
+    },
+    {
+      "diffId": "1af7e99c3ddd9096c23cbc43a9d541f922dd41d531018a34409b2fbfa0d953e5",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The stack interface changes: stack create and weight-based resize are replaced by start and bounds-based resize, alongside new profiling and instrumentation options.",
+      "evidenceLines": [
+        "-       am stack create <TASK_ID> <RELATIVE_STACK_BOX_ID> <POSITION> <WEIGHT>",
+        "+       am stack start <DISPLAY_ID> <INTENT>",
+        "+       am stack resize <STACK_ID> <LEFT,TOP,RIGHT,BOTTOM>"
+      ]
+    },
+    {
+      "diffId": "d1bd1e64182f1eb3ba2e350a96182a8f1f2cf95c7c698f8bcb7ee1957bf4addf",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The help adds the to-app-uri operation and a package operand for intent specifications.",
+      "evidenceLines": [
+        "+       am to-app-uri [INTENT]",
+        "+    [-n <COMPONENT>] [-p <PACKAGE>] [-f <FLAGS>]"
+      ]
+    }
+  ]
+}

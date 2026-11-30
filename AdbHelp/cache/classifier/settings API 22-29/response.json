@@ -1,0 +1,46 @@
+{
+  "requestId": "eecbd6805baf06ab9e33d78fc27e7e95f77e53f14b1907e73fe735bbcc81ffbc",
+  "classifications": [
+    {
+      "diffId": "3fcbd29dcfa56d8fef41981e214c5da7798ecb3bb4f0a29c54da017077227a63",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The settings command adds the list namespace operation.",
+      "evidenceLines": [
+        "+        settings [--user NUM] list namespace"
+      ]
+    },
+    {
+      "diffId": "471885807260843cb3053c08f9eff64181762bb0b90321afe7ce296162e8b077",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The --user operand now accepts current and the documented default changes from owner user to system user.",
+      "evidenceLines": [
+        "-usage:  settings [--user NUM] get namespace key",
+        "+usage:  settings [--user <USER_ID> | current] get namespace key",
+        "-If '--user NUM' is not given, the operations are performed on the owner user.",
+        "+If '--user <USER_ID> | current' is not given, the operations are performed on the system user."
+      ]
+    },
+    {
+      "diffId": "e5e181908fce2d711fbd8b87763ce68a890c3dac87cb5efc83363dbaac7302b7",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Settings adds reset and optional TAG/default behavior for put.",
+      "evidenceLines": [
+        "+  reset [--user <USER_ID> | current] NAMESPACE {PACKAGE_NAME | RESET_MODE}",
+        "+  put [--user <USER_ID> | current] NAMESPACE KEY VALUE [TAG] [default]"
+      ]
+    },
+    {
+      "diffId": "a172d97d09fef589cacd5731943bf0a6ec29b4a574dde42e2671bd54d98f0c16",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "delete and list gain an optional user selector.",
+      "evidenceLines": [
+        "+  delete [--user <USER_ID> | current] NAMESPACE KEY",
+        "+  list [--user <USER_ID> | current] NAMESPACE"
+      ]
+    }
+  ]
+}

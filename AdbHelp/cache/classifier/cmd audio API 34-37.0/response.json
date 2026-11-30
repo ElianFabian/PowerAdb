@@ -1,0 +1,53 @@
+{
+  "requestId": "9d9c799f2737a5055a00c3a834af2091dcbc91f1def3b0f008639859a6ec5609",
+  "classifications": [
+    {
+      "diffId": "d3696d329f9a739b5d0084f2bc12dca1de4e7a664c9231b69b6f50b1b7c5019b",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Audio adds sound-dose controls, ringer mode, stream and device volume commands, and group-volume adjustment commands.",
+      "evidenceLines": [
+        "+  set-sound-dose-value",
+        "+  get-sound-dose-value",
+        "+  set-ringer-mode NORMAL|SILENT|VIBRATE",
+        "+  set-volume STREAM_TYPE VOLUME_INDEX"
+      ]
+    },
+    {
+      "diffId": "29dc0682fac919b93b0d9672edf4ddcd93d423baa433f43bd29f747f1cb462ae",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Audio adds min, max, and current stream-volume queries and a hardening control.",
+      "evidenceLines": [
+        "+  get-min-volume STREAM_TYPE",
+        "+  get-max-volume STREAM_TYPE",
+        "+  get-stream-volume STREAM_TYPE",
+        "+  set-enable-hardening <1|0>"
+      ]
+    },
+    {
+      "diffId": "b45032989b94ae53ca0e4605f030e183248b0a4bfd508e7d7b8dfc65b04aa6f4",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "Audio adds stream mute-state and volume-fixed queries plus commands for selecting and querying the preferred output device.",
+      "evidenceLines": [
+        "+  is-stream-mute STREAM_TYPE",
+        "+  is-volume-fixed",
+        "+  set-preferred-output-device AUDIO_DEVICE_TYPE [ADDRESS]",
+        "+  get-supported-output-devices"
+      ]
+    },
+    {
+      "diffId": "4de3d1bf0267666951819cc2d844e3ee2ec7b1d21f56ca87630ed127e9515c5f",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Audio renames set-enable-hardening to set-hardening, changes accepted mode values, and adds clear-hardening alongside input-device controls.",
+      "evidenceLines": [
+        "-  set-enable-hardening <1|0>",
+        "+  set-hardening <1|enable|0|disable|throw>",
+        "+  clear-hardening",
+        "+  set-preferred-input-device AUDIO_SOURCE AUDIO_DEVICE_TYPE [ADDRESS]"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+usage: hostname [-b] [-F FILENAME] [newname]
+
+Get/Set the current hostname
+
+-b  Set hostname to 'localhost' if otherwise unset
+-F  Set hostname to contents of FILENAME

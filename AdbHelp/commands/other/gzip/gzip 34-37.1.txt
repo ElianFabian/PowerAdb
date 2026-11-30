@@ -1,0 +1,14 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: gzip [-19cdfkt] [FILE...]
+
+Compress files. With no files, compresses stdin to stdout.
+On success, the input files are removed and replaced by new
+files with the .gz suffix.
+
+-c	Output to stdout
+-d	Decompress (act as gunzip)
+-f	Force: allow overwrite of output file
+-k	Keep input files (default is to remove)
+-t	Test integrity
+-#	Compression level 1-9 (1:fastest, 6:default, 9:best)

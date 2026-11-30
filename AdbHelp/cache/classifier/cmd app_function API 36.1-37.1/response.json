@@ -1,0 +1,25 @@
+{
+  "requestId": "884ecef9486a7f3ddcd6c646fc42190b4855535e8ba9026f60f608382504c87b",
+  "classifications": [
+    {
+      "diffId": "c9d57b2d195f14b8104dc5cc4bc0b5998e6640329bab9039b66aa3c79c32a55f",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Adds package scoping to function listing and a pending-intent extraction option, alongside new enablement and cache commands.",
+      "evidenceLines": [
+        "+    --package <PACKAGE_NAME> (optional): Package name to list functions for. Defaults to all packages.",
+        "+  execute-app-function --package <PACKAGE_NAME> --function <FUNCTION_ID> --parameters <PARAMETERS_JSON> [--user <USER_ID>][--timeout-duration <SECONDS>] [--brief-yaml] [--pending-intent-path <PATH>]"
+      ]
+    },
+    {
+      "diffId": "22ebfaebab0eebd6d5263f17c4d82a9b104fc39ea221daa25f31f29a087a61e5",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "Adds get-app-function-states and replaces the execution synopsis with one that also accepts an activity ID key.",
+      "evidenceLines": [
+        "+  get-app-function-states --package <PACKAGE_NAME> --function <FUNCTION_ID> [--user <USER_ID>]",
+        "+  execute-app-function --package <PACKAGE_NAME> --function <FUNCTION_ID> --parameters <PARAMETERS_JSON> [--user <USER_ID>][--timeout-duration <SECONDS>] [--brief-yaml] [--pending-intent-path <PATH>] [--activity-id <ACTIVITY_ID_KEY>]"
+      ]
+    }
+  ]
+}

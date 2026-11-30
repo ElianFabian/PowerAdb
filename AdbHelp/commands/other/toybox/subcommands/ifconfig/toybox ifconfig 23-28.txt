@@ -1,0 +1,32 @@
+usage: ifconfig [-a] [INTERFACE [ACTION...]]
+
+Display or configure network interface.
+
+With no arguments, display active interfaces. First argument is interface
+to operate on, one argument by itself displays that interface.
+
+-a	Show all interfaces, not just active ones
+
+Additional arguments are actions to perform on the interface:
+
+ADDRESS[/NETMASK] - set IPv4 address (1.2.3.4/5)
+default - unset ipv4 address
+add|del ADDRESS[/PREFIXLEN] - add/remove IPv6 address (1111::8888/128)
+up - enable interface
+down - disable interface
+
+netmask|broadcast|pointopoint ADDRESS - set more IPv4 characteristics
+hw ether|infiniband ADDRESS - set LAN hardware address (AA:BB:CC...)
+txqueuelen LEN - number of buffered packets before output blocks
+mtu LEN - size of outgoing packets (Maximum Transmission Unit)
+
+Flags you can set on an interface (or -remove by prefixing with -):
+arp - don't use Address Resolution Protocol to map LAN routes
+promisc - don't discard packets that aren't to this LAN hardware address
+multicast - force interface into multicast mode if the driver doesn't
+allmulti - promisc for multicast packets
+
+Obsolete fields included for historical purposes:
+irq|io_addr|mem_start ADDR - micromanage obsolete hardware
+outfill|keepalive INTEGER - SLIP analog dialup line quality monitoring
+metric INTEGER - added to Linux 0.9.10 with comment "never used", still true

@@ -1,0 +1,17 @@
+Copyright (C) 2007 The Android Open Source Project
+
+dexdump: [-a] [-c] [-d] [-e] [-f] [-h] [-i] [-j] [-l layout] [-n]  [-s] [-o outfile] dexfile...
+
+ -a : display annotations
+ -c : verify checksum and exit
+ -d : disassemble code sections
+ -e : display exported items only
+ -f : display dex file header
+ -g : display CFG for dex
+ -h : display all sections header
+ -i : ignore checksum failures
+ -j : disable dex file verification
+ -l : output layout, either 'plain' or 'xml'
+ -n : don't display debug information
+ -o : output file name (defaults to stdout)
+ -s : display all strings from string_ids header section

@@ -1,0 +1,6 @@
+Usage:
+
+Short version: Don't use this.
+
+Slightly longer version: This system-internal tool is used to
+produce optimized dex files. See the source code for details.

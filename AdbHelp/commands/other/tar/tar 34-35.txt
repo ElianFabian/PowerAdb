@@ -1,0 +1,31 @@
+Toybox 0.8.11-android multicall binary (see toybox --help)
+
+usage: tar [-cxt] [-fvohmjkOS] [-XTCf NAME] [--selinux] [FILE...]
+
+Create, extract, or list files in a .tar (or compressed t?z) file.
+
+Options:
+c  Create                x  Extract               t  Test (list)
+f  tar FILE (default -)  C  Change to DIR first   v  Verbose display
+J  xz compression        j  bzip2 compression     z  gzip compression
+o  Ignore owner          h  Follow symlinks       m  Ignore mtime
+O  Extract to stdout     X  exclude names in FILE T  include names in FILE
+s  Sort dirs (--sort)
+
+--exclude        FILENAME to exclude  --full-time         Show seconds with -tv
+--mode MODE      Adjust permissions   --owner NAME[:UID]  Set file ownership
+--mtime TIME     Override timestamps  --group NAME[:GID]  Set file group
+--sparse         Record sparse files  --selinux           Save/restore labels
+--restrict       All under one dir    --no-recursion      Skip dir contents
+--numeric-owner  Use numeric uid/gid, not user/group names
+--null           Filenames in -T FILE are null-separated, not newline
+--strip-components NUM  Ignore first NUM directory components when extracting
+--xform=SED      Modify filenames via SED expression (ala s/find/replace/g)
+-I PROG          Filter through PROG to compress or PROG -d to decompress
+
+Filename filter types. Create command line args aren't filtered, extract
+defaults to --anchored, --exclude defaults to --wildcards-match-slash,
+use no- prefix to disable:
+
+--anchored  Match name not path       --ignore-case       Case insensitive
+--wildcards Expand *?[] like shell    --wildcards-match-slash

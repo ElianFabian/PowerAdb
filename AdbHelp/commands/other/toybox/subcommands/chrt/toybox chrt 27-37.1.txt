@@ -1,0 +1,14 @@
+Toybox 0.8.13-android multicall binary (see toybox --help)
+
+usage: chrt [-Rmofrbi] {-p PID [PRIORITY] | [PRIORITY COMMAND...]}
+
+Get/set a process' real-time scheduling policy and priority.
+
+-p	Set/query given pid (instead of running COMMAND)
+-R	Set SCHED_RESET_ON_FORK
+-m	Show min/max priorities available
+
+Set policy (default -r):
+
+  -o  SCHED_OTHER    -f  SCHED_FIFO    -r  SCHED_RR
+  -b  SCHED_BATCH    -i  SCHED_IDLE

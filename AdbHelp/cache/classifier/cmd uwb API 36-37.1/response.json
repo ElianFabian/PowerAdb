@@ -1,0 +1,35 @@
+{
+  "requestId": "4f1fbf2c67514b1fc29af999460af9ce36bf8943676472752b573e4aec9955a9",
+  "classifications": [
+    {
+      "diffId": "7e740eb34ee1acf023cb732df2d2087a350c792ae48c4960356ebac03eb2117e",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds start-aliro-ranging-session; [-b](blocking call) Ranging reports will be displayed on screen).",
+      "evidenceLines": [
+        "+  start-aliro-ranging-session",
+        "+    [-b](blocking call) Ranging reports will be displayed on screen)"
+      ]
+    },
+    {
+      "diffId": "52f871e20b454ea7e01efbbb0ee7b331d01a3e6e24b955c8c9bf35ca8dad66a2",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds Starts a FiRa ranging session with the provided params. Note: default behavior is to cache the latest ranging reports wh; [-b blocking call](block).",
+      "evidenceLines": [
+        "+    Starts a FiRa ranging session with the provided params. Note: default behavior is to cache the latest ranging reports which can be retrieved using |get-ranging-session-reports|",
+        "+    [-b blocking call](block)"
+      ]
+    },
+    {
+      "diffId": "0007ec40dc9ec63ef008a0342db181db3784ec6c1cda6ae902732df14be95be4",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The documented interface adds [--antenna-mode omni|directional|unset](antenna-mode, default = unset); start-contention-ranging-session.",
+      "evidenceLines": [
+        "+    [--antenna-mode omni|directional|unset](antenna-mode, default = unset)",
+        "+  start-contention-ranging-session"
+      ]
+    }
+  ]
+}

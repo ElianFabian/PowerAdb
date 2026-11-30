@@ -1,0 +1,19 @@
+usage: du [-d N] [-askxHLlmc] [FILE...]
+
+Show disk usage, space consumed by files and directories.
+
+Size in:
+-k	1024 byte blocks (default)
+-K	512 byte blocks (posix)
+-m	Megabytes
+-h	Human readable (e.g., 1K 243M 2G)
+
+What to show:
+-a	All files, not just directories
+-H	Follow symlinks on cmdline
+-L	Follow all symlinks
+-s	Only total size of each argument
+-x	Don't leave this filesystem
+-c	Cumulative total
+-d N	Only depth < N
+-l	Disable hardlink filter

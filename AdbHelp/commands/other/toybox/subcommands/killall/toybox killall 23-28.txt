@@ -1,0 +1,9 @@
+usage: killall [-l] [-iqv] [-SIGNAL|-s SIGNAL] PROCESS_NAME...
+
+Send a signal (default: TERM) to all processes with the given names.
+
+-i	ask for confirmation before killing
+-l	print list of all available signals
+-q	don't print any warnings or error messages
+-s	send SIGNAL instead of SIGTERM
+-v	report if the signal was successfully sent

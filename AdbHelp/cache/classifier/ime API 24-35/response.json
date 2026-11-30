@@ -1,0 +1,16 @@
+{
+  "requestId": "f0d2b450d6659f897d5edba8bbd5ff2981c0d645bda55ca1e8443dee21b9427d",
+  "classifications": [
+    {
+      "diffId": "f255f38ca4326fc6398c927d06c64e80d6e6015786e22bc433d954745e135495",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "IME retains list, enable, disable, and set, adds optional per-command user flags, and adds reset.",
+      "evidenceLines": [
+        "-       ime enable ID",
+        "+  enable [--user <USER_ID>] <ID>",
+        "+  reset [--user <USER_ID>]"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+usage: appops set [--user <USER_ID>] <PACKAGE> <OP> <MODE>
+       appops get [--user <USER_ID>] <PACKAGE> [<OP>]
+       appops reset [--user <USER_ID>] [<PACKAGE>]
+  <PACKAGE> an Android package name.
+  <OP>      an AppOps operation.
+  <MODE>    one of allow, ignore, deny, or default
+  <USER_ID> the user id under which the package is installed. If --user is not
+            specified, the current user is assumed.

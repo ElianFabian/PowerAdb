@@ -1,0 +1,11 @@
+Toybox 0.8.9-android multicall binary (see toybox --help)
+
+usage: ???sum [-bcs] [FILE]...
+
+Calculate hash for each input file, reading from stdin if none, writing
+hexadecimal digits to stdout for each input file (md5=32 hex digits,
+sha1=40, sha224=56, sha256=64, sha384=96, sha512=128) followed by filename.
+
+-b	Brief (hash only, no filename)
+-c	Check each line of each FILE is the same hash+filename we'd output
+-s	No output, exit status 0 if all hashes match, 1 otherwise

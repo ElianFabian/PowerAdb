@@ -1,0 +1,27 @@
+{
+  "requestId": "820ef5d8e9d00613742e4eddab78752683b5eab6b16fc9f8bb9383bddfa680a8",
+  "classifications": [
+    {
+      "diffId": "61be28ea411b285c93c883bf5a48096b3318573a08864975c0a22b2ce27291db",
+      "label": "DIFFERENT-FEATURE_UPDATED",
+      "needsReview": false,
+      "evidence": "The profiler-output version and start-in-vsync are added while compact and freeze invocations change their accepted operands and user selectors.",
+      "evidenceLines": [
+        "-  compact [some|full] <process_name> [--user <USER_ID>]",
+        "+  compact {some|full} <PROCESS>",
+        "-  freeze [--sticky] <processname> [--user <USER_ID>]"
+      ]
+    },
+    {
+      "diffId": "94ff8613d2b70d2f8bd2800755ea4a738c57c2fc9555125d00ce94dc6ed336af",
+      "label": "DIFFERENT-FEATURE_ADDED",
+      "needsReview": false,
+      "evidence": "The activity-manager help adds app-zygote preload timeout, media foreground-service state, and bad-process clearing commands.",
+      "evidenceLines": [
+        "+  set-app-zygote-preload-timeout <TIMEOUT_IN_MS>",
+        "+  set-media-foreground-service inactive|active [--user USER_ID] <PACKAGE> <NOTIFICATION_ID>",
+        "+  clear-bad-process [--user USER_ID] <PROCESS_NAME>"
+      ]
+    }
+  ]
+}

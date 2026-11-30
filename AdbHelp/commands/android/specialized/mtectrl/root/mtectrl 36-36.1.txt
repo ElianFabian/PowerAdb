@@ -1,0 +1,48 @@
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!! YOU PROBABLY DO NOT NEED TO USE THIS                    !!!
+!!! USE THE `arm64.memtag.bootctl` SYSTEM PROPERTY INSTEAD. !!!
+!!! This program is an implementation detail that is used   !!!
+!!! by the system to apply MTE settings.                    !!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+USAGE: mtectrl
+      [-s PROPERTY_NAME]
+      [-f PROPERTY_NAME]
+      [none,][memtag,][memtag-once,][memtag-kernel,][memtag-kernel-once,][memtag-off,]
+      [default|force_on|force_off]
+      [-t PATH_TO_FAKE_MISC_PARTITION]
+OPTIONS:
+  -s PROPERTY_NAME
+      Sets the system property 'PROPERTY_NAME' to the new MTE mode (if provided), or to
+      the current value from the /misc partition.
+  -f PROPERTY_NAME
+      Used in combination with -s without a new MTE mode and sets the system property
+      'PROPERTY_NAME' to 1 after reading the current value from the /misc partition
+  [none,][memtag,][memtag-once,][memtag-kernel,][memtag-kernel-once,][memtag-off,]
+      A set of MTE options to be applied, if provided. Multiple options may be
+      specified as a ','-delimited list, e.g. 'memtag,memtag-kernel'.
+      The options are described below:
+        - none: default settings for MTE for the product will be applied on next
+                reboot.
+        - memtag: MTE is persistently enabled in userspace upon the next reboot.
+        - memtag-once: MTE is enabled in userspace, only for the next reboot.
+        - memtag-kernel: MTE is persistently enabled in the kernel upon the next
+                         reboot.
+        - memtag-kernel-once: MTE is enabled in the kernel, only for the next reboot.
+        - memtag-off: MTE is persistently disabled in both userspace and kernel upon
+                      the next reboot.
+        - forced: the current state is the result of force_on or force_off in the next
+                  argument. When the next argument is set back to "default", the
+                  state will be cleared.
+  [default|force_on|force_off]
+      An alternative method of configuring the MTE options to be applied, if provided.
+      This control is generally to be used by device_config only, and it overwrites
+      the previously described settings that are expected to be utilized by the user.
+      The options are described below:
+        - default: This flag is not overwriting the MTE mode, and so the setting
+                   should be inherited from the userspace controls (if present), or the
+                   default value from the bootloader's ROM.
+        - force_on: MTE is persistently enabled in userspace, overwriting the userspace
+                    setting.
+        - force_off: MTE is persistently disabled in userspace and the kernel,
+                     overwriting the userspace setting.

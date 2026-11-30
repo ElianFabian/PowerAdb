@@ -1,0 +1,17 @@
+usage: sm list-disks [adoptable]
+       sm list-volumes [public|private|emulated|all]
+       sm has-adoptable
+       sm get-primary-storage-uuid
+       sm set-force-adoptable [true|false]
+       sm set-virtual-disk [true|false]
+
+       sm partition DISK [public|private|mixed] [ratio]
+       sm mount VOLUME
+       sm unmount VOLUME
+       sm format VOLUME
+       sm benchmark VOLUME
+       sm fstrim
+
+       sm forget [UUID|all]
+
+       sm set-emulate-fbe [true|false]

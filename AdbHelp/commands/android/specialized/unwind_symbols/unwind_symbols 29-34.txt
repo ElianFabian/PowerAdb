@@ -1,0 +1,4 @@
+Usage: unwind_symbols <ELF_FILE> [<FUNC_ADDRESS>]
+  Dump all function symbols in ELF_FILE. If FUNC_ADDRESS is
+  specified, then get the function at that address.
+  FUNC_ADDRESS must be a hex number.
