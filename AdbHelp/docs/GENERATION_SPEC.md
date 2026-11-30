@@ -294,7 +294,7 @@ Current pilot command metadata uses schema version 2 on APIs 19/24/35; discovery
 
 ## 11. Device data and compatibility
 
-[Export-AdbDeviceData.ps1](../scripts/Export-AdbDeviceData.ps1) executes `AdbDeviceDataQueries.json` against an explicitly selected device. It respects `minApi`, `maxApi`, and `latest`, and writes successful stdout bytes to `.raw-adb-help/device-data/<serial>/<api>/`. The exporter runs in Windows PowerShell 5.1 and PowerShell 7 and keeps state dumps outside help processing. Its metadata identifies the build and the files captured in the current export. DeviceConfig captures keep the platform's listing output byte for byte and include the release-scoped AOSP namespace reference in metadata on APIs 29–34.
+[Export-AdbDeviceData.ps1](../scripts/Export-AdbDeviceData.ps1) executes `AdbDeviceDataQueries.json` against an explicitly selected device. It respects `minApi`, `maxApi`, and `latest`. Under `.raw-adb-help/device-data/` or the published `device-data/` root, each command has its own hierarchy, followed by its API and device profile. The metadata under `metadata/<api>/<profile>/` identifies the build and stores paths relative to that root. Nonempty stdout from a failed query is stored as `.partial.txt` with its exit code in metadata. The exporter runs in Windows PowerShell 5.1 and PowerShell 7 and keeps state dumps outside help processing. DeviceConfig captures keep the platform's listing output byte for byte and include the release-scoped AOSP namespace reference in metadata on APIs 29–34.
 
 Maintain Windows PowerShell 5.1 compatibility: explicit UTF-8, `@(...)` collections, sufficient JSON depth, comma-filter normalization under `-File`, and no PowerShell 7-only syntax.
 

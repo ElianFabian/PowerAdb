@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 2,
+  "apiLevel": "36.0",
+  "buildFingerprint": "google/sdk_gphone64_x86_64/emu64xa:16/BE2A.250530.026.D1/13818094:user/release-keys",
+  "captures": [
+    {
+      "command": "shell getprop",
+      "file": "getprop/36.0/Medium_Phone_API_36.0/getprop.txt",
+      "sha256": "9fda4c48a938efdf6a8860a372e0eda55096322752ca2db0b8fa0ca63e2d5842"
+    },
+    {
+      "command": "shell settings list system",
+      "file": "settings/list/system/36.0/Medium_Phone_API_36.0/settings list system.txt",
+      "sha256": "778c4d168c83a1000c03a5ff448f34e4414623f62110c40d9902c6c906d3fe2c"
+    },
+    {
+      "command": "shell settings list global",
+      "file": "settings/list/global/36.0/Medium_Phone_API_36.0/settings list global.txt",
+      "sha256": "108868df1f3be0ca2f23fad0dd27d0dfeffaf1147af7c5ac5676b21e4bd37b57"
+    },
+    {
+      "command": "shell settings list secure",
+      "file": "settings/list/secure/36.0/Medium_Phone_API_36.0/settings list secure.txt",
+      "sha256": "f70c80c5dafc683c01c62b3f8b8104792fee6f278d21866ab71a375f2881c1e0"
+    },
+    {
+      "command": "shell pm list features",
+      "file": "pm/list/features/36.0/Medium_Phone_API_36.0/pm list features.txt",
+      "sha256": "fe1d3ff65fddb731993b956a5f477495bc24be98ce382de9a181033b5ba7a0f4"
+    },
+    {
+      "command": "shell pm list permissions",
+      "file": "pm/list/permissions/36.0/Medium_Phone_API_36.0/pm list permissions.txt",
+      "sha256": "a79e07bd96dfff7430434e689149f3c1b4c3dffe16cdd82da71e51a3760110d1"
+    },
+    {
+      "command": "shell pm list permission-groups",
+      "file": "pm/list/permission-groups/36.0/Medium_Phone_API_36.0/pm list permission-groups.txt",
+      "sha256": "d9b66cfbb9a1af5e2165e99aa029ce61689198097db47171a1a7e771d9ab57b6"
+    },
+    {
+      "command": "shell pm list packages",
+      "file": "pm/list/packages/36.0/Medium_Phone_API_36.0/pm list packages.txt",
+      "sha256": "a43597e07bade14868b2e037870a1ae9dd7c80b00317f1b99932d7430d9b93fa"
+    },
+    {
+      "command": "shell device_config list",
+      "file": "device_config/list/36.0/Medium_Phone_API_36.0/device_config list.txt",
+      "sha256": "edab9a5d4c60d6e65e81ed22dd9d21d9a0ef9c146a910c8a93870cc1a5268b7e"
+    },
+    {
+      "command": "shell device_config list_namespaces",
+      "file": "device_config/list_namespaces/36.0/Medium_Phone_API_36.0/device_config list_namespaces.txt",
+      "sha256": "721e9b9d2eecf790d89bfdaf103be30148b2483034045fa646d13265103693ca"
+    },
+    {
+      "command": "shell dumpsys",
+      "file": "dumpsys/36.0/Medium_Phone_API_36.0/dumpsys.txt",
+      "sha256": "94df1558990a19e0132034407842351d9871e56c8965bf6699b96eeedb3caace"
+    },
+    {
+      "command": "shell dumpsys package",
+      "file": "dumpsys/package/36.0/Medium_Phone_API_36.0/dumpsys package.txt",
+      "sha256": "b9dbbbab54019510cdf1fd39aaeaf21597650cf45ea03671c518a141ba4c7e0e"
+    }
+  ],
+  "failedQueries": [],
+  "avdName": "Medium_Phone_API_36.0"
+}

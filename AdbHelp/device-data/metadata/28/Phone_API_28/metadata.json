@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "apiLevel": "28",
+  "buildFingerprint": "google/sdk_gphone_x86_64/generic_x86_64:9/PSR1.180720.122/6736742:userdebug/dev-keys",
+  "captures": [
+    {
+      "command": "shell getprop",
+      "file": "getprop/28/Phone_API_28/getprop.txt",
+      "sha256": "f01872593724dc5dfb082c97f234306f55684a3be37f4716f414c8496eec2890"
+    },
+    {
+      "command": "shell settings list system",
+      "file": "settings/list/system/28/Phone_API_28/settings list system.txt",
+      "sha256": "7030db5419bf51799682fd4c71d48936e9ce3ae6210a5b4e485599adcc290d6b"
+    },
+    {
+      "command": "shell settings list global",
+      "file": "settings/list/global/28/Phone_API_28/settings list global.txt",
+      "sha256": "76df53bee01da563084402022df35ab1b5612b249202b6d4fd4856cfe153f0c7"
+    },
+    {
+      "command": "shell settings list secure",
+      "file": "settings/list/secure/28/Phone_API_28/settings list secure.txt",
+      "sha256": "30abe4bfce29617f74644dae0f79c8431bba23f5542c3cac184b4957ac4c9995"
+    },
+    {
+      "command": "shell pm list features",
+      "file": "pm/list/features/28/Phone_API_28/pm list features.txt",
+      "sha256": "0538797364cb9b0cb98ab4f0c4e9cd9481fff87b28cfab1f4e72bee62e1f17b7"
+    },
+    {
+      "command": "shell pm list permissions",
+      "file": "pm/list/permissions/28/Phone_API_28/pm list permissions.txt",
+      "sha256": "05ec45b98d4e1a5479ecd894a27b760aa8102c25d62e430b700fe6becbfc3221"
+    },
+    {
+      "command": "shell pm list permission-groups",
+      "file": "pm/list/permission-groups/28/Phone_API_28/pm list permission-groups.txt",
+      "sha256": "520d2946152f795d5c1f91e667d816f54e52d40f6288b64b2687814d84df0f7d"
+    },
+    {
+      "command": "shell pm list packages",
+      "file": "pm/list/packages/28/Phone_API_28/pm list packages.txt",
+      "sha256": "99638ed4ac641fa12999d58f0b5ec1fc192ae2175da0e58611253aacfd95a6e5"
+    },
+    {
+      "command": "shell dumpsys",
+      "file": "dumpsys/28/Phone_API_28/dumpsys.txt",
+      "sha256": "b57ebdafca902fa339a37edf194708538dc908fb3c3db28cfc7419ad2f545c79"
+    },
+    {
+      "command": "shell dumpsys package",
+      "file": "dumpsys/package/28/Phone_API_28/dumpsys package.txt",
+      "sha256": "9cd32aae93fb3c2d2810bddbac25a7a23abb1ed75e0ba835816ba536aeba6bff"
+    }
+  ],
+  "failedQueries": [],
+  "avdName": "Phone_API_28"
+}

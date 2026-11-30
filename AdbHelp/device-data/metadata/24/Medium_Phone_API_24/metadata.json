@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "apiLevel": "24",
+  "buildFingerprint": "google/sdk_google_phone_x86/generic_x86:7.0/NYC/4409132:user/release-keys",
+  "captures": [
+    {
+      "command": "shell getprop",
+      "file": "getprop/24/Medium_Phone_API_24/getprop.txt",
+      "sha256": "0174c7a5a34623b3dfe918547942047d65aa84f800c328434da6bc81217c97bf"
+    },
+    {
+      "command": "shell settings list system",
+      "file": "settings/list/system/24/Medium_Phone_API_24/settings list system.txt",
+      "sha256": "abe47d419513110f53407b3c585235c7c2da8a23a35c7c22ebe396eacfef0455"
+    },
+    {
+      "command": "shell settings list global",
+      "file": "settings/list/global/24/Medium_Phone_API_24/settings list global.txt",
+      "sha256": "4aa4a6d81fdf75f3316e70455964ae5fb7c8e14e91ef36940c090f51570e549b"
+    },
+    {
+      "command": "shell settings list secure",
+      "file": "settings/list/secure/24/Medium_Phone_API_24/settings list secure.txt",
+      "sha256": "cf29f8c94dc5e1b2675541e9809bab4edabb058684a61491bb3e26f48021bea0"
+    },
+    {
+      "command": "shell pm list features",
+      "file": "pm/list/features/24/Medium_Phone_API_24/pm list features.txt",
+      "sha256": "9a3018b4fdbf9d97caaba2e2609613be9646b4920b58c038c7b7d22dbf9ea4e6"
+    },
+    {
+      "command": "shell pm list permissions",
+      "file": "pm/list/permissions/24/Medium_Phone_API_24/pm list permissions.txt",
+      "sha256": "6572e4e33cb9bea20c365b6fe7c42f60bca18c5bde0f45fb37805f0fe5a3618c"
+    },
+    {
+      "command": "shell pm list permission-groups",
+      "file": "pm/list/permission-groups/24/Medium_Phone_API_24/pm list permission-groups.txt",
+      "sha256": "7489309f04b2fb771a767b05c1057dc92ec7f4e6dab36a29bab34fa7ba16dedd"
+    },
+    {
+      "command": "shell pm list packages",
+      "file": "pm/list/packages/24/Medium_Phone_API_24/pm list packages.txt",
+      "sha256": "b124463cf84db47b83a423843941a2547e97a8783ea25acf96955691ea010e8b"
+    },
+    {
+      "command": "shell dumpsys",
+      "file": "dumpsys/24/Medium_Phone_API_24/dumpsys.txt",
+      "sha256": "0e979d0e6b83ec9c261da7555e40b9b27c7bf1027aae83886085da48b2cdf610"
+    },
+    {
+      "command": "shell dumpsys package",
+      "file": "dumpsys/package/24/Medium_Phone_API_24/dumpsys package.txt",
+      "sha256": "193913f2ab9097616e97cb529c28d4887add29e0ee3270ff8a2a1ffe684b7ac1"
+    }
+  ],
+  "failedQueries": [],
+  "avdName": "Medium_Phone_API_24"
+}

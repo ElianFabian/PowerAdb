@@ -327,7 +327,9 @@ The Intent reference comes from the delimited specification in verified `shell a
 
 ## Export raw device data
 
-Use a clean reference emulator to update the tracked `device-data/<api>/<avd>/` directory. The exporter saves successful native stdout byte for byte. The API and AVD come from the running emulator. Device data stays outside help processing.
+Use a clean reference emulator to update the tracked `device-data/` directory. Captures are grouped by command, API, and emulator. For example, `dumpsys/package/37.1/Pixel_10_Pro_API_37.1/dumpsys package.txt` holds the package dump for that image. Build metadata lives in `metadata/<api>/<avd>/metadata.json`. Its capture paths are relative to `device-data/`.
+
+The exporter saves native stdout byte for byte. When a query exits with an error and emits stdout, the exporter saves it in a `.partial.txt` file and records the exit code in metadata. The API and AVD come from the running emulator. Device data stays outside help processing.
 
 ```powershell
 adb devices -l
@@ -335,7 +337,9 @@ $serial = Read-Host 'Enter the emulator serial from the first column'
 .\AdbHelp\scripts\Export-AdbDeviceData.ps1 -SerialNumber $serial -Catalog
 ```
 
-Omit `-Catalog` for personal devices or temporary exports. Those captures default to `.raw-adb-help/device-data/<serial>/<api>/`.
+Omit `-Catalog` for personal devices or temporary exports. The exporter uses the same layout under `.raw-adb-help/device-data/`, with the serial number in place of the AVD name.
+
+The exporter saves `adb shell dumpsys package` as `dumpsys package.txt` for each supported API. Run `.\AdbHelp\tests\Test-AdbPackageInfo.ps1` from the repository root to replay those captures offline and verify the parser against each Android version. The full `adb shell dumpsys` capture is also available as a separate query.
 
 `metadata.json` records the API, build fingerprint, capture hashes and failed queries. API 29 and newer save `device_config list`, including successful empty output. API 35 and newer also save `device_config list_namespaces`. On APIs 29–34, metadata embeds the declared namespace reference from the corresponding AOSP release. The reference lists framework constants independently of the keys found on the device. [AOSP reference lists](references/AdbDeviceConfigNamespaces.json)
 

@@ -1,2 +1,2 @@
 *.txt -text -whitespace
-"shell dumpsys.txt" -diff
+dumpsys.txt -diff

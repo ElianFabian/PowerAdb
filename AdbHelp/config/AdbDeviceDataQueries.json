@@ -51,6 +51,11 @@
       "maxApi": "latest"
     },
     {
+      "command": "shell dumpsys package",
+      "minApi": 16,
+      "maxApi": "latest"
+    },
+    {
       "command": "shell dumpsys",
       "minApi": 16,
       "maxApi": "latest"

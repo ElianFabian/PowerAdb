@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 2,
+  "apiLevel": "37.1",
+  "buildFingerprint": "google/sdk_gphone16k_x86_64/emu64xa16k:17/CP31.260623.012/16064790:user/dev-keys",
+  "captures": [
+    {
+      "command": "shell getprop",
+      "file": "getprop/37.1/Pixel_10_Pro_API_37.1/getprop.txt",
+      "sha256": "a02732070755d110fdb230d3a9fa22f69a75362d2e98a616cdac6691a4831113"
+    },
+    {
+      "command": "shell settings list system",
+      "file": "settings/list/system/37.1/Pixel_10_Pro_API_37.1/settings list system.txt",
+      "sha256": "a93cc01cfa7662e3e6505c3b9b1b04ab4ea436d24d6ec6ab7a0a04bd4693bc2d"
+    },
+    {
+      "command": "shell settings list global",
+      "file": "settings/list/global/37.1/Pixel_10_Pro_API_37.1/settings list global.txt",
+      "sha256": "79706fa0576ad237d203a4e25107a18cd58029887789a506ab7da47f23a83fb8"
+    },
+    {
+      "command": "shell settings list secure",
+      "file": "settings/list/secure/37.1/Pixel_10_Pro_API_37.1/settings list secure.txt",
+      "sha256": "d93672ac1352b3ee3f02bd5f85283f9d16f6ba045d3430ed5ebe20965e04a59e"
+    },
+    {
+      "command": "shell pm list features",
+      "file": "pm/list/features/37.1/Pixel_10_Pro_API_37.1/pm list features.txt",
+      "sha256": "85837d12665c46ce7b3292e56ea4ba1879973e02c42787deb9ecd35818b10728"
+    },
+    {
+      "command": "shell pm list permissions",
+      "file": "pm/list/permissions/37.1/Pixel_10_Pro_API_37.1/pm list permissions.txt",
+      "sha256": "ace4eeb300da3ea090ef4efad638efcd1b5ab05cc2cc4256305540c535050d63"
+    },
+    {
+      "command": "shell pm list permission-groups",
+      "file": "pm/list/permission-groups/37.1/Pixel_10_Pro_API_37.1/pm list permission-groups.txt",
+      "sha256": "d9b66cfbb9a1af5e2165e99aa029ce61689198097db47171a1a7e771d9ab57b6"
+    },
+    {
+      "command": "shell pm list packages",
+      "file": "pm/list/packages/37.1/Pixel_10_Pro_API_37.1/pm list packages.txt",
+      "sha256": "6c3667e3a46346023408f78cc779374a1d1beb6b92c1711abe1d5212c66b6773"
+    },
+    {
+      "command": "shell device_config list",
+      "file": "device_config/list/37.1/Pixel_10_Pro_API_37.1/device_config list.txt",
+      "sha256": "f37692ca293f9dd9a91bbc0936bd4c09cdaff83b5daedd63ddb7c3f41ca10879"
+    },
+    {
+      "command": "shell device_config list_namespaces",
+      "file": "device_config/list_namespaces/37.1/Pixel_10_Pro_API_37.1/device_config list_namespaces.txt",
+      "sha256": "01a87d3c19ef7d953d305284482175055deb3e16621e48dac2cfc534716c2770"
+    },
+    {
+      "command": "shell dumpsys package",
+      "file": "dumpsys/package/37.1/Pixel_10_Pro_API_37.1/dumpsys package.txt",
+      "sha256": "c1ee990ef8d2f303901eb6a0967a4ceffc3e1901a55656632b8cfd13b39f41d3"
+    },
+    {
+      "command": "shell dumpsys",
+      "file": "dumpsys/37.1/Pixel_10_Pro_API_37.1/dumpsys.txt",
+      "sha256": "a71050f4da82ac680d300871622a3e5ef5d678e82403cc88dc42502ebc31f713"
+    }
+  ],
+  "failedQueries": [],
+  "avdName": "Pixel_10_Pro_API_37.1"
+}

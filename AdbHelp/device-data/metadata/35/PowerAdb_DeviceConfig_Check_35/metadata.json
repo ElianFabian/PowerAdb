@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "apiLevel": "35",
+  "buildFingerprint": "google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.036/12592187:user/release-keys",
+  "captures": [
+    {
+      "command": "shell getprop",
+      "file": "getprop/35/PowerAdb_DeviceConfig_Check_35/getprop.txt",
+      "sha256": "979f0e5474075ec12de362234cd87085a39ce9501ad13f688e3c052f85846402"
+    },
+    {
+      "command": "shell settings list system",
+      "file": "settings/list/system/35/PowerAdb_DeviceConfig_Check_35/settings list system.txt",
+      "sha256": "d6e1ca6852923c3cd10c6a85dd4ef7522aedb551cbbbee65c008aecf6dcf4d3b"
+    },
+    {
+      "command": "shell settings list global",
+      "file": "settings/list/global/35/PowerAdb_DeviceConfig_Check_35/settings list global.txt",
+      "sha256": "260ad8cb5c634817967820cfb2fb4826348bdf7702896918cd6edeb49fceb3c5"
+    },
+    {
+      "command": "shell settings list secure",
+      "file": "settings/list/secure/35/PowerAdb_DeviceConfig_Check_35/settings list secure.txt",
+      "sha256": "c618866ca7729adcb66c77d35bae7fd772c2bb608917e693599853ff30afaa05"
+    },
+    {
+      "command": "shell pm list features",
+      "file": "pm/list/features/35/PowerAdb_DeviceConfig_Check_35/pm list features.txt",
+      "sha256": "d0a881c9b627544075713cb3863a59d8be93477542c7a98c77a1c395a5dad28e"
+    },
+    {
+      "command": "shell pm list permissions",
+      "file": "pm/list/permissions/35/PowerAdb_DeviceConfig_Check_35/pm list permissions.txt",
+      "sha256": "9604289a8e3831389c1f575b3df18e8fae6add6e3fc82de8617a7d251b3cfd24"
+    },
+    {
+      "command": "shell pm list permission-groups",
+      "file": "pm/list/permission-groups/35/PowerAdb_DeviceConfig_Check_35/pm list permission-groups.txt",
+      "sha256": "d9b66cfbb9a1af5e2165e99aa029ce61689198097db47171a1a7e771d9ab57b6"
+    },
+    {
+      "command": "shell pm list packages",
+      "file": "pm/list/packages/35/PowerAdb_DeviceConfig_Check_35/pm list packages.txt",
+      "sha256": "da93e61e624ce0331f2d0f2adc1164dd4efd077e1016468119114661a80f8059"
+    },
+    {
+      "command": "shell device_config list",
+      "file": "device_config/list/35/PowerAdb_DeviceConfig_Check_35/device_config list.txt",
+      "sha256": "19a82da9aae6b0f736b5c8c5c37dbfb028fa7afa71b8689c6aa2ca1ef89f1d27"
+    },
+    {
+      "command": "shell device_config list_namespaces",
+      "file": "device_config/list_namespaces/35/PowerAdb_DeviceConfig_Check_35/device_config list_namespaces.txt",
+      "sha256": "6c96c3b2efc48189d36b2c22dfbc429dfece78c40257197f0fd749a0ed194b46"
+    }
+  ],
+  "failedQueries": [
+    "shell dumpsys"
+  ],
+  "avdName": "PowerAdb_DeviceConfig_Check_35"
+}

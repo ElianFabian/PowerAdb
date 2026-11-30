@@ -19,18 +19,22 @@ Import-Module (Join-Path $PSScriptRoot 'AdbHelp.Generation.psm1') -WarningAction
 $adb = (Get-Command -Name $AdbPath -CommandType Application -ErrorAction Stop).Source
 $configuration = Join-Path $PSScriptRoot '../config/AdbDeviceDataQueries.json'
 $queries = (Get-Content -LiteralPath $configuration -Raw -Encoding UTF8 | ConvertFrom-Json).queries
-$api = (& $adb -s $SerialNumber shell -T getprop ro.build.version.sdk | Out-String).Trim()
+$features = @(& $adb -s $SerialNumber features)
+if ($LASTEXITCODE -ne 0) { throw "Could not identify ADB transport features for $SerialNumber." }
+$shellArguments = @('-s', $SerialNumber, 'shell')
+if ($features -contains 'shell_v2') { $shellArguments += '-T' }
+$api = (& $adb @shellArguments getprop ro.build.version.sdk | Out-String).Trim()
 if ($LASTEXITCODE -ne 0 -or $api -notmatch '^\d+$') { throw "Could not identify the API level of $SerialNumber." }
 $level = [version]"$api.0"
 if ($level.Major -ge 36) {
-    $fullApi = (& $adb -s $SerialNumber shell -T getprop ro.build.version.sdk_full | Out-String).Trim()
+    $fullApi = (& $adb @shellArguments getprop ro.build.version.sdk_full | Out-String).Trim()
     if ($LASTEXITCODE -ne 0 -or ($fullApi -and ($fullApi -notmatch '^\d+\.\d+$' -or ([version]$fullApi).Major -ne $level.Major))) {
         throw "Could not verify the full API level of $SerialNumber."
     }
     if ($fullApi) { $level = [version]$fullApi; $api = $fullApi }
 }
 
-$fingerprint = (& $adb -s $SerialNumber shell -T getprop ro.build.fingerprint | Out-String).Trim()
+$fingerprint = (& $adb @shellArguments getprop ro.build.fingerprint | Out-String).Trim()
 if ($LASTEXITCODE -ne 0 -or !$fingerprint -or $fingerprint -match '\s') {
     throw "Could not verify the build fingerprint of $SerialNumber."
 }
@@ -54,10 +58,9 @@ if ($Catalog) {
         throw "Could not verify the AVD name of $SerialNumber."
     }
     $avdName = $avdReply[0].Trim()
-    $directory = Join-Path $output "$api/$avdName"
-} else {
-    $directory = Join-Path $output "$($SerialNumber.Replace(':', '~3A~'))/$api"
 }
+$profile = if ($avdName) { $avdName } else { $SerialNumber.Replace(':', '~3A~') }
+$directory = Join-Path $output "metadata/$api/$profile"
 $reference = $null
 if ($level.Major -ge 29 -and $level.Major -lt 35) {
     $references = Get-Content -LiteralPath (Join-Path $PSScriptRoot '../references/AdbDeviceConfigNamespaces.json') -Raw -Encoding UTF8 | ConvertFrom-Json
@@ -76,12 +79,18 @@ try {
     if (!$locked) { throw "A device-data export is already running for $directory." }
 
     foreach ($command in $selected) {
-        $arguments = $command.Substring(6).Split(' ')
-        $path = Join-Path $directory "$command.txt"
+        $name = $command.Substring(6)
+        $arguments = $name.Split(' ')
+        $relativeDirectory = ($arguments -join '/') + "/$api/$profile"
+        $captureDirectory = Join-Path $output $relativeDirectory
+        [void][IO.Directory]::CreateDirectory($captureDirectory)
+        $fileName = "$name.txt"
+        $partialName = "$name.partial.txt"
+        $path = Join-Path $captureDirectory $fileName
         $temporary = "$path.$([guid]::NewGuid().ToString('N')).tmp"
         try {
             $info = [Diagnostics.ProcessStartInfo]::new($adb)
-            $info.Arguments = (@('-s', $SerialNumber, 'shell', '-T') + $arguments) -join ' '
+            $info.Arguments = ($shellArguments + $arguments) -join ' '
             $info.UseShellExecute = $false
             $info.RedirectStandardOutput = $true
             $process = [Diagnostics.Process]::Start($info)
@@ -96,25 +105,30 @@ try {
             }
             if ($exitCode -ne 0) {
                 $failed.Add($command)
-                continue
+                if ((Get-Item -LiteralPath $temporary).Length -eq 0) { continue }
+                $fileName = $partialName
+                $path = Join-Path $captureDirectory $fileName
             }
             if ([IO.File]::Exists($path)) {
                 [IO.File]::Replace($temporary, $path, [NullString]::Value)
             } else {
                 [IO.File]::Move($temporary, $path)
             }
-            $captures.Add([ordered]@{
+            if ($exitCode -eq 0) { [IO.File]::Delete((Join-Path $captureDirectory $partialName)) }
+            $capture = [ordered]@{
                 command = $command
-                file = [IO.Path]::GetFileName($path)
+                file = "$relativeDirectory/$fileName"
                 sha256 = (Get-FileHash -LiteralPath $path).Hash.ToLowerInvariant()
-            })
+            }
+            if ($exitCode -ne 0) { $capture.exitCode = $exitCode }
+            $captures.Add($capture)
             [pscustomobject]@{ command = $command; apiLevel = $api; path = $path }
         } finally {
             if (Test-Path -LiteralPath $temporary) { Remove-Item -LiteralPath $temporary }
         }
     }
     $metadata = [ordered]@{
-        schemaVersion = 1
+        schemaVersion = 2
         apiLevel = $api
         buildFingerprint = $fingerprint
         captures = $captures.ToArray()

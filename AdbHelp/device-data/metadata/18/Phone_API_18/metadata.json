@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "apiLevel": "18",
+  "buildFingerprint": "generic_x86/google_sdk_x86/generic_x86:4.3.1/JB_MR2/3876170:eng/test-keys",
+  "captures": [
+    {
+      "command": "shell getprop",
+      "file": "getprop/18/Phone_API_18/getprop.txt",
+      "sha256": "b9549cbbe5e0d76b731b71131b4f5a8052ab2e65da30ea2e70393ca4ddd91055"
+    },
+    {
+      "command": "shell pm list features",
+      "file": "pm/list/features/18/Phone_API_18/pm list features.txt",
+      "sha256": "adda84331ae73f340bf602dfe2c5e87b054a0879b85537c1b8b3296d9b624d3b"
+    },
+    {
+      "command": "shell pm list permissions",
+      "file": "pm/list/permissions/18/Phone_API_18/pm list permissions.txt",
+      "sha256": "cee45c08bcdf43a696db9d5b6c72da8d91eb6916827d2b1341fd13008bc9a71f"
+    },
+    {
+      "command": "shell pm list permission-groups",
+      "file": "pm/list/permission-groups/18/Phone_API_18/pm list permission-groups.txt",
+      "sha256": "63e6dbeec762e5b3e4eee89fda2a14b631391e4d6b85ca642852a2f2d356e780"
+    },
+    {
+      "command": "shell pm list packages",
+      "file": "pm/list/packages/18/Phone_API_18/pm list packages.txt",
+      "sha256": "69fee078517fb26e0f874512dc0a32419110b792a0ae6c8b3a49ab3332dec752"
+    },
+    {
+      "command": "shell dumpsys",
+      "file": "dumpsys/18/Phone_API_18/dumpsys.txt",
+      "sha256": "26c5193273b034748f4da643819ffaa2a78ef21f5e65338f880b916e8d482475"
+    },
+    {
+      "command": "shell dumpsys package",
+      "file": "dumpsys/package/18/Phone_API_18/dumpsys package.txt",
+      "sha256": "ed3517b91f3764fc4708382bb7743c8d2b77b78e0621727a64a43b4428f37430"
+    }
+  ],
+  "failedQueries": [],
+  "avdName": "Phone_API_18"
+}

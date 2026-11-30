@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "apiLevel": "31",
+  "buildFingerprint": "google/sdk_gphone64_x86_64/emulator64_x86_64_arm64:12/SE1A.220826.008/10564458:userdebug/dev-keys",
+  "captures": [
+    {
+      "command": "shell getprop",
+      "file": "getprop/31/Phone_API_31/getprop.txt",
+      "sha256": "2943c9972b0d1043c6dccb373346de785417ded00e28eacf251028881e02b26a"
+    },
+    {
+      "command": "shell settings list system",
+      "file": "settings/list/system/31/Phone_API_31/settings list system.txt",
+      "sha256": "6f7f0f71bf018e48a1b3640aa1e7f8dadd8573a32d465d610d907ea427dff7c9"
+    },
+    {
+      "command": "shell settings list global",
+      "file": "settings/list/global/31/Phone_API_31/settings list global.txt",
+      "sha256": "816a4ef99df7f7bc7b862cd4bb2edaa6375f2dd2b3467ad7030206b48399d079"
+    },
+    {
+      "command": "shell settings list secure",
+      "file": "settings/list/secure/31/Phone_API_31/settings list secure.txt",
+      "sha256": "47c26027a35404645add9fd1e66a4bb2715d732abb0737855366a40ee0245201"
+    },
+    {
+      "command": "shell pm list features",
+      "file": "pm/list/features/31/Phone_API_31/pm list features.txt",
+      "sha256": "0ffdc5001d775a25316632420c2231b1c3bfa67d9d347e028f517cb9be6a2eba"
+    },
+    {
+      "command": "shell pm list permissions",
+      "file": "pm/list/permissions/31/Phone_API_31/pm list permissions.txt",
+      "sha256": "8024f56af779d5f1b0dbf757bee514bf4d8fbb6b785d2df618c49d7c1d122ed9"
+    },
+    {
+      "command": "shell pm list permission-groups",
+      "file": "pm/list/permission-groups/31/Phone_API_31/pm list permission-groups.txt",
+      "sha256": "ccff50dec1f27935b94b24a43af23f52d7261111e58daf2f29813a3f44a2325f"
+    },
+    {
+      "command": "shell pm list packages",
+      "file": "pm/list/packages/31/Phone_API_31/pm list packages.txt",
+      "sha256": "1fbd2382a60a4e76189a06d0804b13d85cce8db4528e75e67a87d825a41b9903"
+    },
+    {
+      "command": "shell device_config list",
+      "file": "device_config/list/31/Phone_API_31/device_config list.txt",
+      "sha256": "33d3f86bf660c2d416c4e441fd690d533f9f034fa71ffadc808c3757a3f22ee0"
+    },
+    {
+      "command": "shell dumpsys",
+      "file": "dumpsys/31/Phone_API_31/dumpsys.txt",
+      "sha256": "9353efac96f0c14955fe298569d63bfdf1d62b2764bf9a46c04d873d80e9c396"
+    },
+    {
+      "command": "shell dumpsys package",
+      "file": "dumpsys/package/31/Phone_API_31/dumpsys package.txt",
+      "sha256": "6b164d44b481484070f5ebb5388a073bbe891fe8407bb682041f46a18105b6a8"
+    }
+  ],
+  "failedQueries": [],
+  "avdName": "Phone_API_31",
+  "deviceConfigAospReference": {
+    "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-12.0.0_r1/core/java/android/provider/DeviceConfig.java#74",
+    "namespaces": [
+      "activity_manager",
+      "activity_manager_native_boot",
+      "alarm_manager",
+      "android",
+      "app_compat",
+      "app_hibernation",
+      "app_standby",
+      "appsearch",
+      "attention_manager_service",
+      "autofill",
+      "battery_saver",
+      "biometrics",
+      "blobstore",
+      "bluetooth",
+      "clipboard",
+      "configuration",
+      "connectivity",
+      "connectivity_thermal_power_manager",
+      "constrain_display_apis",
+      "contacts_provider",
+      "content_capture",
+      "device_idle",
+      "dex_boot",
+      "display_manager",
+      "game_driver",
+      "game_overlay",
+      "input_native_boot",
+      "intelligence_attention",
+      "intelligence_content_suggestions",
+      "interaction_jank_monitor",
+      "jobscheduler",
+      "latency_tracker",
+      "location",
+      "media",
+      "media_native",
+      "netd_native",
+      "ota",
+      "package_manager_service",
+      "permissions",
+      "privacy",
+      "profcollect_native_boot",
+      "reboot_readiness",
+      "rollback",
+      "rollback_boot",
+      "rotation_resolver",
+      "runtime",
+      "runtime_native",
+      "runtime_native_boot",
+      "scheduler",
+      "settings_stats",
+      "settings_ui",
+      "statsd_java",
+      "statsd_java_boot",
+      "statsd_native",
+      "statsd_native_boot",
+      "storage",
+      "storage_native_boot",
+      "system_time",
+      "systemui",
+      "telephony",
+      "textclassifier",
+      "widget",
+      "window_manager",
+      "window_manager_native_boot"
+    ]
+  }
+}

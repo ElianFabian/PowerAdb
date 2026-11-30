@@ -1,0 +1,10 @@
+permission group:com.google.android.gms.permission.CAR_INFORMATION
+permission group:android.permission-group.CONTACTS
+permission group:android.permission-group.PHONE
+permission group:android.permission-group.CALENDAR
+permission group:android.permission-group.CAMERA
+permission group:android.permission-group.SENSORS
+permission group:android.permission-group.LOCATION
+permission group:android.permission-group.STORAGE
+permission group:android.permission-group.MICROPHONE
+permission group:android.permission-group.SMS

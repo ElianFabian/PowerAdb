@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 2,
+  "apiLevel": "29",
+  "buildFingerprint": "google/sdk_gphone_x86_64/generic_x86_64:10/QSR1.211112.011/13135432:userdebug/dev-keys",
+  "captures": [
+    {
+      "command": "shell getprop",
+      "file": "getprop/29/Phone_API_29/getprop.txt",
+      "sha256": "8528efff9a8b665fba1d61b96fb2df2a61e5242d3a7ceb9dc432b7bfc9161aa9"
+    },
+    {
+      "command": "shell settings list system",
+      "file": "settings/list/system/29/Phone_API_29/settings list system.txt",
+      "sha256": "29db00a51742277e5dedd738f330ff4afe510e7a4dd026f45f325b7430cc73bc"
+    },
+    {
+      "command": "shell settings list global",
+      "file": "settings/list/global/29/Phone_API_29/settings list global.txt",
+      "sha256": "354f2ce134a3822f20045f18734ed63155c68d82fec1d7e703e4c5a99a3bafc0"
+    },
+    {
+      "command": "shell settings list secure",
+      "file": "settings/list/secure/29/Phone_API_29/settings list secure.txt",
+      "sha256": "98e1dbdf624da586ed124d0701e9496faca7c425296ebe859ea72162778314b8"
+    },
+    {
+      "command": "shell pm list features",
+      "file": "pm/list/features/29/Phone_API_29/pm list features.txt",
+      "sha256": "0f8cb892cc9830b6b892ca82169d9710b5c0815de279c1c96ff2892b856a5066"
+    },
+    {
+      "command": "shell pm list permissions",
+      "file": "pm/list/permissions/29/Phone_API_29/pm list permissions.txt",
+      "sha256": "035262457d4b88d8dec19bb0d6918c44738522cf5749598cbc967e97208c9e75"
+    },
+    {
+      "command": "shell pm list permission-groups",
+      "file": "pm/list/permission-groups/29/Phone_API_29/pm list permission-groups.txt",
+      "sha256": "ee1e95afa49a203bcceb237badd255aea2f63f70bed5aa5897296871db3ead46"
+    },
+    {
+      "command": "shell pm list packages",
+      "file": "pm/list/packages/29/Phone_API_29/pm list packages.txt",
+      "sha256": "ebdd38f36b35e0c2bf6d06caa383274da853e4e59e02b91b2c36dea79e627715"
+    },
+    {
+      "command": "shell device_config list",
+      "file": "device_config/list/29/Phone_API_29/device_config list.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": "shell dumpsys",
+      "file": "dumpsys/29/Phone_API_29/dumpsys.txt",
+      "sha256": "db0b4c06c5a64b0f8c82b543a67f1bc44702854a5895c58bf68844ec8494ece3"
+    },
+    {
+      "command": "shell dumpsys package",
+      "file": "dumpsys/package/29/Phone_API_29/dumpsys package.txt",
+      "sha256": "716a51eff9facbaf4c0250e908366b1f02d42fe0743c6bacbfbce8af28341650"
+    }
+  ],
+  "failedQueries": [],
+  "avdName": "Phone_API_29",
+  "deviceConfigAospReference": {
+    "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-10.0.0_r1/core/java/android/provider/DeviceConfig.java#73",
+    "namespaces": [
+      "activity_manager",
+      "activity_manager_native_boot",
+      "android:window_manager",
+      "app_compat",
+      "attention_manager_service",
+      "autofill",
+      "connectivity",
+      "contacts_provider",
+      "content_capture",
+      "dex_boot",
+      "game_driver",
+      "input_native_boot",
+      "intelligence_attention",
+      "intelligence_content_suggestions",
+      "media_native",
+      "netd_native",
+      "privacy",
+      "rollback",
+      "rollback_boot",
+      "runtime",
+      "runtime_native",
+      "runtime_native_boot",
+      "scheduler",
+      "settings_ui",
+      "storage",
+      "systemui",
+      "telephony",
+      "textclassifier"
+    ]
+  }
+}

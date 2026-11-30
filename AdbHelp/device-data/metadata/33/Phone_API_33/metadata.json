@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "apiLevel": "33",
+  "buildFingerprint": "google/sdk_gphone64_x86_64/emu64x:13/TE1A.240213.009/12342917:userdebug/dev-keys",
+  "captures": [
+    {
+      "command": "shell getprop",
+      "file": "getprop/33/Phone_API_33/getprop.txt",
+      "sha256": "3cdfb1f7553e66b33dc727ddf3f671cbecfc3b4902c66ffe8672f7509bb905dc"
+    },
+    {
+      "command": "shell settings list system",
+      "file": "settings/list/system/33/Phone_API_33/settings list system.txt",
+      "sha256": "709b143d31ecee9aa18f67b6f43e28a8b5e3130e657aa3d4cce4625a538a9fe8"
+    },
+    {
+      "command": "shell settings list global",
+      "file": "settings/list/global/33/Phone_API_33/settings list global.txt",
+      "sha256": "79897c3ebecfe02068af77ad6031302853c32fcec4a685f62cabe2ecb70edfa2"
+    },
+    {
+      "command": "shell settings list secure",
+      "file": "settings/list/secure/33/Phone_API_33/settings list secure.txt",
+      "sha256": "108f24c46d034d74c9f35efc08c46bb846380c73764303c72c1548e4ac8ed52e"
+    },
+    {
+      "command": "shell pm list features",
+      "file": "pm/list/features/33/Phone_API_33/pm list features.txt",
+      "sha256": "826c0f935c9586042f106c9a6d6c2d3eb6dfe308e05a90f626050ab48d9b7cf3"
+    },
+    {
+      "command": "shell pm list permissions",
+      "file": "pm/list/permissions/33/Phone_API_33/pm list permissions.txt",
+      "sha256": "b724ae138058aeaebbbfea94073d40e78bbd8cc3a071bc8951668e7afca0a88f"
+    },
+    {
+      "command": "shell pm list permission-groups",
+      "file": "pm/list/permission-groups/33/Phone_API_33/pm list permission-groups.txt",
+      "sha256": "fb2a808c5e1614bbf4cae2c7c9e07f21bf9375fe3050ef082e916b230c42992c"
+    },
+    {
+      "command": "shell pm list packages",
+      "file": "pm/list/packages/33/Phone_API_33/pm list packages.txt",
+      "sha256": "033570d26a8a1dba52d93ca5f5a42e4ad45950ce63724177c8197dfd839ead89"
+    },
+    {
+      "command": "shell device_config list",
+      "file": "device_config/list/33/Phone_API_33/device_config list.txt",
+      "sha256": "d416e2110a5e16589326c1fe0e8380b9511a043c4825e08a5f21601d84debcc5"
+    },
+    {
+      "command": "shell dumpsys",
+      "file": "dumpsys/33/Phone_API_33/dumpsys.txt",
+      "sha256": "2b0ba883f84b0805bf2848cf6eb73ca5972940e5d65e561d175aac26cd99427c"
+    },
+    {
+      "command": "shell dumpsys package",
+      "file": "dumpsys/package/33/Phone_API_33/dumpsys package.txt",
+      "sha256": "8555a4f2f7616e489959bd295482dc609e45b295ac336190b808817389710833"
+    }
+  ],
+  "failedQueries": [],
+  "avdName": "Phone_API_33",
+  "deviceConfigAospReference": {
+    "sourceUrl": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-13.0.0_r1/core/java/android/provider/DeviceConfig.java#74",
+    "namespaces": [
+      "activity_manager",
+      "activity_manager_ca",
+      "activity_manager_native_boot",
+      "adservices",
+      "alarm_manager",
+      "ambient_context_manager_service",
+      "android",
+      "app_compat",
+      "app_compat_overrides",
+      "app_hibernation",
+      "app_standby",
+      "appsearch",
+      "attention_manager_service",
+      "autofill",
+      "battery_saver",
+      "biometrics",
+      "blobstore",
+      "bluetooth",
+      "captive_portal_login",
+      "clipboard",
+      "configuration",
+      "connectivity",
+      "connectivity_thermal_power_manager",
+      "constrain_display_apis",
+      "contacts_provider",
+      "content_capture",
+      "device_idle",
+      "device_policy_manager",
+      "dex_boot",
+      "display_manager",
+      "game_driver",
+      "game_overlay",
+      "input_native_boot",
+      "intelligence_attention",
+      "intelligence_content_suggestions",
+      "interaction_jank_monitor",
+      "jobscheduler",
+      "latency_tracker",
+      "lmkd_native",
+      "location",
+      "media",
+      "media_native",
+      "netd_native",
+      "nnapi_native",
+      "on_device_personalization",
+      "ota",
+      "package_manager_service",
+      "permissions",
+      "privacy",
+      "profcollect_native_boot",
+      "reboot_readiness",
+      "rollback",
+      "rollback_boot",
+      "rotation_resolver",
+      "runtime",
+      "runtime_native",
+      "runtime_native_boot",
+      "scheduler",
+      "sdk_sandbox",
+      "selection_toolbar",
+      "settings_stats",
+      "settings_ui",
+      "statsd_java",
+      "statsd_java_boot",
+      "statsd_native",
+      "statsd_native_boot",
+      "storage",
+      "storage_native_boot",
+      "surface_flinger_native_boot",
+      "swcodec_native",
+      "system_time",
+      "systemui",
+      "tare",
+      "telephony",
+      "tethering",
+      "textclassifier",
+      "uwb",
+      "vendor_system_native",
+      "virtualization_framework_native",
+      "voice_interaction",
+      "widget",
+      "window_manager",
+      "window_manager_native_boot"
+    ]
+  }
+}

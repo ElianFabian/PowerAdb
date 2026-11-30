@@ -1,0 +1,11 @@
+permission group:android.permission-group.DEVELOPMENT_TOOLS
+permission group:android.permission-group.PERSONAL_INFO
+permission group:android.permission-group.COST_MONEY
+permission group:android.permission-group.LOCATION
+permission group:android.permission-group.MESSAGES
+permission group:android.permission-group.NETWORK
+permission group:android.permission-group.ACCOUNTS
+permission group:android.permission-group.STORAGE
+permission group:android.permission-group.PHONE_CALLS
+permission group:android.permission-group.HARDWARE_CONTROLS
+permission group:android.permission-group.SYSTEM_TOOLS
