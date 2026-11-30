@@ -10,3 +10,4 @@ AdbHelp/.raw-adb-help/
 /Public/PowerAdb.Functions.ps1
 /Private/PowerAdb.Functions.ps1
 /out/PowerAdb/
+/out/PowerAdb-*.zip

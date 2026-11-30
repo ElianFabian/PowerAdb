@@ -53,7 +53,7 @@ if ($OutputDirectory) {
     if (Test-Path -LiteralPath $destination) { throw "The package output directory already exists: $destination" }
     [void][IO.Directory]::CreateDirectory($destination)
     foreach ($name in 'Public', 'Private') { [void][IO.Directory]::CreateDirectory((Join-Path $destination $name)) }
-    Copy-Item -LiteralPath @("$PSScriptRoot/PowerAdb.psm1", "$PSScriptRoot/ArgumentCompleter.ps1", "$PSScriptRoot/README.md") -Destination $destination
+    Copy-Item -LiteralPath @("$PSScriptRoot/PowerAdb.psd1", "$PSScriptRoot/PowerAdb.psm1", "$PSScriptRoot/ArgumentCompleter.ps1", "$PSScriptRoot/README.md") -Destination $destination
     Copy-Item -LiteralPath $publicFiles.FullName -Destination (Join-Path $destination 'Public')
     Copy-Item -LiteralPath $privateFiles.FullName -Destination (Join-Path $destination 'Private')
     Copy-Item -LiteralPath "$PSScriptRoot/Public/Class" -Destination (Join-Path $destination 'Public') -Recurse
