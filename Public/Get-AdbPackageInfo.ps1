@@ -1539,6 +1539,27 @@ function ParseComponentAttribute {
 
 # SEE-LATER: The logic for parsing attributes is kind of duplicated in ParseComponentAttribute and ParsePermissions
 
+function Add-PackageInfoAttribute {
+    param(
+        [PSCustomObject] $Properties,
+        [System.Collections.Generic.HashSet[string]] $RepeatedAttributes,
+        [string] $Name,
+        $Value
+    )
+
+    $property = $Properties.PSObject.Properties[$Name]
+    if ($null -eq $property) {
+        $Properties | Add-Member -MemberType NoteProperty -Name $Name -Value $Value
+    }
+    elseif ($RepeatedAttributes.Add($Name)) {
+        # Each occurrence can itself be a list.
+        $property.Value = $property.Value, $Value
+    }
+    else {
+        $property.Value += ,$Value
+    }
+}
+
 function ParsePackages {
 
     param (
@@ -1564,6 +1585,7 @@ function ParsePackages {
 
         $properties = [PSCustomObject]@{}
         $package | Add-Member -MemberType NoteProperty -Name 'Properties' -Value $properties
+        $repeatedAttributes = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
 
 
         $LineEnumerator.MoveNextIgnoringBlank() > $null
@@ -1609,7 +1631,7 @@ function ParsePackages {
                     $attributeName = $_.Groups['attributeName'].Value
                     $attributeValue = $_.Groups['attributeValue'].Value
 
-                    $properties | Add-Member -MemberType NoteProperty -Name $attributeName -Value $attributeValue
+                    Add-PackageInfoAttribute $properties $repeatedAttributes $attributeName $attributeValue
                 }
                 $LineEnumerator.MoveNextIgnoringBlank() > $null
                 continue
@@ -1629,7 +1651,7 @@ function ParsePackages {
                     $LineEnumerator.MoveNextIgnoringBlank() > $null
                 }
 
-                $properties | Add-Member -MemberType NoteProperty -Name $attributeName -Value $values
+                Add-PackageInfoAttribute $properties $repeatedAttributes $attributeName $values
             }
             elseif ($LineEnumerator.Current.Contains('=')) {
                 $attributeNameSb = [System.Text.StringBuilder]::new()
@@ -1661,7 +1683,7 @@ function ParsePackages {
                     $attributeValue = @()
                 }
 
-                $properties | Add-Member -MemberType NoteProperty -Name $attributeName -Value $attributeValue
+                Add-PackageInfoAttribute $properties $repeatedAttributes $attributeName $attributeValue
 
                 $LineEnumerator.MoveNextIgnoringBlank() > $null
             }
