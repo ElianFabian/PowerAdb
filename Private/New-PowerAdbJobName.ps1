@@ -6,5 +6,6 @@ function New-PowerAdbJobName {
         [string] $Tag
     )
 
+    $script:PowerAdbHasNamedJobs = $true
     return "PowerAdb:$Tag`:$PowerAdbJobNameSuffix"
 }

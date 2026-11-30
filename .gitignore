@@ -9,5 +9,6 @@ AdbHelp/.raw-adb-help/
 /AdbHelp/docs/*.artifact.md
 /Public/PowerAdb.Functions.ps1
 /Private/PowerAdb.Functions.ps1
+/bin/
 /out/PowerAdb/
 /out/PowerAdb-*.zip

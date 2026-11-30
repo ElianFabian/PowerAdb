@@ -1,0 +1,139 @@
+name: Prepare PowerAdb release
+
+on:
+  push:
+    tags:
+      - '[0-9]+.[0-9]+.[0-9]+'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Existing version tag, such as 0.1.0
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ inputs.version || github.ref_name }}
+  cancel-in-progress: false
+
+env:
+  RELEASE_VERSION: ${{ inputs.version || github.ref_name }}
+
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - name: Validate version tag
+        shell: pwsh
+        run: |
+          if ($env:RELEASE_VERSION -cnotmatch '^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\z') {
+              throw 'Use an unprefixed version tag such as 0.1.0.'
+          }
+      - uses: actions/checkout@v7
+        with:
+          ref: refs/tags/${{ env.RELEASE_VERSION }}
+          persist-credentials: false
+      - name: Build module using PowerShell 7
+        shell: pwsh
+        run: |
+          $version = (Import-PowerShellDataFile -LiteralPath './PowerAdb.psd1').ModuleVersion
+          if ($version -cne $env:RELEASE_VERSION) { throw 'ModuleVersion must match the release tag.' }
+          $options = @{ OutputDirectory = (Join-Path $env:RUNNER_TEMP 'PowerAdb') }
+          if ((Get-Command './Build-PowerAdbBundle.ps1').Parameters.ContainsKey('Precompile')) {
+              $options.Precompile = $true
+          }
+          & './Build-PowerAdbBundle.ps1' @options
+      - name: Add Windows PowerShell 5.1 assemblies
+        shell: powershell
+        run: |
+          if (Test-Path -LiteralPath './Build-PowerAdbRuntime.ps1') {
+              & './Build-PowerAdbRuntime.ps1' -ModuleDirectory (Join-Path $env:RUNNER_TEMP 'PowerAdb')
+          }
+      - name: Create ZIP
+        shell: pwsh
+        run: |
+          Compress-Archive -LiteralPath (Join-Path $env:RUNNER_TEMP 'PowerAdb') -DestinationPath "PowerAdb-$env:RELEASE_VERSION.zip"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: PowerAdb-release-zip
+          path: PowerAdb-${{ env.RELEASE_VERSION }}.zip
+          if-no-files-found: error
+          compression-level: 0
+
+  test:
+    name: Test ZIP on ${{ matrix.platform }}
+    needs: package
+    runs-on: ${{ matrix.runner }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: Windows PowerShell 5.1
+            runner: windows-latest
+            shell: powershell
+          - platform: PowerShell 7 on Windows
+            runner: windows-latest
+            shell: pwsh
+          - platform: PowerShell 7 on Linux
+            runner: ubuntu-latest
+            shell: pwsh
+          - platform: PowerShell 7 on macOS
+            runner: macos-latest
+            shell: pwsh
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: PowerAdb-release-zip
+      - name: Import the extracted package
+        shell: ${{ matrix.shell }}
+        run: |
+          $destination = Join-Path $env:RUNNER_TEMP 'unpacked'
+          Expand-Archive -LiteralPath "PowerAdb-$env:RELEASE_VERSION.zip" -DestinationPath $destination
+          $package = Join-Path $destination 'PowerAdb'
+          $module = Import-Module (Join-Path $package 'PowerAdb.psd1') -Force -PassThru -DisableNameChecking
+          if ($module.Version -ne [version] $env:RELEASE_VERSION) { throw 'Imported module has the wrong version.' }
+          $expected = @(Get-ChildItem (Join-Path $package 'Public') -Filter '*.ps1' -File |
+              Where-Object Name -ne 'PowerAdb.Functions.ps1' | ForEach-Object BaseName)
+          if (!$expected.Count -or (Compare-Object $expected @($module.ExportedFunctions.Keys))) {
+              throw 'Exported functions differ from the package sources.'
+          }
+          if ($module.ExportedFunctions['Get-AdbPackageInfo'].ScriptBlock.File -notlike '*PowerAdb.Functions.ps1') {
+              throw 'The packaged PowerShell bundle was not loaded.'
+          }
+          $line = 'Send-AdbKeyEvent -KeyCode HO'
+          if (!(TabExpansion2 $line $line.Length).CompletionMatches) { throw 'Key code completion failed.' }
+          if (!(('AdbCommandException' -as [type]))) { throw 'PowerAdb C# exception types were not loaded.' }
+
+  draft:
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: PowerAdb-release-zip
+      - name: Upload the tested ZIP to a release draft
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $false
+          $version = $env:RELEASE_VERSION
+          $asset = "PowerAdb-$version.zip"
+          $repo = $env:GITHUB_REPOSITORY
+          $existing = gh release view $version --repo $repo --json isDraft,url
+          if ($LASTEXITCODE -eq 0) {
+              $release = $existing | ConvertFrom-Json
+              if (!$release.isDraft) { throw "Release $version is already published." }
+              gh release upload $version $asset --repo $repo --clobber
+          }
+          else {
+              gh release create $version $asset --repo $repo --verify-tag --draft --title "PowerAdb $version" --generate-notes
+          }
+          if ($LASTEXITCODE -ne 0) { throw 'Could not upload the release ZIP.' }
+          $url = gh release view $version --repo $repo --json url --jq '.url'
+          if ($LASTEXITCODE -ne 0) { throw 'Could not verify the draft release.' }
+          Add-Content -LiteralPath $env:GITHUB_STEP_SUMMARY -Value "Release draft $version with $asset attached. $url"

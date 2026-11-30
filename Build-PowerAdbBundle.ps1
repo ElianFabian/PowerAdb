@@ -1,6 +1,6 @@
 #Requires -Version 5.1
 [CmdletBinding()]
-param([string]$OutputDirectory)
+param([string]$OutputDirectory, [switch]$Precompile)
 
 $ErrorActionPreference = 'Stop'
 $publicFiles = @(Get-ChildItem -LiteralPath "$PSScriptRoot/Public" -Filter '*.ps1' -File |
@@ -73,4 +73,8 @@ foreach ($section in @(@{ name='Private'; code=$privateCode }, @{ name='Public';
         if (Test-Path -LiteralPath $temporary) { Remove-Item -LiteralPath $temporary -Force }
     }
     Get-Item -LiteralPath $path
+}
+
+if ($Precompile) {
+    & "$PSScriptRoot/Build-PowerAdbRuntime.ps1" -ModuleDirectory $destination
 }

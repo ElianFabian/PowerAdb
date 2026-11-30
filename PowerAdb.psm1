@@ -1,20 +1,38 @@
 #Requires -Version 5.1
 
+$useSource = 'PowerAdb.UseSource' -in $args
+$compiled = $null
+if (!$useSource) {
+    $engine = "$($PSVersionTable.PSEdition)-$([psobject].Assembly.GetName().Version)"
+    $compiled = Join-Path $PSScriptRoot "bin/$engine"
+}
+$windowsConsole = $IsWindows -and $IsCoreCLR
+$loadExceptions = -not ('AdbCommandException' -as [type])
+$loadConsole = $windowsConsole -and -not ('PowerAdbConsole.NativeMethods' -as [type])
 $typeSources = @(
-    if (-not ('AdbCommandException' -as [type])) {
+    if ($loadExceptions) {
         "$PSScriptRoot/Public/Class/Exceptions.cs"
     }
-    if ($IsWindows -and $IsCoreCLR -and -not ('PowerAdbConsole.NativeMethods' -as [type])) {
+    if ($loadConsole) {
         "$PSScriptRoot/Public/Class/ConsoleMode.cs"
     }
 )
 if ($typeSources.Count) {
-    Add-Type -Path $typeSources -ErrorAction Stop
+    $runtimeFile = if ($windowsConsole) { 'PowerAdb.Runtime.Windows.dll' } else { 'PowerAdb.Runtime.dll' }
+    $runtimeAssembly = if ($compiled -and $loadExceptions -and (!$windowsConsole -or $loadConsole)) {
+        Join-Path $compiled $runtimeFile
+    }
+    if ($runtimeAssembly -and (Test-Path -LiteralPath $runtimeAssembly -PathType Leaf)) {
+        Add-Type -LiteralPath $runtimeAssembly -ErrorAction Stop
+    }
+    else {
+        Add-Type -Path $typeSources -ErrorAction Stop
+    }
 }
 
 $bundleNames = @('Public/PowerAdb.Functions.ps1', 'Private/PowerAdb.Functions.ps1')
 $bundles = @($bundleNames | ForEach-Object { Join-Path $PSScriptRoot $_ })
-$bundleHeaders = @(if ('PowerAdb.UseSource' -notin $args) {
+$bundleHeaders = @(if (!$useSource) {
     foreach ($bundle in $bundles) {
         if (!(Test-Path -LiteralPath $bundle -PathType Leaf)) { break }
         $reader = [IO.File]::OpenText($bundle)
@@ -59,8 +77,14 @@ else {
 . "$PSScriptRoot/ArgumentCompleter.ps1" -FunctionNames $completerNames
 
 if (-not (Get-Command -Name Start-ThreadJob -ErrorAction Ignore)) {
-    $startThreadJobContent = Get-Content -LiteralPath "$PSScriptRoot/External/ThreadJob/Microsoft.PowerShell.ThreadJob.cs" -Raw
-    Add-Type -TypeDefinition $startThreadJobContent -Language CSharp
+    $jobAssembly = if ($compiled) { Join-Path $compiled 'PowerAdb.ThreadJob.dll' }
+    if ($jobAssembly -and (Test-Path -LiteralPath $jobAssembly -PathType Leaf)) {
+        Add-Type -LiteralPath $jobAssembly -ErrorAction Stop
+    }
+    else {
+        $startThreadJobContent = Get-Content -LiteralPath "$PSScriptRoot/External/ThreadJob/Microsoft.PowerShell.ThreadJob.cs" -Raw
+        Add-Type -TypeDefinition $startThreadJobContent -Language CSharp
+    }
 }
 
 
@@ -74,10 +98,13 @@ if (-not $DisableCache) {
 
 # Used to create jobs with unique names that we can remove when needed
 New-Variable -Name PowerAdbJobNameSuffix -Value ([guid]::NewGuid().ToString()) -Scope Script -Force -Option ReadOnly
+$script:PowerAdbHasNamedJobs = $false
 
 $MyInvocation.MyCommand.ScriptBlock.Module.OnRemove = {
     Remove-Variable -Name PowerAdbCache -Scope Script -Force -ErrorAction Ignore
-    Get-Job | Where-Object { $_.Name.EndsWith($PowerAdbJobNameSuffix) } | Stop-Job -PassThru | Remove-Job -Force
+    if ($script:PowerAdbHasNamedJobs) {
+        Get-Job | Where-Object { $_.Name.EndsWith($PowerAdbJobNameSuffix) } | Stop-Job -PassThru | Remove-Job -Force
+    }
 }
 
 Export-ModuleMember -Function $powerAdbPublicNames
