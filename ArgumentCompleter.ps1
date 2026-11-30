@@ -1,8 +1,6 @@
 param (
-    [System.IO.FileInfo[]] $PublicFunctionFileName
+    [string[]] $FunctionNames
 )
-
-$functionNames = $PublicFunctionFileName | Select-Object -ExpandProperty BaseName
 
 function AssertFunctionExists {
 
@@ -19,7 +17,7 @@ function AssertFunctionExists {
 
 
 Register-ArgumentCompleter `
-    -CommandName (Get-Command -Name $functionNames) `
+    -CommandName $FunctionNames `
     -ParameterName 'SerialNumber' -ScriptBlock {
 
     param(

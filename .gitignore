@@ -7,3 +7,6 @@ AdbHelp/.raw-adb-help/
 /AdbHelp/scripts/__pycache__/
 /AdbHelp/tests/__pycache__/
 /AdbHelp/docs/*.artifact.md
+/Public/PowerAdb.Functions.ps1
+/Private/PowerAdb.Functions.ps1
+/out/PowerAdb/
